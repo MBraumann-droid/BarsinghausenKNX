@@ -12,6 +12,7 @@
     "devices": 57,
     "group_addresses": 1599,
     "linked_group_addresses": 1135,
-    "dpt_assigned_group_addresses": 1576
+    "dpt_assigned_group_addresses": 1576,
+    "configured_parameters": 11190
   }
 }

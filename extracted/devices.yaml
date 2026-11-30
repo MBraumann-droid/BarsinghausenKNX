@@ -7,6 +7,7 @@
   order_number: 2CDG 110 146 R0011
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
   com_objects_configured: 4
+  parameters_configured: 0
   linked_group_addresses:
     - 8/7/7
     - 8/7/8
@@ -20,6 +21,7 @@
   order_number: ITR516-16A
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
   com_objects_configured: 79
+  parameters_configured: 490
   linked_group_addresses:
     - 1/0/23
     - 1/0/48
@@ -72,6 +74,7 @@
   order_number: ITR516-16A
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
   com_objects_configured: 81
+  parameters_configured: 1067
   linked_group_addresses:
     - 1/0/1
     - 1/0/7
@@ -122,6 +125,7 @@
   order_number: ITR516-16A
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
   com_objects_configured: 80
+  parameters_configured: 444
   linked_group_addresses:
     - 1/0/162
     - 1/0/163
@@ -177,6 +181,7 @@
   order_number: "4940285"
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
   com_objects_configured: 80
+  parameters_configured: 324
   linked_group_addresses:
     - 1/0/16
     - 1/0/17
@@ -237,6 +242,7 @@
   order_number: JAL-0810D.02
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
   com_objects_configured: 130
+  parameters_configured: 419
   linked_group_addresses:
     - 3/0/75
     - 3/0/80
@@ -372,6 +378,7 @@
   order_number: GH Q631 0024 R0111
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
   com_objects_configured: 6
+  parameters_configured: 63
   linked_group_addresses:
     - 7/1/1
     - 7/1/115
@@ -387,6 +394,7 @@
   order_number: BE-16000.01
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
   com_objects_configured: 16
+  parameters_configured: 144
   linked_group_addresses:
     - 8/5/1
     - 8/5/2
@@ -412,6 +420,7 @@
   order_number: AMS-0816.01
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
   com_objects_configured: 56
+  parameters_configured: 67
   linked_group_addresses:
     - 2/0/5
     - 2/0/6
@@ -476,6 +485,7 @@
   order_number: 2CDG 110 199 R0011
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
   com_objects_configured: 182
+  parameters_configured: 266
   linked_group_addresses:
     - 1/0/45
     - 1/0/46
@@ -688,6 +698,7 @@
   order_number: ITR516-16A
   room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
   com_objects_configured: 58
+  parameters_configured: 410
   linked_group_addresses:
     - 1/0/120
     - 1/0/129
@@ -731,6 +742,7 @@
   order_number: "4940285"
   room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
   com_objects_configured: 80
+  parameters_configured: 323
   linked_group_addresses:
     - 1/0/126
     - 1/0/127
@@ -794,6 +806,7 @@
   order_number: JAL-0810D.02
   room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
   com_objects_configured: 117
+  parameters_configured: 1219
   linked_group_addresses:
     - 3/0/125
     - 3/0/135
@@ -917,6 +930,7 @@
   order_number: BE-06001.01
   room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
   com_objects_configured: 6
+  parameters_configured: 84
   linked_group_addresses:
     - 8/5/125
     - 8/5/135
@@ -932,6 +946,7 @@
   order_number: BE-TA5506.01
   room: Hausbau / Haus / 02 Erdgeschoss / 01 Flur
   com_objects_configured: 6
+  parameters_configured: 23
   linked_group_addresses:
     - 1/0/50
     - 1/0/235
@@ -945,6 +960,7 @@
   order_number: BE-GT20x.01
   room: Hausbau / Haus / 02 Erdgeschoss / 01 Flur
   com_objects_configured: 33
+  parameters_configured: 186
   linked_group_addresses:
     - 1/0/50
     - 1/0/70
@@ -984,6 +1000,7 @@
   order_number: SCN-GLED1x.01
   room: Hausbau / Haus / 02 Erdgeschoss / 01 Flur
   com_objects_configured: 23
+  parameters_configured: 111
   linked_group_addresses:
     - 12/1/47
     - 12/1/48
@@ -1016,6 +1033,7 @@
   order_number: BE-TA5506.01
   room: Hausbau / Haus / 02 Erdgeschoss / 03 Gästetoilette
   com_objects_configured: 5
+  parameters_configured: 51
   linked_group_addresses:
     - 1/0/78
     - 1/4/78
@@ -1029,6 +1047,7 @@
   order_number: BE-GT20x.01
   room: Hausbau / Haus / 02 Erdgeschoss / 08 Wohnzimmer
   com_objects_configured: 37
+  parameters_configured: 267
   linked_group_addresses:
     - 1/0/89
     - 1/1/89
@@ -1071,6 +1090,7 @@
   order_number: BE-GT2Tx.01
   room: Hausbau / Haus / 02 Erdgeschoss / 08 Wohnzimmer
   com_objects_configured: 39
+  parameters_configured: 329
   linked_group_addresses:
     - 1/0/89
     - 1/1/89
@@ -1113,6 +1133,7 @@
   order_number: BE-GT2Tx.01
   room: Hausbau / Haus / 02 Erdgeschoss / 04 Küche
   com_objects_configured: 40
+  parameters_configured: 341
   linked_group_addresses:
     - 1/0/101
     - 1/0/110
@@ -1158,6 +1179,7 @@
   order_number: BE-TA5506.01
   room: Hausbau / Haus / 02 Erdgeschoss / 06 Esszimmer
   com_objects_configured: 8
+  parameters_configured: 18
   linked_group_addresses:
     - 1/0/110
     - 1/1/110
@@ -1174,6 +1196,7 @@
   order_number: BE-GT2Tx.01
   room: Hausbau / Haus / 02 Erdgeschoss / 04 Küche
   com_objects_configured: 41
+  parameters_configured: 336
   linked_group_addresses:
     - 1/0/101
     - 1/0/208
@@ -1219,6 +1242,7 @@
   order_number: BE-GT2Tx.01
   room: Hausbau / Haus / 03 Obergeschoss / 02 Schlafzimmer
   com_objects_configured: 38
+  parameters_configured: 324
   linked_group_addresses:
     - 1/0/163
     - 1/0/244
@@ -1262,6 +1286,7 @@
   order_number: BE-GT2Tx.01
   room: Hausbau / Haus / 03 Obergeschoss / 02 Schlafzimmer
   com_objects_configured: 43
+  parameters_configured: 344
   linked_group_addresses:
     - 1/0/158
     - 1/0/163
@@ -1310,6 +1335,7 @@
   order_number: BE-GT20x.01
   room: Hausbau / Haus / 03 Obergeschoss / 02 Schlafzimmer
   com_objects_configured: 40
+  parameters_configured: 261
   linked_group_addresses:
     - 1/0/158
     - 1/0/159
@@ -1355,6 +1381,7 @@
   order_number: BE-GT20x.01
   room: Hausbau / Haus / 03 Obergeschoss / 03 Elternbad
   com_objects_configured: 37
+  parameters_configured: 262
   linked_group_addresses:
     - 1/0/177
     - 3/0/170
@@ -1396,6 +1423,7 @@
   order_number: BE-GT2Tx.01
   room: Hausbau / Haus / 03 Obergeschoss / 04 Kinderzimmer
   com_objects_configured: 27
+  parameters_configured: 391
   linked_group_addresses:
     - 1/0/138
     - 1/1/138
@@ -1429,6 +1457,7 @@
   order_number: BE-TA5506.01
   room: Hausbau / Haus / 03 Obergeschoss / 05 Empore
   com_objects_configured: 6
+  parameters_configured: 15
   linked_group_addresses:
     - 1/0/138
     - 3/0/135
@@ -1442,6 +1471,7 @@
   order_number: BE-TA5506.01
   room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad
   com_objects_configured: 9
+  parameters_configured: 20
   linked_group_addresses:
     - 1/0/146
     - 1/0/147
@@ -1460,6 +1490,7 @@
   order_number: BE-TA5506.01
   room: Hausbau / Haus / 03 Obergeschoss / 01 Galerie
   com_objects_configured: 8
+  parameters_configured: 15
   linked_group_addresses:
     - 1/0/130
     - 1/0/235
@@ -1476,6 +1507,7 @@
   order_number: BE-TA5506.01
   room: Hausbau / Haus / 03 Obergeschoss / 01 Galerie
   com_objects_configured: 6
+  parameters_configured: 11
   linked_group_addresses:
     - 1/0/130
     - 1/4/130
@@ -1490,6 +1522,7 @@
   order_number: BE-GT20x.01
   room: Hausbau / Haus / 01 Untergeschoss / 04 Ruheraum
   com_objects_configured: 26
+  parameters_configured: 345
   linked_group_addresses:
     - 1/0/18
     - 4/2/16
@@ -1521,6 +1554,7 @@
   order_number: BE-TA5506.01
   room: Hausbau / Haus / 01 Untergeschoss / 04 Ruheraum
   com_objects_configured: 7
+  parameters_configured: 38
   linked_group_addresses:
     - 1/0/239
     - 2/0/210
@@ -1534,6 +1568,7 @@
   order_number: BE-TA5506.01
   room: Hausbau / Haus / 01 Untergeschoss / 04 Ruheraum
   com_objects_configured: 3
+  parameters_configured: 17
   linked_group_addresses:
     - 1/0/36
     - 1/0/37
@@ -1546,6 +1581,7 @@
   order_number: BE-GT2Tx.01
   room: Hausbau / Haus / 01 Untergeschoss / 06 Gästebad
   com_objects_configured: 35
+  parameters_configured: 499
   linked_group_addresses:
     - 1/0/18
     - 1/0/35
@@ -1579,6 +1615,7 @@
   order_number: SCN-G360K3.02
   room: Hausbau / Haus / 02 Erdgeschoss / 01 Flur
   com_objects_configured: 12
+  parameters_configured: 141
   linked_group_addresses:
     - 1/0/50
     - 1/2/70
@@ -1597,6 +1634,7 @@
   order_number: SCN-BWM55.01
   room: Hausbau / Haus / 02 Erdgeschoss / 02 Garderobe
   com_objects_configured: 6
+  parameters_configured: 36
   linked_group_addresses:
     - 1/0/145
     - 7/1/145
@@ -1612,6 +1650,7 @@
   order_number: "93392"
   room: Hausbau / Haus / 02 Erdgeschoss / 03 Gästetoilette
   com_objects_configured: 5
+  parameters_configured: 64
   linked_group_addresses:
     - 1/0/78
     - 1/0/235
@@ -1628,6 +1667,7 @@
   order_number: SCN-P360K4.02
   room: Hausbau / Haus / 02 Erdgeschoss / 08 Wohnzimmer
   com_objects_configured: 15
+  parameters_configured: 130
   linked_group_addresses:
     - 1/0/89
     - 1/0/101
@@ -1649,6 +1689,7 @@
   order_number: SCN-P360K4.02
   room: Hausbau / Haus / 03 Obergeschoss / 02 Schlafzimmer
   com_objects_configured: 10
+  parameters_configured: 49
   linked_group_addresses:
     - 1/0/163
     - 1/0/237
@@ -1668,6 +1709,7 @@
   order_number: SCN-BWM55.01
   room: Hausbau / Haus / 03 Obergeschoss / 02 Schlafzimmer
   com_objects_configured: 5
+  parameters_configured: 52
   linked_group_addresses:
     - 1/2/160
     - 7/1/155
@@ -1681,6 +1723,7 @@
   order_number: SCN-P360K4.02
   room: Hausbau / Haus / 03 Obergeschoss / 01 Galerie
   com_objects_configured: 12
+  parameters_configured: 96
   linked_group_addresses:
     - 1/0/177
     - 1/0/237
@@ -1699,6 +1742,7 @@
   order_number: SCN-G360K3.02
   room: Hausbau / Haus / 03 Obergeschoss / 03 Elternbad
   com_objects_configured: 12
+  parameters_configured: 64
   linked_group_addresses:
     - 1/0/130
     - 7/0/127
@@ -1714,6 +1758,7 @@
   order_number: SCN-BWM55.01
   room: Hausbau / Haus / 01 Untergeschoss / 01 Kellertreppe
   com_objects_configured: 5
+  parameters_configured: 28
   linked_group_addresses:
     - 1/0/7
     - 7/1/7
@@ -1728,6 +1773,7 @@
   order_number: SCN-P360D3.02
   room: Hausbau / Haus / 01 Untergeschoss / 01 Kellertreppe
   com_objects_configured: 5
+  parameters_configured: 16
   linked_group_addresses:
     - 1/0/8
     - 7/0/7
@@ -1742,6 +1788,7 @@
   order_number: SCN-P360K4.02
   room: Hausbau / Haus / 01 Untergeschoss / 04 Ruheraum
   com_objects_configured: 7
+  parameters_configured: 52
   linked_group_addresses:
     - 7/0/16
     - 7/0/18
@@ -1758,6 +1805,7 @@
   order_number: AKH-0400.02
   room: Hausbau / Haus / 02 Erdgeschoss / 01 Flur / Heizkreisverteiler
   com_objects_configured: 62
+  parameters_configured: 104
   linked_group_addresses:
     - 4/0/45
     - 4/0/75
@@ -1810,6 +1858,7 @@
   order_number: AKH-0800.02
   room: Hausbau / Haus / 03 Obergeschoss / 01 Galerie / Heizkreisverteiler
   com_objects_configured: 86
+  parameters_configured: 209
   linked_group_addresses:
     - 4/0/125
     - 4/0/135
@@ -1878,6 +1927,7 @@
   order_number: AKH-0800.02
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Heizkreisverteiler
   com_objects_configured: 83
+  parameters_configured: 242
   linked_group_addresses:
     - 4/0/1
     - 4/0/7
@@ -1946,6 +1996,7 @@
   order_number: 2225 WSU
   room: Hausbau / Haus / 04 Außen / Dach
   com_objects_configured: 26
+  parameters_configured: 84
   linked_group_addresses:
     - 6/0/0
     - 6/0/1
@@ -1981,6 +2032,7 @@
   order_number: "655011120"
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum
   com_objects_configured: 45
+  parameters_configured: 4
   linked_group_addresses:
     - 5/0/0
     - 5/0/1
@@ -2035,6 +2087,7 @@
   order_number: BE-04001.01
   room: Hausbau / Haus / 01 Untergeschoss / 07 Gästezimmer
   com_objects_configured: 4
+  parameters_configured: 12
   linked_group_addresses:
     - 1/0/30
     - 1/0/218
@@ -2047,6 +2100,7 @@
   order_number: EZD-FW-22
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
   com_objects_configured: 16
+  parameters_configured: 234
   linked_group_addresses:
     - 8/6/0
     - 8/6/1
@@ -2072,6 +2126,7 @@
   order_number: KWZC-FW
   room: ""
   com_objects_configured: 4
+  parameters_configured: 20
   linked_group_addresses:
     - 8/7/0
     - 8/7/1
@@ -2085,6 +2140,7 @@
   order_number: EZD-FW-22
   room: ""
   com_objects_configured: 36
+  parameters_configured: 20
   linked_group_addresses:
     - 8/6/16
     - 8/6/17
@@ -2113,6 +2169,7 @@
   order_number: "60400001"
   room: ""
   com_objects_configured: 3
+  parameters_configured: 9
   linked_group_addresses:
     - 8/7/4
     - 8/7/5
