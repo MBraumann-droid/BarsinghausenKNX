@@ -5,9 +5,9 @@
   "group_address_style": "ThreeLevel",
   "created_by": "ETS5",
   "tool_version": "5.7.1428.39779",
-  "last_modified": "2026-11-25T20:51:50.0841811Z",
+  "last_modified": "2026-11-30T07:52:07.4875992Z",
   "source_file": "Barsinghausen.knxproj",
-  "source_sha256": "d19feaa333ecdc8842010151f0965d5f0c4e23633874b8d399a2dac0c09f867a",
+  "source_sha256": "5e45e047591efe02906aa80db5bb4b484f059a2197d400faad257d2efc235e95",
   "counts": {
     "devices": 57,
     "group_addresses": 1599,
