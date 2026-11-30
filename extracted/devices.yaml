@@ -1521,10 +1521,11 @@
   product: BE-GT20x.01 Glass Push Button II Smart
   order_number: BE-GT20x.01
   room: Hausbau / Haus / 01 Untergeschoss / 04 Ruheraum
-  com_objects_configured: 26
-  parameters_configured: 345
+  com_objects_configured: 27
+  parameters_configured: 344
   linked_group_addresses:
     - 1/0/18
+    - 1/1/18
     - 4/2/16
     - 4/3/16
     - 6/1/0
@@ -1787,9 +1788,12 @@
   product: SCN-P360K4.02 Presence Detector CL 4S
   order_number: SCN-P360K4.02
   room: Hausbau / Haus / 01 Untergeschoss / 04 Ruheraum
-  com_objects_configured: 7
-  parameters_configured: 52
+  com_objects_configured: 9
+  parameters_configured: 61
   linked_group_addresses:
+    - 1/0/18
+    - 1/0/238
+    - 1/0/243
     - 7/0/16
     - 7/0/18
     - 7/0/19

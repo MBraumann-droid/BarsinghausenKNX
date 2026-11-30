@@ -43334,11 +43334,6 @@
       label: Tasten 5/6 (links, rechts)
       value: "2"
       display_value: Einzel-Tastenfunktion (2)
-    - ref: P-1235_R-7367
-      name: EnableButtonMain_5
-      label: Einzel-Tastenfunktion
-      value: "3"
-      display_value: Szene (3)
     - ref: P-1240_R-257
       name: SaveScene_5
       label: Szene speichern
@@ -51309,6 +51304,26 @@
       label: Empfindlichkeit
       value: "1"
       display_value: individuell (1)
+    - ref: P-206_R-251
+      name: Logic_0
+      label: Logikfunktion 1
+      value: "1"
+      display_value: aktiv (1)
+    - ref: P-214_R-259
+      name: LogicDescription_0
+      label: Kurzbeschreibung der Funktion
+      value: Ausgang Schalten bei Alles Aus Ruheraum
+      display_value: Ausgang Schalten bei Alles Aus Ruheraum
+    - ref: P-230_R-274
+      name: InputSetupInt0_0
+      label: Interner Eingang A
+      value: "1"
+      display_value: normal (1)
+    - ref: P-231_R-275
+      name: InputObjectNo0_0
+      label: Objektnummer
+      value: "32"
+      display_value: "32"
     - ref: P-26_R-896
       name: ChannelSensitiv_3
       label: Empfindlichkeit
@@ -51414,6 +51429,11 @@
       label: Zwangsführungsobjekt oder Sperrobjekt
       value: "1"
       display_value: Sperrobjekt (1)
+    - ref: P-540_R-1038
+      name: AdditionalSwitchObject_3
+      label: Ausgang 2 (Zusätzliches Schaltobjekt)
+      value: "1"
+      display_value: EIN und AUS (1)
     - ref: P-541_R-1042
       name: pm.passiveTimeValue_3
       label: Totzeit nach Ausschalten
@@ -51459,6 +51479,16 @@
       label: Aktive Sensoren
       value: "1"
       display_value: 1--- (1)
+    - ref: UP-212_R-257
+      name: LC_LogicParam_LogicOperation_0
+      label: Funktion
+      value: "2"
+      display_value: ODER (2)
+    - ref: UP-215_R-260
+      name: LC_logicParameter_sendCondition_0
+      label: Sendebedingung
+      value: "3"
+      display_value: nur 0 senden bei Änderung Ausgang (3)
     - ref: UP-389_R-101
       name: pirChannels_1
       label: Aktive Sensoren
@@ -51477,8 +51507,8 @@
     - ref: UP-560_R-1032
       name: pm.objectValueOff_Day_3
       label: Szene Nummer bei Tag für AUS
-      value: "44"
-      display_value: 45 (44)
+      value: "254"
+      display_value: nicht aktiv (254)
     - ref: UP-561_R-1033
       name: pm.objectValueOn_Night_3
       label: Szene Nummer bei Nacht für EIN
@@ -51487,8 +51517,18 @@
     - ref: UP-562_R-1034
       name: pm.objectValueOff_Night_3
       label: Szene Nummer bei Nacht für AUS
-      value: "44"
-      display_value: 45 (44)
+      value: "254"
+      display_value: nicht aktiv (254)
+    - ref: UP-563_R-1039
+      name: pm.filterExternObjectShort_3
+      label: Externer Taster kurz reagiert auf
+      value: "2"
+      display_value: nur AUS (2)
+    - ref: UP-565_R-1041
+      name: pm.filterExternObjectHandAuto_3
+      label: Externer Taster kurz 2x betätigen
+      value: "0"
+      display_value: bleibt im Automatikbetrieb (0)
 - individual_address: 1.1.130
   name: Heizungsaktor 4-fach
   description: "HA1 - Heizung EG - "
