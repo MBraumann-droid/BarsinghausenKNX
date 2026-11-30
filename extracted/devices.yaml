@@ -1,0 +1,2119 @@
+# Automatisch generiert durch tools/knx_sync.py – nicht manuell bearbeiten
+- individual_address: 1.1.1
+  name: ""
+  description: SP1 - Spannungsversorgung
+  manufacturer: ABB AG - STOTZ-KONTAKT
+  product: SV/S30.640.5.1 Power Supply,Diagnosis,MDRC
+  order_number: 2CDG 110 146 R0011
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
+  com_objects_configured: 4
+  linked_group_addresses:
+    - 8/7/7
+    - 8/7/8
+    - 8/7/9
+    - 8/7/10
+- individual_address: 1.1.2
+  name: Schaltaktor 16-fach
+  description: SA1 - Schaltaktor Haupt -
+  manufacturer: Interra
+  product: 16-Channel Combo Output Module
+  order_number: ITR516-16A
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
+  com_objects_configured: 79
+  linked_group_addresses:
+    - 1/0/23
+    - 1/0/48
+    - 1/0/49
+    - 1/0/50
+    - 1/0/86
+    - 1/0/87
+    - 1/0/88
+    - 1/0/89
+    - 1/0/101
+    - 1/0/102
+    - 1/0/115
+    - 1/0/182
+    - 1/0/214
+    - 1/0/217
+    - 1/0/235
+    - 1/0/236
+    - 1/0/239
+    - 1/0/241
+    - 1/0/243
+    - 1/1/23
+    - 1/1/48
+    - 1/1/49
+    - 1/1/86
+    - 1/1/87
+    - 1/1/88
+    - 1/1/102
+    - 1/1/115
+    - 1/1/182
+    - 1/1/214
+    - 2/0/46
+    - 2/0/81
+    - 2/0/82
+    - 2/0/96
+    - 2/0/220
+    - 2/0/221
+    - 2/1/46
+    - 2/1/81
+    - 2/1/82
+    - 2/1/96
+    - 2/1/220
+    - 2/1/221
+    - 7/1/115
+    - 10/0/0
+- individual_address: 1.1.3
+  name: Schaltaktor 16-fach
+  description: SA2 - Schaltaktor Haupt -
+  manufacturer: Interra
+  product: 16-Channel Combo Output Module
+  order_number: ITR516-16A
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
+  com_objects_configured: 81
+  linked_group_addresses:
+    - 1/0/1
+    - 1/0/7
+    - 1/0/8
+    - 1/0/18
+    - 1/0/19
+    - 1/0/20
+    - 1/0/21
+    - 1/0/30
+    - 1/0/35
+    - 1/0/36
+    - 1/0/37
+    - 1/0/138
+    - 1/0/139
+    - 1/0/140
+    - 1/0/237
+    - 1/0/238
+    - 1/0/243
+    - 1/1/1
+    - 1/1/7
+    - 1/1/8
+    - 1/1/19
+    - 1/1/20
+    - 1/1/21
+    - 1/1/30
+    - 1/1/36
+    - 1/1/37
+    - 1/1/140
+    - 2/0/1
+    - 2/0/8
+    - 2/0/16
+    - 2/0/222
+    - 2/0/223
+    - 2/0/224
+    - 2/1/1
+    - 2/1/8
+    - 2/1/16
+    - 2/1/222
+    - 2/1/223
+    - 2/1/224
+    - 10/0/0
+    - 13/2/2
+- individual_address: 1.1.4
+  name: Schaltaktor 16-fach
+  description: SA3 - Schaltaktor Haupt -
+  manufacturer: Interra
+  product: 16-Channel Combo Output Module
+  order_number: ITR516-16A
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
+  com_objects_configured: 80
+  linked_group_addresses:
+    - 1/0/162
+    - 1/0/163
+    - 1/0/180
+    - 1/0/181
+    - 1/0/185
+    - 1/0/186
+    - 1/0/190
+    - 1/0/191
+    - 1/0/195
+    - 1/0/202
+    - 1/0/207
+    - 1/0/208
+    - 1/0/211
+    - 1/0/212
+    - 1/0/215
+    - 1/0/216
+    - 1/0/218
+    - 1/0/237
+    - 1/0/239
+    - 1/0/240
+    - 1/0/241
+    - 1/0/243
+    - 1/0/244
+    - 1/1/162
+    - 1/1/180
+    - 1/1/181
+    - 1/1/185
+    - 1/1/186
+    - 1/1/190
+    - 1/1/191
+    - 1/1/195
+    - 1/1/202
+    - 1/1/211
+    - 1/1/212
+    - 1/1/215
+    - 1/1/216
+    - 2/0/9
+    - 2/0/210
+    - 2/0/211
+    - 2/1/9
+    - 2/1/210
+    - 2/1/211
+    - 2/4/210
+    - 7/1/210
+    - 10/0/0
+    - 13/2/5
+- individual_address: 1.1.5
+  name: Dimmaktor 8-fach
+  description: "DA1 - Dimmaktor Haupt - "
+  manufacturer: Theben AG
+  product: DM 8-2 T (8 x Dimmaktor, 200 W)
+  order_number: "4940285"
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
+  com_objects_configured: 80
+  linked_group_addresses:
+    - 1/0/16
+    - 1/0/17
+    - 1/0/18
+    - 1/0/95
+    - 1/0/100
+    - 1/0/101
+    - 1/0/110
+    - 1/0/200
+    - 1/0/201
+    - 1/0/205
+    - 1/0/207
+    - 1/0/208
+    - 1/0/209
+    - 1/0/235
+    - 1/0/238
+    - 1/0/241
+    - 1/0/242
+    - 1/0/243
+    - 1/1/16
+    - 1/1/17
+    - 1/1/95
+    - 1/1/100
+    - 1/1/110
+    - 1/1/200
+    - 1/1/201
+    - 1/1/205
+    - 1/2/16
+    - 1/2/17
+    - 1/2/95
+    - 1/2/100
+    - 1/2/110
+    - 1/2/200
+    - 1/2/201
+    - 1/2/205
+    - 1/3/16
+    - 1/3/17
+    - 1/3/95
+    - 1/3/100
+    - 1/3/110
+    - 1/3/200
+    - 1/3/201
+    - 1/3/205
+    - 1/4/16
+    - 1/4/17
+    - 1/4/95
+    - 1/4/100
+    - 1/4/110
+    - 1/4/200
+    - 1/4/201
+    - 1/4/205
+    - 10/0/0
+- individual_address: 1.1.6
+  name: Jalousieaktor 8-fach
+  description: "JA1 - Jalousie Haupt - "
+  manufacturer: MDT technologies GmbH
+  product: JAL-0810D.02 Shutter Actuator 8-fold, 8SU, 24VDC, 8A
+  order_number: JAL-0810D.02
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
+  com_objects_configured: 130
+  linked_group_addresses:
+    - 3/0/75
+    - 3/0/80
+    - 3/0/81
+    - 3/0/82
+    - 3/0/83
+    - 3/0/84
+    - 3/0/85
+    - 3/0/95
+    - 3/0/110
+    - 3/0/115
+    - 3/0/235
+    - 3/0/236
+    - 3/1/80
+    - 3/1/81
+    - 3/1/82
+    - 3/1/83
+    - 3/1/84
+    - 3/1/85
+    - 3/1/86
+    - 3/1/87
+    - 3/1/95
+    - 3/1/96
+    - 3/1/110
+    - 3/1/111
+    - 3/1/115
+    - 3/1/116
+    - 3/1/235
+    - 3/1/237
+    - 3/2/75
+    - 3/2/80
+    - 3/2/81
+    - 3/2/82
+    - 3/2/83
+    - 3/2/84
+    - 3/2/85
+    - 3/2/95
+    - 3/2/110
+    - 3/2/115
+    - 3/2/235
+    - 3/2/236
+    - 3/3/75
+    - 3/3/80
+    - 3/3/81
+    - 3/3/82
+    - 3/3/83
+    - 3/3/84
+    - 3/3/85
+    - 3/3/95
+    - 3/3/110
+    - 3/3/115
+    - 3/3/235
+    - 3/3/236
+    - 3/4/75
+    - 3/4/80
+    - 3/4/81
+    - 3/4/82
+    - 3/4/83
+    - 3/4/95
+    - 3/4/110
+    - 3/4/115
+    - 3/5/75
+    - 3/5/80
+    - 3/5/81
+    - 3/5/82
+    - 3/5/83
+    - 3/5/84
+    - 3/5/85
+    - 3/5/95
+    - 3/5/110
+    - 3/5/115
+    - 3/5/235
+    - 3/5/236
+    - 3/6/75
+    - 3/6/80
+    - 3/6/81
+    - 3/6/82
+    - 3/6/83
+    - 3/6/85
+    - 3/6/95
+    - 3/6/110
+    - 3/6/115
+    - 3/7/75
+    - 3/7/77
+    - 3/7/78
+    - 3/7/79
+    - 3/7/80
+    - 3/7/81
+    - 3/7/82
+    - 3/7/83
+    - 3/7/84
+    - 3/7/85
+    - 3/7/86
+    - 3/7/87
+    - 3/7/88
+    - 3/7/89
+    - 3/7/90
+    - 3/7/91
+    - 3/7/92
+    - 3/7/93
+    - 3/7/94
+    - 3/7/95
+    - 3/7/96
+    - 3/7/97
+    - 3/7/98
+    - 3/7/110
+    - 3/7/111
+    - 3/7/112
+    - 3/7/113
+    - 3/7/115
+    - 3/7/116
+    - 3/7/117
+    - 3/7/118
+    - 3/7/235
+    - 3/7/237
+    - 3/7/238
+    - 4/3/80
+    - 4/3/95
+    - 6/2/4
+    - 6/5/2
+    - 8/5/75
+    - 8/5/80
+    - 8/5/81
+    - 8/5/95
+    - 8/5/115
+    - 13/0/1
+    - 13/0/2
+- individual_address: 1.1.7
+  name: Binäreingang 6-fach (10-230V)
+  description: "BSA1 - Binär Spannung Haupt - "
+  manufacturer: ABB AG - STOTZ-KONTAKT
+  product: ET/S6.230.1 6f-Binäreingang,230V,REG
+  order_number: GH Q631 0024 R0111
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
+  com_objects_configured: 6
+  linked_group_addresses:
+    - 7/1/1
+    - 7/1/115
+    - 7/1/180
+    - 7/1/185
+    - 7/1/190
+    - 7/1/210
+- individual_address: 1.1.8
+  name: Binäreingang 16-fach
+  description: BA1 - Binär Pot. Frei Haupt
+  manufacturer: MDT technologies GmbH
+  product: Binary input 16-fold, 8TE, Inputs potential-free
+  order_number: BE-16000.01
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
+  com_objects_configured: 16
+  linked_group_addresses:
+    - 8/5/1
+    - 8/5/2
+    - 8/5/15
+    - 8/5/16
+    - 8/5/35
+    - 8/5/45
+    - 8/5/75
+    - 8/5/80
+    - 8/5/81
+    - 8/5/82
+    - 8/5/95
+    - 8/5/96
+    - 8/5/110
+    - 8/5/115
+    - 8/5/235
+    - 8/5/236
+- individual_address: 1.1.10
+  name: Schaltaktor mit Strommessung 8-fach
+  description: "SAM1 - Schaltaktor Messung Haupt - "
+  manufacturer: MDT technologies GmbH
+  product: AMS-0816.01 Switch Actuator with current measur.8f
+  order_number: AMS-0816.01
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
+  com_objects_configured: 56
+  linked_group_addresses:
+    - 2/0/5
+    - 2/0/6
+    - 2/0/7
+    - 2/0/80
+    - 2/0/83
+    - 2/0/98
+    - 2/0/99
+    - 2/0/200
+    - 2/1/5
+    - 2/1/6
+    - 2/1/7
+    - 2/1/80
+    - 2/1/83
+    - 2/1/98
+    - 2/1/99
+    - 2/1/200
+    - 2/2/5
+    - 2/2/6
+    - 2/2/7
+    - 2/2/80
+    - 2/2/83
+    - 2/2/98
+    - 2/2/99
+    - 2/2/200
+    - 2/3/5
+    - 2/3/6
+    - 2/3/7
+    - 2/3/80
+    - 2/3/83
+    - 2/3/98
+    - 2/3/99
+    - 2/3/200
+    - 2/4/5
+    - 2/4/6
+    - 2/4/7
+    - 2/4/8
+    - 2/4/9
+    - 2/4/10
+    - 2/4/11
+    - 2/4/12
+    - 2/4/13
+    - 2/4/80
+    - 2/4/81
+    - 2/4/82
+    - 2/4/84
+    - 2/4/85
+    - 2/4/95
+    - 2/4/96
+    - 2/4/97
+    - 2/4/98
+    - 2/4/100
+    - 2/4/200
+    - 2/4/201
+    - 2/4/202
+    - 2/4/235
+- individual_address: 1.1.11
+  name: "DG/S2.64.1.1 "
+  description: " DL1- DALI Gateway - "
+  manufacturer: ABB AG - STOTZ-KONTAKT
+  product: DG/S2.64.1.1 DALI-Gateway,Basic,2f,REG
+  order_number: 2CDG 110 199 R0011
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
+  com_objects_configured: 182
+  linked_group_addresses:
+    - 1/0/45
+    - 1/0/46
+    - 1/0/47
+    - 1/0/50
+    - 1/0/70
+    - 1/0/75
+    - 1/0/76
+    - 1/0/77
+    - 1/0/78
+    - 1/0/80
+    - 1/0/81
+    - 1/0/82
+    - 1/0/83
+    - 1/0/84
+    - 1/0/85
+    - 1/0/89
+    - 1/0/90
+    - 1/0/96
+    - 1/0/97
+    - 1/0/98
+    - 1/0/99
+    - 1/0/101
+    - 1/0/125
+    - 1/0/130
+    - 1/0/155
+    - 1/0/156
+    - 1/0/160
+    - 1/0/161
+    - 1/0/163
+    - 1/0/170
+    - 1/0/171
+    - 1/0/172
+    - 1/0/173
+    - 1/0/174
+    - 1/0/175
+    - 1/0/177
+    - 1/0/206
+    - 1/0/235
+    - 1/0/237
+    - 1/0/243
+    - 1/0/244
+    - 1/1/45
+    - 1/1/46
+    - 1/1/47
+    - 1/1/70
+    - 1/1/75
+    - 1/1/76
+    - 1/1/77
+    - 1/1/78
+    - 1/1/80
+    - 1/1/81
+    - 1/1/82
+    - 1/1/83
+    - 1/1/84
+    - 1/1/85
+    - 1/1/90
+    - 1/1/96
+    - 1/1/97
+    - 1/1/98
+    - 1/1/99
+    - 1/1/125
+    - 1/1/155
+    - 1/1/156
+    - 1/1/160
+    - 1/1/161
+    - 1/1/170
+    - 1/1/171
+    - 1/1/172
+    - 1/1/173
+    - 1/1/174
+    - 1/1/175
+    - 1/1/206
+    - 1/2/45
+    - 1/2/46
+    - 1/2/47
+    - 1/2/50
+    - 1/2/70
+    - 1/2/75
+    - 1/2/76
+    - 1/2/77
+    - 1/2/78
+    - 1/2/80
+    - 1/2/81
+    - 1/2/82
+    - 1/2/83
+    - 1/2/84
+    - 1/2/85
+    - 1/2/89
+    - 1/2/96
+    - 1/2/97
+    - 1/2/98
+    - 1/2/99
+    - 1/2/125
+    - 1/2/130
+    - 1/2/155
+    - 1/2/156
+    - 1/2/160
+    - 1/2/161
+    - 1/2/163
+    - 1/2/170
+    - 1/2/171
+    - 1/2/172
+    - 1/2/173
+    - 1/2/174
+    - 1/2/175
+    - 1/2/206
+    - 1/3/45
+    - 1/3/46
+    - 1/3/47
+    - 1/3/50
+    - 1/3/70
+    - 1/3/75
+    - 1/3/76
+    - 1/3/77
+    - 1/3/78
+    - 1/3/80
+    - 1/3/81
+    - 1/3/82
+    - 1/3/83
+    - 1/3/84
+    - 1/3/85
+    - 1/3/89
+    - 1/3/96
+    - 1/3/97
+    - 1/3/98
+    - 1/3/99
+    - 1/3/125
+    - 1/3/155
+    - 1/3/156
+    - 1/3/160
+    - 1/3/161
+    - 1/3/163
+    - 1/3/170
+    - 1/3/171
+    - 1/3/172
+    - 1/3/173
+    - 1/3/174
+    - 1/3/175
+    - 1/3/206
+    - 1/4/45
+    - 1/4/46
+    - 1/4/47
+    - 1/4/50
+    - 1/4/70
+    - 1/4/75
+    - 1/4/76
+    - 1/4/77
+    - 1/4/78
+    - 1/4/80
+    - 1/4/81
+    - 1/4/82
+    - 1/4/83
+    - 1/4/84
+    - 1/4/85
+    - 1/4/89
+    - 1/4/96
+    - 1/4/97
+    - 1/4/98
+    - 1/4/99
+    - 1/4/125
+    - 1/4/130
+    - 1/4/155
+    - 1/4/156
+    - 1/4/160
+    - 1/4/161
+    - 1/4/163
+    - 1/4/170
+    - 1/4/171
+    - 1/4/172
+    - 1/4/173
+    - 1/4/174
+    - 1/4/175
+    - 1/4/206
+    - 1/7/45
+    - 1/7/46
+    - 1/7/47
+    - 1/7/70
+    - 1/7/75
+    - 1/7/76
+    - 1/7/77
+    - 1/7/80
+    - 1/7/81
+    - 1/7/82
+    - 1/7/83
+    - 1/7/84
+    - 1/7/85
+    - 1/7/95
+    - 1/7/98
+    - 1/7/99
+    - 1/7/100
+    - 1/7/125
+    - 1/7/157
+    - 1/7/158
+    - 1/7/159
+    - 1/7/160
+    - 1/7/170
+    - 1/7/171
+    - 1/7/174
+    - 1/7/175
+    - 1/7/176
+    - 1/7/177
+    - 1/7/206
+    - 10/0/0
+- individual_address: 1.1.40
+  name: Schaltaktor 16-fach
+  description: SA4 - Schaltaktor Neben -
+  manufacturer: Interra
+  product: 16-Channel Combo Output Module
+  order_number: ITR516-16A
+  room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
+  com_objects_configured: 58
+  linked_group_addresses:
+    - 1/0/120
+    - 1/0/129
+    - 1/0/130
+    - 1/0/135
+    - 1/0/138
+    - 1/0/139
+    - 1/0/145
+    - 1/0/146
+    - 1/0/147
+    - 1/0/148
+    - 1/0/157
+    - 1/0/163
+    - 1/0/176
+    - 1/0/177
+    - 1/0/236
+    - 1/0/237
+    - 1/0/243
+    - 1/0/244
+    - 1/1/120
+    - 1/1/129
+    - 1/1/135
+    - 1/1/139
+    - 1/1/145
+    - 1/1/146
+    - 1/1/147
+    - 1/1/148
+    - 1/1/157
+    - 1/1/163
+    - 1/1/176
+    - 1/1/177
+    - 1/1/237
+    - 2/0/145
+    - 2/1/145
+    - 10/0/0
+- individual_address: 1.1.41
+  name: Dimmaktor 8-fach
+  description: "DA2 - Dimmaktor Neben - "
+  manufacturer: Theben AG
+  product: DM 8-2 T (8 x Dimmaktor, 200 W)
+  order_number: "4940285"
+  room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
+  com_objects_configured: 80
+  linked_group_addresses:
+    - 1/0/126
+    - 1/0/127
+    - 1/0/130
+    - 1/0/136
+    - 1/0/137
+    - 1/0/138
+    - 1/0/158
+    - 1/0/159
+    - 1/0/163
+    - 1/0/210
+    - 1/0/213
+    - 1/0/217
+    - 1/0/237
+    - 1/0/239
+    - 1/0/241
+    - 1/0/243
+    - 1/0/244
+    - 1/1/126
+    - 1/1/127
+    - 1/1/136
+    - 1/1/137
+    - 1/1/158
+    - 1/1/159
+    - 1/1/210
+    - 1/1/213
+    - 1/1/239
+    - 1/2/126
+    - 1/2/127
+    - 1/2/130
+    - 1/2/136
+    - 1/2/137
+    - 1/2/158
+    - 1/2/159
+    - 1/2/210
+    - 1/2/213
+    - 1/3/126
+    - 1/3/127
+    - 1/3/130
+    - 1/3/136
+    - 1/3/137
+    - 1/3/158
+    - 1/3/159
+    - 1/3/210
+    - 1/3/213
+    - 1/4/126
+    - 1/4/127
+    - 1/4/130
+    - 1/4/136
+    - 1/4/137
+    - 1/4/158
+    - 1/4/159
+    - 1/4/210
+    - 1/4/213
+    - 10/0/0
+- individual_address: 1.1.42
+  name: Jalousieaktor 8-fach
+  description: "JA2 - Jalousie Neben - "
+  manufacturer: MDT technologies GmbH
+  product: JAL-0810D.02 Shutter Actuator 8-fold, 8SU, 24VDC, 8A
+  order_number: JAL-0810D.02
+  room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
+  com_objects_configured: 117
+  linked_group_addresses:
+    - 3/0/125
+    - 3/0/135
+    - 3/0/145
+    - 3/0/155
+    - 3/0/156
+    - 3/0/157
+    - 3/0/170
+    - 3/0/171
+    - 3/0/172
+    - 3/0/237
+    - 3/1/125
+    - 3/1/126
+    - 3/1/135
+    - 3/1/136
+    - 3/1/145
+    - 3/1/146
+    - 3/1/155
+    - 3/1/156
+    - 3/1/157
+    - 3/1/158
+    - 3/1/170
+    - 3/1/171
+    - 3/1/172
+    - 3/1/173
+    - 3/1/236
+    - 3/1/237
+    - 3/2/125
+    - 3/2/135
+    - 3/2/145
+    - 3/2/155
+    - 3/2/156
+    - 3/2/157
+    - 3/2/170
+    - 3/2/171
+    - 3/2/172
+    - 3/2/237
+    - 3/3/125
+    - 3/3/135
+    - 3/3/145
+    - 3/3/155
+    - 3/3/156
+    - 3/3/157
+    - 3/3/170
+    - 3/3/171
+    - 3/3/172
+    - 3/3/237
+    - 3/4/125
+    - 3/4/135
+    - 3/4/145
+    - 3/4/155
+    - 3/4/156
+    - 3/4/170
+    - 3/4/171
+    - 3/5/125
+    - 3/5/135
+    - 3/5/145
+    - 3/5/155
+    - 3/5/156
+    - 3/5/157
+    - 3/5/170
+    - 3/5/171
+    - 3/5/172
+    - 3/5/237
+    - 3/6/125
+    - 3/6/135
+    - 3/6/145
+    - 3/6/155
+    - 3/6/156
+    - 3/6/170
+    - 3/6/171
+    - 3/7/125
+    - 3/7/126
+    - 3/7/127
+    - 3/7/128
+    - 3/7/135
+    - 3/7/136
+    - 3/7/137
+    - 3/7/138
+    - 3/7/145
+    - 3/7/146
+    - 3/7/147
+    - 3/7/148
+    - 3/7/155
+    - 3/7/156
+    - 3/7/157
+    - 3/7/158
+    - 3/7/159
+    - 3/7/160
+    - 3/7/161
+    - 3/7/162
+    - 3/7/170
+    - 3/7/171
+    - 3/7/172
+    - 3/7/173
+    - 3/7/174
+    - 3/7/175
+    - 3/7/176
+    - 3/7/177
+    - 3/7/236
+    - 3/7/238
+    - 4/3/80
+    - 4/3/125
+    - 4/3/135
+    - 4/3/145
+    - 4/3/170
+    - 6/2/4
+    - 6/5/2
+    - 8/5/125
+    - 8/5/135
+    - 8/5/145
+    - 8/5/155
+    - 8/5/170
+    - 13/0/1
+    - 13/0/2
+- individual_address: 1.1.43
+  name: UP-Tasterinterface 6-fach
+  description: "BA3 - Binär Pot. Frei Neben - "
+  manufacturer: MDT technologies GmbH
+  product: Universal interface 6-fold
+  order_number: BE-06001.01
+  room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
+  com_objects_configured: 6
+  linked_group_addresses:
+    - 8/5/125
+    - 8/5/135
+    - 8/5/136
+    - 8/5/145
+    - 8/5/155
+    - 8/5/170
+- individual_address: 1.1.60
+  name: Taster 6-fach
+  description: "T2 - Taster Eingang Wohnzimmer - Flur - "
+  manufacturer: MDT technologies GmbH
+  product: BE-TA5506.01 Push button 6-fold
+  order_number: BE-TA5506.01
+  room: Hausbau / Haus / 02 Erdgeschoss / 01 Flur
+  com_objects_configured: 6
+  linked_group_addresses:
+    - 1/0/50
+    - 1/0/235
+    - 1/4/50
+    - 10/0/0
+- individual_address: 1.1.61
+  name: Glastaster 6-fach x 4 Ebenen
+  description: "T1 - Taster Hauseingang - Flur - "
+  manufacturer: MDT technologies GmbH
+  product: BE-GT20x.01 Glass Push Button II Smart
+  order_number: BE-GT20x.01
+  room: Hausbau / Haus / 02 Erdgeschoss / 01 Flur
+  com_objects_configured: 33
+  linked_group_addresses:
+    - 1/0/50
+    - 1/0/70
+    - 1/0/180
+    - 1/0/181
+    - 1/0/190
+    - 1/0/195
+    - 1/1/70
+    - 1/1/180
+    - 1/1/181
+    - 1/1/190
+    - 1/1/195
+    - 2/0/1
+    - 2/1/1
+    - 6/1/3
+    - 6/2/4
+    - 6/5/2
+    - 10/0/0
+    - 10/1/16
+    - 10/1/17
+    - 12/0/45
+    - 12/0/46
+    - 12/0/47
+    - 13/0/1
+    - 13/2/0
+    - 13/2/2
+    - 13/4/0
+    - 13/4/1
+    - 13/4/2
+    - 13/4/3
+    - 13/5/0
+- individual_address: 1.1.62
+  name: LED Anzeige Glas
+  description: "L1 - LED Anzeige - "
+  manufacturer: MDT technologies GmbH
+  product: SCN-GLED1x.01 Glass LED Indicator
+  order_number: SCN-GLED1x.01
+  room: Hausbau / Haus / 02 Erdgeschoss / 01 Flur
+  com_objects_configured: 23
+  linked_group_addresses:
+    - 12/1/47
+    - 12/1/48
+    - 12/1/49
+    - 12/1/50
+    - 12/1/51
+    - 12/1/52
+    - 12/1/53
+    - 12/1/54
+    - 12/1/55
+    - 12/1/56
+    - 12/1/57
+    - 12/1/58
+    - 12/1/59
+    - 12/1/60
+    - 12/1/61
+    - 12/1/62
+    - 12/1/63
+    - 12/1/64
+    - 12/1/65
+    - 12/1/66
+    - 12/1/67
+    - 12/1/68
+    - 13/2/0
+- individual_address: 1.1.63
+  name: Taster 6-fach
+  description: "T3 - Taster - Gästetoilette - "
+  manufacturer: MDT technologies GmbH
+  product: BE-TA5506.01 Push button 6-fold
+  order_number: BE-TA5506.01
+  room: Hausbau / Haus / 02 Erdgeschoss / 03 Gästetoilette
+  com_objects_configured: 5
+  linked_group_addresses:
+    - 1/0/78
+    - 1/4/78
+    - 3/7/76
+    - 10/0/0
+- individual_address: 1.1.64
+  name: Glastaster 6-fach x 4 Ebenen
+  description: "T5 - Taster Terrasse - Wohnzimmer - "
+  manufacturer: MDT technologies GmbH
+  product: BE-GT20x.01 Glass Push Button II Smart
+  order_number: BE-GT20x.01
+  room: Hausbau / Haus / 02 Erdgeschoss / 08 Wohnzimmer
+  com_objects_configured: 37
+  linked_group_addresses:
+    - 1/0/89
+    - 1/1/89
+    - 3/0/80
+    - 3/0/83
+    - 3/0/85
+    - 3/2/80
+    - 3/2/83
+    - 3/2/85
+    - 3/4/80
+    - 3/4/83
+    - 3/4/85
+    - 3/5/80
+    - 3/5/83
+    - 3/5/85
+    - 6/2/4
+    - 6/5/2
+    - 8/0/80
+    - 10/0/0
+    - 10/1/1
+    - 10/1/2
+    - 10/1/3
+    - 10/1/50
+    - 10/1/51
+    - 12/0/83
+    - 12/0/84
+    - 12/0/85
+    - 13/0/0
+    - 13/0/1
+    - 13/2/0
+    - 13/4/0
+    - 13/4/1
+    - 13/4/3
+    - 13/5/0
+- individual_address: 1.1.65
+  name: Glastaster 6-fach x 4 Ebenen + Temperatur
+  description: "T4 - Taster Eingang - Wohnzimmer - "
+  manufacturer: MDT technologies GmbH
+  product: BE-GT2Tx.01 Glas Push Button II Smart with temperature sensor
+  order_number: BE-GT2Tx.01
+  room: Hausbau / Haus / 02 Erdgeschoss / 08 Wohnzimmer
+  com_objects_configured: 39
+  linked_group_addresses:
+    - 1/0/89
+    - 1/1/89
+    - 3/0/80
+    - 3/0/83
+    - 3/0/85
+    - 3/2/80
+    - 3/2/83
+    - 3/2/85
+    - 3/4/80
+    - 3/4/83
+    - 3/4/85
+    - 3/5/80
+    - 3/5/83
+    - 3/5/85
+    - 6/1/0
+    - 6/2/4
+    - 6/5/2
+    - 7/3/80
+    - 8/0/80
+    - 8/0/83
+    - 10/0/0
+    - 10/1/1
+    - 10/1/2
+    - 10/1/3
+    - 12/0/80
+    - 12/0/81
+    - 12/0/82
+    - 13/0/1
+    - 13/2/0
+    - 13/4/0
+    - 13/4/1
+    - 13/4/3
+    - 13/5/0
+- individual_address: 1.1.66
+  name: Glastaster 6-fach x 4 Ebenen + Temperatur
+  description: "T6 - Taster Eingang - Küche - \n"
+  manufacturer: MDT technologies GmbH
+  product: BE-GT2Tx.01 Glas Push Button II Smart with temperature sensor
+  order_number: BE-GT2Tx.01
+  room: Hausbau / Haus / 02 Erdgeschoss / 04 Küche
+  com_objects_configured: 40
+  linked_group_addresses:
+    - 1/0/101
+    - 1/0/110
+    - 1/1/101
+    - 1/1/110
+    - 3/0/85
+    - 3/0/95
+    - 3/0/110
+    - 3/2/85
+    - 3/2/95
+    - 3/2/110
+    - 3/4/85
+    - 3/4/95
+    - 3/4/110
+    - 3/5/85
+    - 3/5/95
+    - 3/5/110
+    - 6/2/4
+    - 6/5/2
+    - 8/0/95
+    - 8/0/96
+    - 10/0/0
+    - 10/1/9
+    - 10/1/11
+    - 10/1/12
+    - 10/1/13
+    - 12/0/98
+    - 12/0/99
+    - 12/0/100
+    - 13/0/0
+    - 13/0/1
+    - 13/2/0
+    - 13/4/0
+    - 13/4/1
+    - 13/4/2
+    - 13/4/3
+    - 13/5/0
+- individual_address: 1.1.67
+  name: Taster 6-fach
+  description: "T7 - Taster Terrassentür - Esszimmer - "
+  manufacturer: MDT technologies GmbH
+  product: BE-TA5506.01 Push button 6-fold
+  order_number: BE-TA5506.01
+  room: Hausbau / Haus / 02 Erdgeschoss / 06 Esszimmer
+  com_objects_configured: 8
+  linked_group_addresses:
+    - 1/0/110
+    - 1/1/110
+    - 1/2/110
+    - 1/4/110
+    - 3/0/110
+    - 3/2/110
+    - 10/0/0
+- individual_address: 1.1.68
+  name: Glastaster 6-fach x 4 Ebenen + Temperatur
+  description: "T8 - Taster Terrassentür - Küche - \n"
+  manufacturer: MDT technologies GmbH
+  product: BE-GT2Tx.01 Glas Push Button II Smart with temperature sensor
+  order_number: BE-GT2Tx.01
+  room: Hausbau / Haus / 02 Erdgeschoss / 04 Küche
+  com_objects_configured: 41
+  linked_group_addresses:
+    - 1/0/101
+    - 1/0/208
+    - 1/1/101
+    - 1/1/208
+    - 3/0/85
+    - 3/0/95
+    - 3/0/110
+    - 3/2/85
+    - 3/2/95
+    - 3/2/110
+    - 3/4/85
+    - 3/4/95
+    - 3/4/110
+    - 3/5/85
+    - 3/5/95
+    - 3/5/110
+    - 6/2/4
+    - 6/5/2
+    - 8/0/95
+    - 8/0/96
+    - 10/0/0
+    - 10/1/11
+    - 10/1/12
+    - 10/1/13
+    - 10/1/47
+    - 10/1/51
+    - 12/0/95
+    - 12/0/96
+    - 12/0/97
+    - 13/0/0
+    - 13/0/1
+    - 13/2/0
+    - 13/4/0
+    - 13/4/1
+    - 13/4/3
+    - 13/5/0
+- individual_address: 1.1.69
+  name: Glastaster 6-fach x 4 Ebenen + Temperatur
+  description: "T13 - Taster Eingang - Schlafzimmer\n"
+  manufacturer: MDT technologies GmbH
+  product: BE-GT2Tx.01 Glas Push Button II Smart with temperature sensor
+  order_number: BE-GT2Tx.01
+  room: Hausbau / Haus / 03 Obergeschoss / 02 Schlafzimmer
+  com_objects_configured: 38
+  linked_group_addresses:
+    - 1/0/163
+    - 1/0/244
+    - 1/1/244
+    - 1/3/163
+    - 1/4/163
+    - 3/0/155
+    - 3/0/156
+    - 3/0/157
+    - 3/2/155
+    - 3/2/156
+    - 3/2/157
+    - 3/4/145
+    - 3/4/155
+    - 3/4/157
+    - 3/6/155
+    - 3/6/156
+    - 3/6/157
+    - 6/1/0
+    - 6/2/4
+    - 6/5/0
+    - 8/0/155
+    - 10/0/0
+    - 10/1/26
+    - 10/1/27
+    - 10/1/28
+    - 12/0/156
+    - 12/0/157
+    - 13/0/0
+    - 13/0/1
+    - 13/2/7
+    - 13/4/0
+    - 13/4/1
+    - 13/4/3
+    - 13/5/0
+- individual_address: 1.1.70
+  name: Glastaster 6-fach x 4 Ebenen + Temperatur
+  description: "T15 - Taster Bett Matthias - Schlafzimmer\n\n"
+  manufacturer: MDT technologies GmbH
+  product: BE-GT2Tx.01 Glas Push Button II Smart with temperature sensor
+  order_number: BE-GT2Tx.01
+  room: Hausbau / Haus / 03 Obergeschoss / 02 Schlafzimmer
+  com_objects_configured: 43
+  linked_group_addresses:
+    - 1/0/158
+    - 1/0/163
+    - 1/1/158
+    - 1/1/163
+    - 1/3/158
+    - 1/4/158
+    - 3/0/155
+    - 3/0/156
+    - 3/0/157
+    - 3/2/155
+    - 3/2/156
+    - 3/2/157
+    - 3/4/155
+    - 3/4/156
+    - 3/4/157
+    - 3/6/155
+    - 3/6/156
+    - 3/6/157
+    - 6/2/4
+    - 6/5/0
+    - 7/1/155
+    - 8/0/155
+    - 8/0/156
+    - 10/0/0
+    - 10/1/26
+    - 10/1/27
+    - 10/1/29
+    - 12/0/158
+    - 12/0/159
+    - 12/0/160
+    - 13/0/1
+    - 13/2/0
+    - 13/2/7
+    - 13/2/9
+    - 13/4/0
+    - 13/4/1
+    - 13/4/2
+    - 13/4/3
+    - 13/5/0
+- individual_address: 1.1.71
+  name: Glastaster 6-fach x 4 Ebenen
+  description: T14 - Taster Bett Annina - Schlafzimmer
+  manufacturer: MDT technologies GmbH
+  product: BE-GT20x.01 Glass Push Button II Smart
+  order_number: BE-GT20x.01
+  room: Hausbau / Haus / 03 Obergeschoss / 02 Schlafzimmer
+  com_objects_configured: 40
+  linked_group_addresses:
+    - 1/0/158
+    - 1/0/159
+    - 1/0/163
+    - 1/1/159
+    - 1/1/163
+    - 1/3/159
+    - 1/4/159
+    - 3/0/155
+    - 3/0/156
+    - 3/0/157
+    - 3/2/155
+    - 3/2/156
+    - 3/2/157
+    - 3/4/155
+    - 3/4/156
+    - 3/5/155
+    - 3/5/156
+    - 3/5/157
+    - 6/1/0
+    - 6/2/4
+    - 6/5/0
+    - 10/0/0
+    - 10/1/26
+    - 10/1/27
+    - 10/1/29
+    - 12/0/159
+    - 12/0/160
+    - 13/0/1
+    - 13/2/0
+    - 13/2/7
+    - 13/2/10
+    - 13/4/0
+    - 13/4/1
+    - 13/4/2
+    - 13/4/3
+    - 13/5/0
+- individual_address: 1.1.72
+  name: Glastaster 6-fach x 4 Ebenen
+  description: "T16 - Taster Eingang - Elternbad - "
+  manufacturer: MDT technologies GmbH
+  product: BE-GT20x.01 Glass Push Button II Smart
+  order_number: BE-GT20x.01
+  room: Hausbau / Haus / 03 Obergeschoss / 03 Elternbad
+  com_objects_configured: 37
+  linked_group_addresses:
+    - 1/0/177
+    - 3/0/170
+    - 3/0/171
+    - 3/0/172
+    - 3/2/170
+    - 3/2/171
+    - 3/2/172
+    - 3/4/170
+    - 3/4/171
+    - 3/6/170
+    - 3/6/171
+    - 3/6/172
+    - 4/2/171
+    - 4/3/171
+    - 6/1/0
+    - 6/2/4
+    - 6/5/0
+    - 10/0/0
+    - 10/1/31
+    - 10/1/32
+    - 10/1/34
+    - 10/1/60
+    - 12/0/171
+    - 12/0/172
+    - 13/0/0
+    - 13/0/1
+    - 13/2/13
+    - 13/4/0
+    - 13/4/1
+    - 13/4/2
+    - 13/4/3
+    - 13/5/0
+- individual_address: 1.1.73
+  name: Glastaster 6-fach x 4 Ebenen + Temperatur
+  description: "T11 - Taster Eingang - Kinderzimmer - \n"
+  manufacturer: MDT technologies GmbH
+  product: BE-GT2Tx.01 Glas Push Button II Smart with temperature sensor
+  order_number: BE-GT2Tx.01
+  room: Hausbau / Haus / 03 Obergeschoss / 04 Kinderzimmer
+  com_objects_configured: 27
+  linked_group_addresses:
+    - 1/0/138
+    - 1/1/138
+    - 3/0/135
+    - 3/2/135
+    - 3/4/135
+    - 3/6/135
+    - 6/2/4
+    - 6/5/2
+    - 8/0/135
+    - 8/0/136
+    - 10/0/0
+    - 10/1/36
+    - 10/1/37
+    - 10/1/38
+    - 12/0/135
+    - 12/0/136
+    - 12/0/137
+    - 13/0/0
+    - 13/0/1
+    - 13/2/0
+    - 13/4/0
+    - 13/4/1
+    - 13/4/3
+    - 13/5/0
+- individual_address: 1.1.74
+  name: Taster 6-fach
+  description: "T23 - Taster Empore - Kinderzimmer - "
+  manufacturer: MDT technologies GmbH
+  product: BE-TA5506.01 Push button 6-fold
+  order_number: BE-TA5506.01
+  room: Hausbau / Haus / 03 Obergeschoss / 05 Empore
+  com_objects_configured: 6
+  linked_group_addresses:
+    - 1/0/138
+    - 3/0/135
+    - 3/2/135
+    - 10/0/0
+- individual_address: 1.1.75
+  name: Taster 6-fach
+  description: "T12 - Taster - Kinderbad - "
+  manufacturer: MDT technologies GmbH
+  product: BE-TA5506.01 Push button 6-fold
+  order_number: BE-TA5506.01
+  room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad
+  com_objects_configured: 9
+  linked_group_addresses:
+    - 1/0/146
+    - 1/0/147
+    - 1/0/148
+    - 1/1/146
+    - 1/1/147
+    - 1/1/148
+    - 3/0/145
+    - 3/2/145
+    - 4/2/146
+- individual_address: 1.1.76
+  name: Taster 6-fach
+  description: "T9 - Taster Treppenaufgang - Galerie - "
+  manufacturer: MDT technologies GmbH
+  product: BE-TA5506.01 Push button 6-fold
+  order_number: BE-TA5506.01
+  room: Hausbau / Haus / 03 Obergeschoss / 01 Galerie
+  com_objects_configured: 8
+  linked_group_addresses:
+    - 1/0/130
+    - 1/0/235
+    - 1/1/130
+    - 1/4/130
+    - 3/0/125
+    - 3/2/125
+    - 10/0/0
+- individual_address: 1.1.77
+  name: Taster 6-fach
+  description: "T10 - Taster Schreibtisch - Galerie - "
+  manufacturer: MDT technologies GmbH
+  product: BE-TA5506.01 Push button 6-fold
+  order_number: BE-TA5506.01
+  room: Hausbau / Haus / 03 Obergeschoss / 01 Galerie
+  com_objects_configured: 6
+  linked_group_addresses:
+    - 1/0/130
+    - 1/4/130
+    - 3/0/125
+    - 3/2/125
+    - 10/0/0
+- individual_address: 1.1.78
+  name: Glastaster 6-fach x 4 Ebenen
+  description: "T17 - Taster Eingang - Ruheraum - "
+  manufacturer: MDT technologies GmbH
+  product: BE-GT20x.01 Glass Push Button II Smart
+  order_number: BE-GT20x.01
+  room: Hausbau / Haus / 01 Untergeschoss / 04 Ruheraum
+  com_objects_configured: 26
+  linked_group_addresses:
+    - 1/0/18
+    - 4/2/16
+    - 4/3/16
+    - 6/1/0
+    - 6/2/4
+    - 7/3/15
+    - 8/0/19
+    - 10/0/0
+    - 10/1/41
+    - 10/1/42
+    - 10/1/43
+    - 10/1/44
+    - 12/0/16
+    - 12/0/17
+    - 13/0/0
+    - 13/0/1
+    - 13/2/0
+    - 13/4/0
+    - 13/4/1
+    - 13/4/2
+    - 13/4/3
+    - 13/5/0
+- individual_address: 1.1.79
+  name: Taster 6-fach
+  description: "T18 - Taster Außentür - Ruheraum - "
+  manufacturer: MDT technologies GmbH
+  product: BE-TA5506.01 Push button 6-fold
+  order_number: BE-TA5506.01
+  room: Hausbau / Haus / 01 Untergeschoss / 04 Ruheraum
+  com_objects_configured: 7
+  linked_group_addresses:
+    - 1/0/239
+    - 2/0/210
+    - 2/1/210
+    - 10/0/0
+- individual_address: 1.1.80
+  name: Taster 6-fach
+  description: "T19 - Taster - Gästebad - "
+  manufacturer: MDT technologies GmbH
+  product: BE-TA5506.01 Push button 6-fold
+  order_number: BE-TA5506.01
+  room: Hausbau / Haus / 01 Untergeschoss / 04 Ruheraum
+  com_objects_configured: 3
+  linked_group_addresses:
+    - 1/0/36
+    - 1/0/37
+    - 4/2/36
+- individual_address: 1.1.81
+  name: Glastaster 6-fach x 4 Ebenen + Temperatur
+  description: "T22 - Taster Gästetrakt - Ruheraum  \n"
+  manufacturer: MDT technologies GmbH
+  product: BE-GT2Tx.01 Glas Push Button II Smart with temperature sensor
+  order_number: BE-GT2Tx.01
+  room: Hausbau / Haus / 01 Untergeschoss / 06 Gästebad
+  com_objects_configured: 35
+  linked_group_addresses:
+    - 1/0/18
+    - 1/0/35
+    - 1/1/18
+    - 1/1/35
+    - 4/1/30
+    - 4/1/35
+    - 4/2/16
+    - 4/3/16
+    - 4/6/30
+    - 4/6/35
+    - 4/7/235
+    - 7/0/16
+    - 7/3/15
+    - 8/0/19
+    - 8/0/30
+    - 8/0/35
+    - 10/0/0
+    - 10/1/41
+    - 10/1/42
+    - 13/0/0
+    - 13/0/1
+    - 13/2/0
+    - 13/2/11
+    - 13/2/12
+- individual_address: 1.1.100
+  name: Präsenzmelder groß/Glas
+  description: "B1 - Präsenzmelder - Flur - "
+  manufacturer: MDT technologies GmbH
+  product: SCN-G360K3.02 Glas Presence Detector CL 3S
+  order_number: SCN-G360K3.02
+  room: Hausbau / Haus / 02 Erdgeschoss / 01 Flur
+  com_objects_configured: 12
+  linked_group_addresses:
+    - 1/0/50
+    - 1/2/70
+    - 7/0/47
+    - 7/0/48
+    - 7/3/45
+    - 8/0/46
+    - 8/3/45
+    - 10/0/0
+    - 13/2/0
+- individual_address: 1.1.101
+  name: Bewegungsmelder
+  description: "B2 - Bewegungsmelder - Kinderbad - "
+  manufacturer: MDT technologies GmbH
+  product: SCN-BWM55.01 Motion Detector 180°
+  order_number: SCN-BWM55.01
+  room: Hausbau / Haus / 02 Erdgeschoss / 02 Garderobe
+  com_objects_configured: 6
+  linked_group_addresses:
+    - 1/0/145
+    - 7/1/145
+    - 7/2/145
+    - 7/3/145
+    - 10/0/0
+    - 13/2/0
+- individual_address: 1.1.102
+  name: Präsenzmelder klein
+  description: "B3 - Präsenzmelder - Gästetoilette - "
+  manufacturer: B.E.G.
+  product: PD11-KNX-FLAT-DX-DE
+  order_number: "93392"
+  room: Hausbau / Haus / 02 Erdgeschoss / 03 Gästetoilette
+  com_objects_configured: 5
+  linked_group_addresses:
+    - 1/0/78
+    - 1/0/235
+    - 1/0/243
+    - 7/0/75
+    - 8/0/75
+    - 8/3/75
+    - 10/0/0
+- individual_address: 1.1.103
+  name: Präsenzmelder sehr groß
+  description: "B4 - Präsenzmelder - Wohnzimmer - "
+  manufacturer: MDT technologies GmbH
+  product: SCN-P360K4.02 Presence Detector CL 4S
+  order_number: SCN-P360K4.02
+  room: Hausbau / Haus / 02 Erdgeschoss / 08 Wohnzimmer
+  com_objects_configured: 15
+  linked_group_addresses:
+    - 1/0/89
+    - 1/0/101
+    - 1/0/235
+    - 1/0/243
+    - 7/0/81
+    - 7/0/82
+    - 7/0/83
+    - 7/3/80
+    - 8/3/80
+    - 10/0/0
+    - 13/2/0
+    - 13/2/6
+- individual_address: 1.1.105
+  name: Präsenzmelder sehr groß
+  description: "B8 - Präsenzmelder - Schlafzimmer - "
+  manufacturer: MDT technologies GmbH
+  product: SCN-P360K4.02 Presence Detector CL 4S
+  order_number: SCN-P360K4.02
+  room: Hausbau / Haus / 03 Obergeschoss / 02 Schlafzimmer
+  com_objects_configured: 10
+  linked_group_addresses:
+    - 1/0/163
+    - 1/0/237
+    - 1/0/243
+    - 1/0/244
+    - 7/0/155
+    - 7/0/156
+    - 7/3/155
+    - 8/3/155
+    - 10/0/0
+    - 13/2/7
+- individual_address: 1.1.106
+  name: Bewegungsmelder
+  description: "B9 - Bewegungsmelder - Schlafzimmer Bett - "
+  manufacturer: MDT technologies GmbH
+  product: SCN-BWM55.01 Motion Detector 180°
+  order_number: SCN-BWM55.01
+  room: Hausbau / Haus / 03 Obergeschoss / 02 Schlafzimmer
+  com_objects_configured: 5
+  linked_group_addresses:
+    - 1/2/160
+    - 7/1/155
+    - 10/0/0
+    - 13/2/7
+- individual_address: 1.1.107
+  name: Präsenzmelder sehr groß
+  description: "B10 - Präsenzmelder - Elternbad - "
+  manufacturer: MDT technologies GmbH
+  product: SCN-P360K4.02 Presence Detector CL 4S
+  order_number: SCN-P360K4.02
+  room: Hausbau / Haus / 03 Obergeschoss / 01 Galerie
+  com_objects_configured: 12
+  linked_group_addresses:
+    - 1/0/177
+    - 1/0/237
+    - 1/0/243
+    - 1/0/244
+    - 7/0/172
+    - 7/3/170
+    - 8/3/170
+    - 10/0/0
+    - 13/2/13
+- individual_address: 1.1.108
+  name: Präsenzmelder groß/Glas
+  description: "B7 - Präsenzmelder - Galerie - "
+  manufacturer: MDT technologies GmbH
+  product: SCN-G360K3.02 Glas Presence Detector CL 3S
+  order_number: SCN-G360K3.02
+  room: Hausbau / Haus / 03 Obergeschoss / 03 Elternbad
+  com_objects_configured: 12
+  linked_group_addresses:
+    - 1/0/130
+    - 7/0/127
+    - 8/0/126
+    - 8/3/125
+    - 10/0/0
+    - 13/2/0
+- individual_address: 1.1.109
+  name: Bewegungsmelder
+  description: "B11 - Bewegungsmelder - Kellertreppe - "
+  manufacturer: MDT technologies GmbH
+  product: SCN-BWM55.01 Motion Detector 180°
+  order_number: SCN-BWM55.01
+  room: Hausbau / Haus / 01 Untergeschoss / 01 Kellertreppe
+  com_objects_configured: 5
+  linked_group_addresses:
+    - 1/0/7
+    - 7/1/7
+    - 8/3/7
+    - 10/0/0
+    - 13/2/0
+- individual_address: 1.1.110
+  name: Präsenzmelder klein - Aufputz
+  description: "B12 - Präsenzmelder - Kellerabgang - "
+  manufacturer: MDT technologies GmbH
+  product: SCN-P360D3.02 Presence Detector 3S
+  order_number: SCN-P360D3.02
+  room: Hausbau / Haus / 01 Untergeschoss / 01 Kellertreppe
+  com_objects_configured: 5
+  linked_group_addresses:
+    - 1/0/8
+    - 7/0/7
+    - 7/2/7
+    - 10/0/0
+    - 13/2/0
+- individual_address: 1.1.111
+  name: Präsenzmelder sehr groß
+  description: "B13 - Präsenzmelder - Ruheraum - "
+  manufacturer: MDT technologies GmbH
+  product: SCN-P360K4.02 Presence Detector CL 4S
+  order_number: SCN-P360K4.02
+  room: Hausbau / Haus / 01 Untergeschoss / 04 Ruheraum
+  com_objects_configured: 7
+  linked_group_addresses:
+    - 7/0/16
+    - 7/0/18
+    - 7/0/19
+    - 7/3/15
+    - 8/3/15
+    - 10/0/0
+    - 13/2/11
+- individual_address: 1.1.130
+  name: Heizungsaktor 4-fach
+  description: "HA1 - Heizung EG - "
+  manufacturer: MDT technologies GmbH
+  product: AKH-0400.02 Heating Actuator 4-fold, 2SU MDRC, 24/230 VAC
+  order_number: AKH-0400.02
+  room: Hausbau / Haus / 02 Erdgeschoss / 01 Flur / Heizkreisverteiler
+  com_objects_configured: 62
+  linked_group_addresses:
+    - 4/0/45
+    - 4/0/75
+    - 4/0/80
+    - 4/0/95
+    - 4/1/45
+    - 4/1/75
+    - 4/1/80
+    - 4/1/95
+    - 4/3/45
+    - 4/3/75
+    - 4/3/80
+    - 4/3/95
+    - 4/4/45
+    - 4/4/75
+    - 4/4/80
+    - 4/4/95
+    - 4/4/235
+    - 4/5/45
+    - 4/5/75
+    - 4/5/80
+    - 4/5/95
+    - 4/6/45
+    - 4/6/75
+    - 4/6/80
+    - 4/6/95
+    - 4/7/45
+    - 4/7/46
+    - 4/7/47
+    - 4/7/75
+    - 4/7/76
+    - 4/7/77
+    - 4/7/80
+    - 4/7/81
+    - 4/7/82
+    - 4/7/95
+    - 4/7/96
+    - 4/7/97
+    - 8/0/46
+    - 8/0/75
+    - 8/0/80
+    - 8/0/95
+    - 10/0/0
+    - 13/2/1
+- individual_address: 1.1.131
+  name: Heizungsaktor 8-fach
+  description: "HA2 - Heizung OG - "
+  manufacturer: MDT technologies GmbH
+  product: AKH-0800.02 Heating Actuator 8-fold, 4SU MDRC, 24/230 VAC
+  order_number: AKH-0800.02
+  room: Hausbau / Haus / 03 Obergeschoss / 01 Galerie / Heizkreisverteiler
+  com_objects_configured: 86
+  linked_group_addresses:
+    - 4/0/125
+    - 4/0/135
+    - 4/0/145
+    - 4/0/155
+    - 4/0/170
+    - 4/1/125
+    - 4/1/135
+    - 4/1/145
+    - 4/1/155
+    - 4/1/170
+    - 4/2/146
+    - 4/2/171
+    - 4/3/125
+    - 4/3/135
+    - 4/3/145
+    - 4/3/146
+    - 4/3/155
+    - 4/3/170
+    - 4/3/171
+    - 4/4/125
+    - 4/4/135
+    - 4/4/145
+    - 4/4/155
+    - 4/4/170
+    - 4/4/235
+    - 4/5/125
+    - 4/5/135
+    - 4/5/145
+    - 4/5/155
+    - 4/5/170
+    - 4/6/125
+    - 4/6/135
+    - 4/6/145
+    - 4/6/155
+    - 4/6/170
+    - 4/7/125
+    - 4/7/126
+    - 4/7/127
+    - 4/7/135
+    - 4/7/136
+    - 4/7/137
+    - 4/7/145
+    - 4/7/146
+    - 4/7/147
+    - 4/7/148
+    - 4/7/155
+    - 4/7/156
+    - 4/7/157
+    - 4/7/170
+    - 4/7/171
+    - 4/7/172
+    - 4/7/173
+    - 8/0/126
+    - 8/0/136
+    - 8/0/146
+    - 8/0/155
+    - 8/0/171
+    - 10/0/0
+    - 13/2/1
+- individual_address: 1.1.132
+  name: Heizungsaktor 8-fach
+  description: "HA3 - Heizung UG - "
+  manufacturer: MDT technologies GmbH
+  product: AKH-0800.02 Heating Actuator 8-fold, 4SU MDRC, 24/230 VAC
+  order_number: AKH-0800.02
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Heizkreisverteiler
+  com_objects_configured: 83
+  linked_group_addresses:
+    - 4/0/1
+    - 4/0/7
+    - 4/0/15
+    - 4/0/30
+    - 4/0/35
+    - 4/1/1
+    - 4/1/7
+    - 4/1/15
+    - 4/1/30
+    - 4/1/35
+    - 4/2/16
+    - 4/2/36
+    - 4/3/1
+    - 4/3/7
+    - 4/3/15
+    - 4/3/16
+    - 4/3/30
+    - 4/3/35
+    - 4/3/36
+    - 4/4/1
+    - 4/4/7
+    - 4/4/15
+    - 4/4/30
+    - 4/4/35
+    - 4/4/235
+    - 4/5/1
+    - 4/5/7
+    - 4/5/15
+    - 4/5/30
+    - 4/5/35
+    - 4/6/1
+    - 4/6/7
+    - 4/6/15
+    - 4/6/30
+    - 4/6/35
+    - 4/7/1
+    - 4/7/2
+    - 4/7/3
+    - 4/7/7
+    - 4/7/8
+    - 4/7/9
+    - 4/7/15
+    - 4/7/16
+    - 4/7/17
+    - 4/7/18
+    - 4/7/30
+    - 4/7/31
+    - 4/7/32
+    - 4/7/35
+    - 4/7/36
+    - 4/7/37
+    - 4/7/38
+    - 4/7/235
+    - 8/0/1
+    - 8/0/19
+    - 8/0/30
+    - 8/0/35
+    - 8/0/46
+    - 13/2/1
+- individual_address: 1.1.133
+  name: Wetterstation
+  description: WS1 - Wetterstation
+  manufacturer: Albrecht Jung
+  product: Wetterstation Universal
+  order_number: 2225 WSU
+  room: Hausbau / Haus / 04 Außen / Dach
+  com_objects_configured: 26
+  linked_group_addresses:
+    - 6/0/0
+    - 6/0/1
+    - 6/1/0
+    - 6/1/1
+    - 6/1/2
+    - 6/2/0
+    - 6/2/1
+    - 6/2/2
+    - 6/2/3
+    - 6/2/4
+    - 6/2/5
+    - 6/2/6
+    - 6/3/0
+    - 6/3/1
+    - 6/3/2
+    - 6/3/3
+    - 6/4/0
+    - 6/5/0
+    - 6/5/1
+    - 6/6/12
+    - 6/6/13
+    - 6/7/0
+    - 6/7/1
+    - 13/3/0
+    - 13/3/1
+    - 13/3/2
+- individual_address: 1.1.134
+  name: ""
+  description: "LA1 - Lüftungsanlage - "
+  manufacturer: Zehnder Group International AG
+  product: Zehnder ComfoConnect KNX C
+  order_number: "655011120"
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum
+  com_objects_configured: 45
+  linked_group_addresses:
+    - 5/0/0
+    - 5/0/1
+    - 5/1/0
+    - 5/1/1
+    - 5/1/2
+    - 5/1/3
+    - 5/1/4
+    - 5/1/5
+    - 5/1/6
+    - 5/1/7
+    - 5/1/8
+    - 5/1/9
+    - 5/1/10
+    - 5/1/11
+    - 5/1/12
+    - 5/2/0
+    - 5/2/1
+    - 5/2/2
+    - 5/2/3
+    - 5/2/4
+    - 5/2/5
+    - 5/2/6
+    - 5/3/0
+    - 5/3/1
+    - 5/3/2
+    - 5/3/3
+    - 5/3/4
+    - 5/3/15
+    - 5/3/80
+    - 5/3/145
+    - 5/3/155
+    - 5/3/170
+    - 5/4/0
+    - 5/5/0
+    - 5/5/1
+    - 5/5/2
+    - 5/6/80
+    - 5/6/155
+    - 8/1/15
+    - 8/1/80
+    - 8/1/145
+    - 8/1/155
+    - 8/1/170
+    - 8/2/80
+    - 8/2/155
+- individual_address: 1.1.135
+  name: BA4 - Binär Pot. Frei Gästezimmer
+  description: ""
+  manufacturer: MDT technologies GmbH
+  product: Universal interface 4-fold
+  order_number: BE-04001.01
+  room: Hausbau / Haus / 01 Untergeschoss / 07 Gästezimmer
+  com_objects_configured: 4
+  linked_group_addresses:
+    - 1/0/30
+    - 1/0/218
+    - 8/5/30
+- individual_address: 1.1.136
+  name: ""
+  description: "EZ1 - Stomzähler Optisch - "
+  manufacturer: Lingg & Janke
+  product: electricity meter EZD FacilityWeb
+  order_number: EZD-FW-22
+  room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
+  com_objects_configured: 16
+  linked_group_addresses:
+    - 8/6/0
+    - 8/6/1
+    - 8/6/2
+    - 8/6/3
+    - 8/6/4
+    - 8/6/5
+    - 8/6/6
+    - 8/6/7
+    - 8/6/8
+    - 8/6/9
+    - 8/6/10
+    - 8/6/11
+    - 8/6/12
+    - 8/6/13
+    - 8/6/14
+    - 8/6/15
+- individual_address: 1.1.137
+  name: WZ2 - Wasserzähler KWZC FacilityWeb
+  description: WZ2 - Wasserzähler Garten
+  manufacturer: Lingg & Janke
+  product: water meter KWZC FacilityWeb
+  order_number: KWZC-FW
+  room: ""
+  com_objects_configured: 4
+  linked_group_addresses:
+    - 8/7/0
+    - 8/7/1
+    - 8/7/2
+    - 8/7/3
+- individual_address: 1.1.138
+  name: Elektrozähler EZD FacilityWeb
+  description: "EZ2 - Stomzähler Direkt - "
+  manufacturer: Lingg & Janke
+  product: electricity meter EZD FacilityWeb
+  order_number: EZD-FW-22
+  room: ""
+  com_objects_configured: 36
+  linked_group_addresses:
+    - 8/6/16
+    - 8/6/17
+    - 8/6/18
+    - 8/6/19
+    - 8/6/20
+    - 8/6/21
+    - 8/6/22
+    - 8/6/23
+    - 8/6/24
+    - 8/6/25
+    - 8/6/26
+    - 8/6/27
+    - 8/6/28
+    - 8/6/29
+    - 8/6/30
+    - 8/6/31
+    - 8/6/32
+    - 8/6/33
+    - 8/6/34
+- individual_address: 1.1.139
+  name: WZ1 - Wasserzähler - Arcus-EDS SK01
+  description: WZ1 - Wasserzähler Haus
+  manufacturer: Arcus-eds
+  product: MBUS SK01
+  order_number: "60400001"
+  room: ""
+  com_objects_configured: 3
+  linked_group_addresses:
+    - 8/7/4
+    - 8/7/5
+    - 8/7/6

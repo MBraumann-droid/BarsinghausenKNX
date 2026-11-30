@@ -1,0 +1,28 @@
+# KNX Secure Schlüssel, Lizenzen & Geheimnisse (NIEMALS versionieren!)
+*.knxkeys
+*.license
+*.lic
+*.key
+*.pfx
+*.p12
+*secret*
+*password*
+*passwort*
+.env
+.env.*
+
+# ETS5/ETS6 interne Live-Datenbank- & Lock-Dateien (gehören nicht ins Git!)
+*.ets5hash
+*.ets6hash
+*.store
+*.bak
+*.tmp
+~$*
+ProjectStore/
+ProductStore/
+
+# Python / OS / Editor
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

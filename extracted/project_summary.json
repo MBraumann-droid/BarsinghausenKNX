@@ -1,0 +1,17 @@
+{
+  "project_name": "Hausbau",
+  "project_id": "P-02C9",
+  "guid": "83bbc196-e8ef-461a-afd5-ff924335f999",
+  "group_address_style": "ThreeLevel",
+  "created_by": "ETS5",
+  "tool_version": "5.7.1428.39779",
+  "last_modified": "2026-11-25T20:51:50.0841811Z",
+  "source_file": "Barsinghausen.knxproj",
+  "source_sha256": "d19feaa333ecdc8842010151f0965d5f0c4e23633874b8d399a2dac0c09f867a",
+  "counts": {
+    "devices": 57,
+    "group_addresses": 1599,
+    "linked_group_addresses": 1135,
+    "dpt_assigned_group_addresses": 1576
+  }
+}

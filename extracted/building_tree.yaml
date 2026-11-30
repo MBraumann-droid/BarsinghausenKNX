@@ -1,0 +1,227 @@
+# Automatisch generiert durch tools/knx_sync.py – nicht manuell bearbeiten
+- name: Hausbau
+  type: Building
+  devices: []
+  children:
+    - name: Haus
+      type: BuildingPart
+      devices: []
+      children:
+        - name: 03 Obergeschoss
+          type: Floor
+          devices: []
+          children:
+            - name: 01 Galerie
+              type: Corridor
+              devices:
+                - 1.1.76
+                - 1.1.77
+                - 1.1.107
+              children:
+                - name: Heizkreisverteiler
+                  type: DistributionBoard
+                  devices:
+                    - 1.1.131
+                  children: []
+            - name: 02 Schlafzimmer
+              type: Room
+              devices:
+                - 1.1.69
+                - 1.1.70
+                - 1.1.71
+                - 1.1.105
+                - 1.1.106
+              children: []
+            - name: 03 Elternbad
+              type: Room
+              devices:
+                - 1.1.72
+                - 1.1.108
+              children: []
+            - name: 04 Kinderzimmer
+              type: Room
+              devices:
+                - 1.1.73
+              children: []
+            - name: 05 Empore
+              type: Room
+              devices:
+                - 1.1.74
+              children: []
+            - name: 06 Kinderbad
+              type: Room
+              devices:
+                - 1.1.75
+              children:
+                - name: Nebenverteiler
+                  type: DistributionBoard
+                  devices:
+                    - 1.1.40
+                    - 1.1.41
+                    - 1.1.42
+                    - 1.1.43
+                  children: []
+        - name: 02 Erdgeschoss
+          type: Floor
+          devices: []
+          children:
+            - name: 08 Wohnzimmer
+              type: Room
+              devices:
+                - 1.1.64
+                - 1.1.65
+                - 1.1.103
+              children: []
+            - name: 04 Küche
+              type: Room
+              devices:
+                - 1.1.66
+                - 1.1.68
+              children: []
+            - name: 06 Esszimmer
+              type: Room
+              devices:
+                - 1.1.67
+              children: []
+            - name: 07 Vorratsraum
+              type: Room
+              devices: []
+              children: []
+            - name: 05 Treppe
+              type: Room
+              devices: []
+              children: []
+            - name: 01 Flur
+              type: Room
+              devices:
+                - 1.1.60
+                - 1.1.61
+                - 1.1.62
+                - 1.1.100
+              children:
+                - name: Heizkreisverteiler
+                  type: DistributionBoard
+                  devices:
+                    - 1.1.130
+                  children: []
+            - name: 02 Garderobe
+              type: Room
+              devices:
+                - 1.1.101
+              children: []
+            - name: 03 Gästetoilette
+              type: Room
+              devices:
+                - 1.1.63
+                - 1.1.102
+              children: []
+        - name: 01 Untergeschoss
+          type: Floor
+          devices: []
+          children:
+            - name: 01 Kellertreppe
+              type: Room
+              devices:
+                - 1.1.109
+                - 1.1.110
+              children: []
+            - name: 04 Ruheraum
+              type: Room
+              devices:
+                - 1.1.78
+                - 1.1.79
+                - 1.1.80
+                - 1.1.111
+              children: []
+            - name: 07 Gästezimmer
+              type: Room
+              devices:
+                - 1.1.135
+              children: []
+            - name: 06 Gästebad
+              type: Room
+              devices:
+                - 1.1.81
+              children: []
+            - name: 02 Abstellraum
+              type: Room
+              devices: []
+              children: []
+            - name: 03 Technikraum
+              type: Room
+              devices:
+                - 1.1.134
+              children:
+                - name: Hauptverteiler
+                  type: DistributionBoard
+                  devices:
+                    - 1.1.1
+                    - 1.1.2
+                    - 1.1.3
+                    - 1.1.4
+                    - 1.1.5
+                    - 1.1.6
+                    - 1.1.7
+                    - 1.1.8
+                    - 1.1.10
+                    - 1.1.11
+                    - 1.1.136
+                  children: []
+                - name: Heizkreisverteiler
+                  type: DistributionBoard
+                  devices:
+                    - 1.1.132
+                  children: []
+            - name: 05 Sauna
+              type: Room
+              devices: []
+              children: []
+        - name: 04 Außen
+          type: BuildingPart
+          devices: []
+          children:
+            - name: 01 Eingangsbereich
+              type: BuildingPart
+              devices: []
+              children: []
+            - name: 03 Küchenseite
+              type: BuildingPart
+              devices: []
+              children: []
+            - name: 04 Wohnzimmerseite
+              type: BuildingPart
+              devices: []
+              children: []
+            - name: 11 Sonstiges
+              type: BuildingPart
+              devices: []
+              children: []
+            - name: 02 Carport
+              type: Room
+              devices: []
+              children: []
+            - name: 05 Terrasse
+              type: Room
+              devices: []
+              children: []
+            - name: 06 Loungeecke
+              type: Room
+              devices: []
+              children: []
+            - name: 07 Ruheterrasse
+              type: Room
+              devices: []
+              children: []
+            - name: 08 Gästeterrasse
+              type: Room
+              devices: []
+              children: []
+            - name: 09 Garten
+              type: Room
+              devices: []
+              children: []
+            - name: Dach
+              type: Room
+              devices:
+                - 1.1.133
+              children: []
