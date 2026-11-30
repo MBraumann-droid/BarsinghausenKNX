@@ -484,7 +484,7 @@
   product: DG/S2.64.1.1 DALI-Gateway,Basic,2f,REG
   order_number: 2CDG 110 199 R0011
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
-  com_objects_configured: 182
+  com_objects_configured: 184
   parameters_configured: 266
   linked_group_addresses:
     - 1/0/45
@@ -689,6 +689,8 @@
     - 1/7/176
     - 1/7/177
     - 1/7/206
+    - 1/7/240
+    - 1/7/241
     - 10/0/0
 - individual_address: 1.1.40
   name: Schaltaktor 16-fach

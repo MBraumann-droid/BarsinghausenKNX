@@ -15307,8 +15307,8 @@
     - ref: P-1263_R-726
       name: P.C[0].T[0].FLT.PowerUpValue
       label: "Helligkeit bei EVG Spannungswiederkehr\n(DALI Power-On Level)"
-      value: "253"
-      display_value: aktueller KNX Wert (253)
+      value: "0"
+      display_value: 0% (AUS) (0)
     - ref: P-1285674299_R-225
       name: P.D..KeyboardEnable
       label: "Manuelle Bedienung freigeben\nObj. \"Man. Bed. Sperren/Status\""
@@ -16342,8 +16342,8 @@
     - ref: P-9169_R-9623
       name: P.C[1].T[0].FLT.PowerUpValue
       label: "Helligkeit bei EVG Spannungswiederkehr\n(DALI Power-On Level)"
-      value: "253"
-      display_value: aktueller KNX Wert (253)
+      value: "0"
+      display_value: 0% (AUS) (0)
     - ref: P-91_R-187
       name: P.C[0].Z[2].GroupValue[6]
       label: Gruppe 7 Szenenwert

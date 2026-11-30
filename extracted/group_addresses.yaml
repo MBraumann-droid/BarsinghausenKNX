@@ -5051,6 +5051,22 @@
   description: ""
   linked_devices:
     - 1.1.11
+- address: 1/7/240
+  name: Beleuchtung - Sonstiges - DALI Ausgang A - Störung EVG Anzahl
+  main_group: Beleuchtung
+  middle_group: Beleuchtung - Sonstiges
+  dpt: "5.010"
+  description: ""
+  linked_devices:
+    - 1.1.11
+- address: 1/7/241
+  name: Beleuchtung - Sonstiges - DALI Ausgang B - Störung EVG Anzahl
+  main_group: Beleuchtung
+  middle_group: Beleuchtung - Sonstiges
+  dpt: "5.010"
+  description: ""
+  linked_devices:
+    - 1.1.11
 - address: 2/0/1
   name: Steckdosen - Schalten - Abstellraum - S74 - Türöffner Nebentür
   main_group: Steckdosen
