@@ -44314,11 +44314,6 @@
       label: bei Nacht (Wert EIN)
       value: "8"
       display_value: Benutzerdefinierte Farbe 3 (8)
-    - ref: P-46_R-332
-      name: SaveScene_0
-      label: Szene speichern
-      value: "1"
-      display_value: speichern (1)
     - ref: P-471_R-2167
       name: LED12_OffNight
       label: bei Nacht (Wert AUS)
@@ -44334,11 +44329,6 @@
       label: Objekt für Priorität
       value: "0"
       display_value: nicht aktiv (0)
-    - ref: P-54_R-549
-      name: SaveScene_1
-      label: Szene speichern
-      value: "1"
-      display_value: speichern (1)
     - ref: P-558_R-151
       name: EnableButtonMain_0
       label: Einzel-Tastenfunktion
@@ -44484,11 +44474,6 @@
       label: ""
       value: "0"
       display_value: "0"
-    - ref: P-709_R-3623
-      name: OM_InputUsage_subType_2
-      label: ""
-      value: "0"
-      display_value: "0"
     - ref: P-709_R-4984
       name: OM_InputUsage_subType_2
       label: ""
@@ -44549,11 +44534,6 @@
       label: Symbol für "Ein"
       value: "34"
       display_value: "Symbol 35: Heizen (34)"
-    - ref: P-782_R-3622
-      name: SaveScene_2
-      label: Szene speichern
-      value: "1"
-      display_value: speichern (1)
     - ref: P-784_R-4289
       name: OM_inputUsage_mainType_3
       label: ""
@@ -45164,11 +45144,21 @@
       label: Funktion
       value: "3"
       display_value: Szene (3)
+    - ref: UP-5620_R-5620
+      name: OM_EingangParam_subType_Scene_2
+      label: Unterfunktion
+      value: "0"
+      display_value: Kein Speichern (0)
     - ref: UP-5677_R-5677
       name: OM_EingangParam_Pmain_Type_3
       label: Funktion
       value: "3"
       display_value: Szene (3)
+    - ref: UP-5679_R-5679
+      name: OM_EingangParam_subType_Scene_3
+      label: Unterfunktion
+      value: "0"
+      display_value: Kein Speichern (0)
     - ref: UP-5736_R-5736
       name: OM_EingangParam_Pmain_Type_4
       label: Funktion
