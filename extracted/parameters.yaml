@@ -15144,6 +15144,11 @@
       label: Name (max. 40 Zeichen)
       value: D17 - Deckenstrahler - Galerie
       display_value: D17 - Deckenstrahler - Galerie
+    - ref: P-1013_R-1700
+      name: P.C[0].Z[13].SlaveValue[10]
+      label: EVG 11 Szenenwert
+      value: "0"
+      display_value: 0% (AUS) (0)
     - ref: P-10186_R-10679
       name: P.C[1].A.CFG.grpEnabled.Group 13 Enabled
       label: Gruppe 13 verwenden
@@ -15164,6 +15169,11 @@
       label: Parametereinstellungen
       value: "0"
       display_value: aus Vorlage übernehmen (0)
+    - ref: P-1019_R-1706
+      name: P.C[0].Z[13].SlaveValue[16]
+      label: EVG 17 Szenenwert
+      value: "0"
+      display_value: 0% (AUS) (0)
     - ref: P-10208_R-10701
       name: P.C[1].G[12].STS..ParameterSetting
       label: Parametereinstellungen
@@ -15207,18 +15217,18 @@
     - ref: P-1072_R-1759
       name: P.C[0].Z[14].GroupValue[3]
       label: Gruppe 4 Szenenwert
-      value: "128"
-      display_value: 50% (128) (128)
+      value: "179"
+      display_value: 70% (179) (179)
     - ref: P-1073_R-1760
       name: P.C[0].Z[14].GroupValue[4]
       label: Gruppe 5 Szenenwert
-      value: "204"
-      display_value: 80% (204) (204)
+      value: "173"
+      display_value: 68% (173) (173)
     - ref: P-1074_R-1761
       name: P.C[0].Z[14].GroupValue[5]
       label: Gruppe 6 Szenenwert
-      value: "38"
-      display_value: 15% (38) (38)
+      value: "176"
+      display_value: 69% (176) (176)
     - ref: P-1097511942_R-612
       name: P.C[0].Z[9].KnxSceneNumber
       label: "DALI Szene 10: KNX Szenennummer"
@@ -15242,18 +15252,18 @@
     - ref: P-1154_R-1841
       name: P.C[0].Z[15].GroupValue[3]
       label: Gruppe 4 Szenenwert
-      value: "242"
-      display_value: 95% (242) (242)
+      value: "235"
+      display_value: 92% (235) (235)
     - ref: P-1155_R-1842
       name: P.C[0].Z[15].GroupValue[4]
       label: Gruppe 5 Szenenwert
-      value: "242"
-      display_value: 95% (242) (242)
+      value: "230"
+      display_value: 90% (230) (230)
     - ref: P-1156_R-1843
       name: P.C[0].Z[15].GroupValue[5]
       label: Gruppe 6 Szenenwert
-      value: "242"
-      display_value: 95% (242) (242)
+      value: "232"
+      display_value: 91% (232) (232)
     - ref: P-1177272237_R-420
       name: P.C[0].A.FLT..EnableFaultDaliSupply
       label: "Kommunikationsobjekt freigeben\n\"Störung DALI Spannung\""
@@ -15322,8 +15332,8 @@
     - ref: P-12_R-107
       name: P.C[0].Z[1].GroupValue[9]
       label: Gruppe 10 Szenenwert
-      value: "242"
-      display_value: 95% (242) (242)
+      value: "84"
+      display_value: 33% (84) (84)
     - ref: P-1328657418_R-20
       name: P.C[0].Z[0].KnxSceneNumber
       label: "DALI Szene 1: KNX Szenennummer"
@@ -15402,8 +15412,8 @@
     - ref: P-17017_R-17714
       name: P.C[1].Z[0].GroupValue[11]
       label: Gruppe 12 Szenenwert
-      value: "128"
-      display_value: 50% (128) (128)
+      value: "242"
+      display_value: 95% (242) (242)
     - ref: P-17086_R-17783
       name: P.C[1].Z[1].KnxSceneNumber
       label: "DALI Szene 2: KNX Szenennummer"
@@ -15417,36 +15427,11 @@
     - ref: P-17169_R-17866
       name: P.C[1].Z[2].KnxSceneNumber
       label: "DALI Szene 3: KNX Szenennummer"
-      value: "34"
-      display_value: 35 (34)
-    - ref: P-17177_R-17874
-      name: P.C[1].Z[2].GroupValue[5]
-      label: Gruppe 6 Szenenwert
-      value: "0"
-      display_value: 0% (AUS) (0)
-    - ref: P-17178_R-17875
-      name: P.C[1].Z[2].GroupValue[6]
-      label: Gruppe 7 Szenenwert
-      value: "0"
-      display_value: 0% (AUS) (0)
-    - ref: P-17179_R-17876
-      name: P.C[1].Z[2].GroupValue[7]
-      label: Gruppe 8 Szenenwert
-      value: "0"
-      display_value: 0% (AUS) (0)
-    - ref: P-17180_R-17877
-      name: P.C[1].Z[2].GroupValue[8]
-      label: Gruppe 9 Szenenwert
-      value: "0"
-      display_value: 0% (AUS) (0)
-    - ref: P-17181_R-17878
-      name: P.C[1].Z[2].GroupValue[9]
-      label: Gruppe 10 Szenenwert
-      value: "0"
-      display_value: 0% (AUS) (0)
-    - ref: P-17182_R-17879
-      name: P.C[1].Z[2].GroupValue[10]
-      label: Gruppe 11 Szenenwert
+      value: "24"
+      display_value: 25 (24)
+    - ref: P-17183_R-17880
+      name: P.C[1].Z[2].GroupValue[11]
+      label: Gruppe 12 Szenenwert
       value: "0"
       display_value: 0% (AUS) (0)
     - ref: P-17252_R-17949
@@ -15472,8 +15457,8 @@
     - ref: P-17258_R-17955
       name: P.C[1].Z[3].GroupValue[3]
       label: Gruppe 4 Szenenwert
-      value: "26"
-      display_value: 10% (26) (26)
+      value: "255"
+      display_value: 100% (255) (255)
     - ref: P-17259_R-17956
       name: P.C[1].Z[3].GroupValue[4]
       label: Gruppe 5 Szenenwert
@@ -15497,18 +15482,18 @@
     - ref: P-17339_R-18036
       name: P.C[1].Z[4].GroupValue[1]
       label: Gruppe 2 Szenenwert
-      value: "204"
-      display_value: 80% (204) (204)
+      value: "242"
+      display_value: 95% (242) (242)
     - ref: P-17340_R-18037
       name: P.C[1].Z[4].GroupValue[2]
       label: Gruppe 3 Szenenwert
-      value: "204"
-      display_value: 80% (204) (204)
+      value: "242"
+      display_value: 95% (242) (242)
     - ref: P-17341_R-18038
       name: P.C[1].Z[4].GroupValue[3]
       label: Gruppe 4 Szenenwert
-      value: "128"
-      display_value: 50% (128) (128)
+      value: "255"
+      display_value: 100% (255) (255)
     - ref: P-17342_R-18039
       name: P.C[1].Z[4].GroupValue[4]
       label: Gruppe 5 Szenenwert
@@ -15567,8 +15552,8 @@
     - ref: P-17505_R-18202
       name: P.C[1].Z[6].GroupValue[1]
       label: Gruppe 2 Szenenwert
-      value: "13"
-      display_value: 5% (13) (13)
+      value: "0"
+      display_value: 0% (AUS) (0)
     - ref: P-17506_R-18203
       name: P.C[1].Z[6].GroupValue[2]
       label: Gruppe 3 Szenenwert
@@ -15577,8 +15562,8 @@
     - ref: P-17507_R-18204
       name: P.C[1].Z[6].GroupValue[3]
       label: Gruppe 4 Szenenwert
-      value: "26"
-      display_value: 10% (26) (26)
+      value: "0"
+      display_value: 0% (AUS) (0)
     - ref: P-17508_R-18205
       name: P.C[1].Z[6].GroupValue[4]
       label: Gruppe 5 Szenenwert
@@ -15612,8 +15597,8 @@
     - ref: P-17590_R-18287
       name: P.C[1].Z[7].GroupValue[3]
       label: Gruppe 4 Szenenwert
-      value: "77"
-      display_value: 30% (77) (77)
+      value: "255"
+      display_value: 100% (255) (255)
     - ref: P-17591_R-18288
       name: P.C[1].Z[7].GroupValue[4]
       label: Gruppe 5 Szenenwert
@@ -15687,18 +15672,18 @@
     - ref: P-17758_R-18455
       name: P.C[1].Z[9].GroupValue[5]
       label: Gruppe 6 Szenenwert
-      value: "51"
-      display_value: 20% (51) (51)
+      value: "115"
+      display_value: 45% (115) (115)
     - ref: P-17759_R-18456
       name: P.C[1].Z[9].GroupValue[6]
       label: Gruppe 7 Szenenwert
-      value: "0"
-      display_value: 0% (AUS) (0)
+      value: "115"
+      display_value: 45% (115) (115)
     - ref: P-17760_R-18457
       name: P.C[1].Z[9].GroupValue[7]
       label: Gruppe 8 Szenenwert
-      value: "26"
-      display_value: 10% (26) (26)
+      value: "230"
+      display_value: 90% (230) (230)
     - ref: P-17761_R-18458
       name: P.C[1].Z[9].GroupValue[8]
       label: Gruppe 9 Szenenwert
@@ -15707,13 +15692,13 @@
     - ref: P-17762_R-18459
       name: P.C[1].Z[9].GroupValue[9]
       label: Gruppe 10 Szenenwert
-      value: "51"
-      display_value: 20% (51) (51)
+      value: "158"
+      display_value: 62% (158) (158)
     - ref: P-17763_R-18460
       name: P.C[1].Z[9].GroupValue[10]
       label: Gruppe 11 Szenenwert
-      value: "0"
-      display_value: 0% (AUS) (0)
+      value: "120"
+      display_value: 47% (120) (120)
     - ref: P-177_R-701
       name: P.C[0].Z[3].GroupValue[10]
       label: Gruppe 11 Szenenwert
@@ -15779,6 +15764,36 @@
       label: "DALI Szene 3: KNX Szenennummer"
       value: "2"
       display_value: 3 (2)
+    - ref: P-17924_R-18621
+      name: P.C[1].Z[11].GroupValue[5]
+      label: Gruppe 6 Szenenwert
+      value: "0"
+      display_value: 0% (AUS) (0)
+    - ref: P-17925_R-18622
+      name: P.C[1].Z[11].GroupValue[6]
+      label: Gruppe 7 Szenenwert
+      value: "0"
+      display_value: 0% (AUS) (0)
+    - ref: P-17926_R-18623
+      name: P.C[1].Z[11].GroupValue[7]
+      label: Gruppe 8 Szenenwert
+      value: "0"
+      display_value: 0% (AUS) (0)
+    - ref: P-17927_R-18624
+      name: P.C[1].Z[11].GroupValue[8]
+      label: Gruppe 9 Szenenwert
+      value: "51"
+      display_value: 20% (51) (51)
+    - ref: P-17928_R-18625
+      name: P.C[1].Z[11].GroupValue[9]
+      label: Gruppe 10 Szenenwert
+      value: "0"
+      display_value: 0% (AUS) (0)
+    - ref: P-17929_R-18626
+      name: P.C[1].Z[11].GroupValue[10]
+      label: Gruppe 11 Szenenwert
+      value: "51"
+      display_value: 20% (51) (51)
     - ref: P-17999_R-18696
       name: P.C[1].Z[12].KnxSceneNumber
       label: "DALI Szene 13: KNX Szenennummer"
@@ -15957,13 +15972,13 @@
     - ref: P-259_R-838
       name: P.C[0].Z[4].GroupValue[10]
       label: Gruppe 11 Szenenwert
-      value: "26"
-      display_value: 10% (26) (26)
+      value: "66"
+      display_value: 26% (66) (66)
     - ref: P-260_R-839
       name: P.C[0].Z[4].GroupValue[11]
       label: Gruppe 12 Szenenwert
-      value: "26"
-      display_value: 10% (26) (26)
+      value: "71"
+      display_value: 28% (71) (71)
     - ref: P-2_R-97
       name: P.C[0].Z[1]..OverwriteAtDownload
       label: gespeicherte Szenenwerte bei Download überschreiben
@@ -16082,18 +16097,18 @@
     - ref: P-507_R-1193
       name: P.C[0].Z[7].GroupValue[12]
       label: Gruppe 13 Szenenwert
-      value: "51"
-      display_value: 20% (51) (51)
+      value: "38"
+      display_value: 15% (38) (38)
     - ref: P-508_R-1194
       name: P.C[0].Z[7].GroupValue[13]
       label: Gruppe 14 Szenenwert
-      value: "0"
-      display_value: 0% (AUS) (0)
+      value: "38"
+      display_value: 15% (38) (38)
     - ref: P-509_R-1195
       name: P.C[0].Z[7].GroupValue[14]
       label: Gruppe 15 Szenenwert
-      value: "13"
-      display_value: 5% (13) (13)
+      value: "138"
+      display_value: 54% (138) (138)
     - ref: P-510_R-1196
       name: P.C[0].Z[7].GroupValue[15]
       label: Gruppe 16 Szenenwert
@@ -16107,13 +16122,13 @@
     - ref: P-539376660_R-884
       name: P.C[0].Z[0].GroupValue[10]
       label: Gruppe 11 Szenenwert
-      value: "51"
-      display_value: 20% (51) (51)
+      value: "97"
+      display_value: 38% (97) (97)
     - ref: P-539376661_R-885
       name: P.C[0].Z[0].GroupValue[11]
       label: Gruppe 12 Szenenwert
-      value: "51"
-      display_value: 20% (51) (51)
+      value: "255"
+      display_value: 100% (255) (255)
     - ref: P-559330118_R-608
       name: P.C[0].Z[5].KnxSceneNumber
       label: "DALI Szene 6: KNX Szenennummer"
@@ -16152,18 +16167,18 @@
     - ref: P-671_R-1358
       name: P.C[0].Z[9].GroupValue[12]
       label: Gruppe 13 Szenenwert
-      value: "13"
-      display_value: 5% (13) (13)
+      value: "77"
+      display_value: 30% (77) (77)
     - ref: P-672_R-1359
       name: P.C[0].Z[9].GroupValue[13]
       label: Gruppe 14 Szenenwert
-      value: "0"
-      display_value: 0% (AUS) (0)
+      value: "92"
+      display_value: 36% (92) (92)
     - ref: P-673_R-1360
       name: P.C[0].Z[9].GroupValue[14]
       label: Gruppe 15 Szenenwert
-      value: "13"
-      display_value: 5% (13) (13)
+      value: "99"
+      display_value: 39% (99) (99)
     - ref: P-674_R-1361
       name: P.C[0].Z[9].GroupValue[15]
       label: Gruppe 16 Szenenwert
@@ -16202,13 +16217,13 @@
     - ref: P-824_R-1511
       name: P.C[0].Z[11].GroupValue[1]
       label: Gruppe 2 Szenenwert
-      value: "128"
-      display_value: 50% (128) (128)
+      value: "0"
+      display_value: 0% (AUS) (0)
     - ref: P-825_R-1512
       name: P.C[0].Z[11].GroupValue[2]
       label: Gruppe 3 Szenenwert
-      value: "128"
-      display_value: 50% (128) (128)
+      value: "143"
+      display_value: 56% (143) (143)
     - ref: P-832370495_R-5
       name: P.C[0].A.OUT.NameString
       label: Name (max. 40 Zeichen)
@@ -16237,13 +16252,13 @@
     - ref: P-905_R-1592
       name: P.C[0].Z[12].GroupValue[0]
       label: Gruppe 1 Szenenwert
-      value: "0"
-      display_value: 0% (AUS) (0)
+      value: "120"
+      display_value: 47% (120) (120)
     - ref: P-906_R-1593
       name: P.C[0].Z[12].GroupValue[1]
       label: Gruppe 2 Szenenwert
-      value: "51"
-      display_value: 20% (51) (51)
+      value: "0"
+      display_value: 0% (AUS) (0)
     - ref: P-9074_R-84
       name: P.C[1].A.ALLG..AutoAddressingEnable
       label: Automatische DALI Adressierung zulassen
@@ -16262,8 +16277,8 @@
     - ref: P-907_R-1594
       name: P.C[0].Z[12].GroupValue[2]
       label: Gruppe 3 Szenenwert
-      value: "51"
-      display_value: 20% (51) (51)
+      value: "143"
+      display_value: 56% (143) (143)
     - ref: P-9080_R-9534
       name: P.C[1].A.OUT.NameString
       label: Name (max. 40 Zeichen)
@@ -16407,8 +16422,8 @@
     - ref: P-95_R-191
       name: P.C[0].Z[2].GroupValue[10]
       label: Gruppe 11 Szenenwert
-      value: "51"
-      display_value: 20% (51) (51)
+      value: "97"
+      display_value: 38% (97) (97)
     - ref: P-9620_R-10092
       name: P.C[1].G[5].sNameString
       label: Name (max. 40 Zeichen)
@@ -16417,8 +16432,8 @@
     - ref: P-96_R-192
       name: P.C[0].Z[2].GroupValue[11]
       label: Gruppe 12 Szenenwert
-      value: "51"
-      display_value: 20% (51) (51)
+      value: "107"
+      display_value: 42% (107) (107)
     - ref: P-9701_R-10176
       name: P.C[1].G[6].sNameString
       label: Name (max. 40 Zeichen)
@@ -16442,8 +16457,8 @@
     - ref: P-987_R-1674
       name: P.C[0].Z[13].GroupValue[0]
       label: Gruppe 1 Szenenwert
-      value: "0"
-      display_value: 0% (AUS) (0)
+      value: "84"
+      display_value: 33% (84) (84)
     - ref: P-988_R-1675
       name: P.C[0].Z[13].GroupValue[1]
       label: Gruppe 2 Szenenwert
@@ -16452,8 +16467,8 @@
     - ref: P-989_R-1676
       name: P.C[0].Z[13].GroupValue[2]
       label: Gruppe 3 Szenenwert
-      value: "51"
-      display_value: 20% (51) (51)
+      value: "255"
+      display_value: 100% (255) (255)
     - ref: P-9944_R-10428
       name: P.C[1].G[9].sNameString
       label: Name (max. 40 Zeichen)
@@ -48492,7 +48507,7 @@
 - individual_address: 1.1.101
   name: Bewegungsmelder
   description: "B2 - Bewegungsmelder - Kinderbad - "
-  room: Hausbau / Haus / 02 Erdgeschoss / 02 Garderobe
+  room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad
   parameters:
     - ref: P-110_R-181
       name: ShowInfoSensor

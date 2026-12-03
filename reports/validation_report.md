@@ -8,9 +8,9 @@
 | Kennzahl | Wert |
 | :--- | ---: |
 | Gruppenadressen in ETS | 1601 |
-| Aktive GA-Referenzen in `knx.things` | 1046 (1024 eindeutige GAs) |
+| Aktive GA-Referenzen in `knx.things` | 1002 (980 eindeutige GAs) |
 | **In `knx.things` genutzt, aber NICHT in ETS vorhanden** | **0** |
-| **DPT-Abweichungen (ETS vs. `knx.things`)** | **94** |
+| **DPT-Abweichungen (ETS vs. `knx.things`)** | **89** |
 | In `knx.things` genutzt, aber in ETS ohne verknüpftes Gerät | 58 |
 | Mehrfach in `knx.things` referenzierte GAs | 22 |
 
@@ -24,11 +24,6 @@ Keine Auffälligkeiten – alle in `knx.things` verwendeten GAs existieren im ET
 | ---: | :--- | :--- | :--- | :--- | :--- |
 | 22 | `cSensorenKontaktVorratsraumR19Fensterkontakt` | `8/5/115` | Sensoren - Kontakt - Vorratsraum - R19 - Fensterkontakt | `1.009` | `1.001` |
 | 39 | `cSensorenKontaktSonstigesSig1Hebeanlage` | `8/5/236` | Sensoren - Kontakt - Sonstiges - Sig1 - Hebeanlage | `1.009` | `1.001` |
-| 89 | `cSensorenFeuchteElternbadSen11Multisensor` | `8/1/170` | Sensoren - Feuchte - Elternbad - Sen11 - Multisensor | `9.001` | `9.007` |
-| 90 | `cSensorenFeuchteKinderbadSen26Multisensor` | `8/1/145` | Sensoren - Feuchte - Kinderbad - Sen26 - Multisensor | `9.001` | `9.007` |
-| 91 | `cSensorenFeuchteRuheraumSen17Multisensor` | `8/1/15` | Sensoren - Feuchte - Ruheraum - Sen17 - Multisensor | `9.001` | `9.007` |
-| 92 | `cSensorenFeuchteWohnzimmerNetatmo` | `8/1/80` | Sensoren - Feuchte - Wohnzimmer - Netatmo | `9.001` | `9.007` |
-| 93 | `cSensorenFeuchteSchlafzimmerNetatmo` | `8/1/155` | Sensoren - Feuchte - Schlafzimmer - Netatmo | `9.001` | `9.007` |
 | 356 | `cSteckdosenSonstigesAlleBetriebsstundenStrommessungzuruecksetzen` | `2/4/235` | Sonstiges Alle Betriebsstunden/Stromzähler zurücksetzen | `1.001` | `1.003` |
 | 452 | `cHeizungSonstigesDiagnoseFlurH1Heizung` | `4/7/45` | Heizung - Sonstiges Diagnose - Flur - H1 - Heizung | `16.001` | `16.000` |
 | 453 | `cHeizungSonstigesDiagnoseGaestetoiletteH2Heizung` | `4/7/75` | Heizung - Sonstiges Diagnose - Gästetoilette - H2 - Heizung | `16.001` | `16.000` |

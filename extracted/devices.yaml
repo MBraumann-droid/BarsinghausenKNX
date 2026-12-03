@@ -485,7 +485,7 @@
   order_number: 2CDG 110 199 R0011
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
   com_objects_configured: 184
-  parameters_configured: 266
+  parameters_configured: 269
   linked_group_addresses:
     - 1/0/45
     - 1/0/46
@@ -1634,7 +1634,7 @@
   manufacturer: MDT technologies GmbH
   product: SCN-BWM55.01 Motion Detector 180°
   order_number: SCN-BWM55.01
-  room: Hausbau / Haus / 02 Erdgeschoss / 02 Garderobe
+  room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad
   com_objects_configured: 6
   parameters_configured: 36
   linked_group_addresses:

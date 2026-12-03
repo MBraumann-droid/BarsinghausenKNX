@@ -52,6 +52,7 @@
               type: Room
               devices:
                 - 1.1.75
+                - 1.1.101
               children:
                 - name: Nebenverteiler
                   type: DistributionBoard
@@ -106,8 +107,7 @@
                   children: []
             - name: 02 Garderobe
               type: Room
-              devices:
-                - 1.1.101
+              devices: []
               children: []
             - name: 03 Gästetoilette
               type: Room

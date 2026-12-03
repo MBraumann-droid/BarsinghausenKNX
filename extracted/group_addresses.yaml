@@ -10264,7 +10264,7 @@
   name: Melder - Bewegung konventionell - Eingangsbereich - BW1 - Bewegungsmelder
   main_group: Melder
   middle_group: Melder - Bewegung
-  dpt: null
+  dpt: "1.001"
   description: ""
   linked_devices:
     - 1.1.7
@@ -10279,7 +10279,7 @@
   name: Melder - Bewegung konventionell - Carport - BW4 - Bewegungsmelder
   main_group: Melder
   middle_group: Melder - Bewegung
-  dpt: null
+  dpt: "1.001"
   description: ""
   linked_devices:
     - 1.1.7
@@ -10287,7 +10287,7 @@
   name: Melder - Bewegung konventionell - Küchenseite - BW3 - Bewegungsmelder
   main_group: Melder
   middle_group: Melder - Bewegung
-  dpt: null
+  dpt: "1.001"
   description: ""
   linked_devices:
     - 1.1.7

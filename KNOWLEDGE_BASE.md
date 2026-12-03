@@ -10,10 +10,10 @@ Diese Knowledge Base dokumentiert die KNX-Anlage der privaten Referenz-Instanz *
 - **ETS-Version:** ETS5 Professional (`5.7.1428.39779`) + `KNX-MCP` (`1.2.1.0`)
 - **KNX/IP-Tunnel-Interface:** `192.168.179.111:3671` (Gegenstelle openHAB: `192.168.179.105`)
 - **Gruppenadress-Stil:** 3-stufig (`Hauptgruppe/Mittelgruppe/Untergruppe`)
-- **Bestand (Stand Snapshot `2026-11-30`):**
-  - **57 KNX-Geräte** (u. a. MDT Glastaster II Smart `BE-GT2Tx.01`, MDT Glas-LED-Anzeige `SCN-GLED1x.01`, MDT Präsenzmelder, MDT Heizungsaktoren `AKH-0400.02`, Interra 16-fach Schaltaktoren `ITR516-16A`, Theben 8-fach Dimmaktoren `DM 8-2 T`, ABB Spannungsversorgung `SV/S30.640.5.1`, B.E.G. Präsenzmelder `PD11-KNX-FLAT-DX-DE`)
-  - **1.599 Gruppenadressen** (1.135 mit Geräten verknüpft, 1.576 mit DPT)
-  - **11.190 konfigurierte Geräte-Parameter** (vollständig Git-diffbar in `extracted/parameters.yaml`)
+- **Bestand (Stand Snapshot `2026-12-03`):**
+  - **57 KNX-Geräte** (u. a. MDT Glastaster II Smart `BE-GT2Tx.01`, MDT Glas-LED-Anzeige `SCN-GLED1x.01`, MDT Präsenzmelder, MDT Heizungsaktoren `AKH-0400.02`, Interra 16-fach Schaltaktoren `ITR516-16A`, Theben 8-fach Dimmaktoren `DM 8-2 T`, ABB DALI-Gateway `DG/S2.64.1.1`, ABB Spannungsversorgung `SV/S30.640.5.1`, B.E.G. Präsenzmelder `PD11-KNX-FLAT-DX-DE`)
+  - **1.601 Gruppenadressen** (inkl. `1/7/240` & `1/7/241` DALI EVG-Störungszähler; `7/1/180`, `7/1/185`, `7/1/190` mit `DPT 1.001` ergänzt)
+  - **11.199 konfigurierte Geräte-Parameter** (vollständig Git-diffbar in `extracted/parameters.yaml`)
 
 ---
 
@@ -40,12 +40,16 @@ Exakte Detaildaten liegen automatisch generiert in:
 
 ### 3.1 Szenenkonvertierung & Präsenzmelder-Logik (gekoppelt an `BarsinghausenOpenhab`)
 - Ziel: Umstellung der Präsenzmelder von alten *Alles-Aus*-KNX-Szenen (`10/0/0`) auf raumweise Sammel-Aus-GAs (`1/0/*`) über die interne MDT-`Logikfunktion` (*nur `0` senden bei Änderung Ausgang*).
-- **Bereits umgestellt:** `Wohnzimmer`, `Kueche`, `Flur`, `Gaestetoilette`, `Galerie` (`1/0/130`), `Schlafzimmer` (`1/0/163`), `Elternbad` (`1/0/177`, inkl. Präsenzmelder `1.1.107` Logik-Objektnummern `12` / `2` am 30.11.2026), `Kinderzimmer` (`1/0/138`).
-- **Noch offen:** `Ruheraum` (`41..45` + `1/0/18`), `Grillterrasse` (`46..48`), `Loungeecke` (`50..51`), `Ruheterrasse` (`52..53`).
+- **Bereits umgestellt:** `Wohnzimmer`, `Kueche`, `Flur`, `Gaestetoilette`, `Galerie` (`1/0/130`), `Schlafzimmer` (`1/0/163`), `Elternbad` (`1/0/177`, inkl. Präsenzmelder `1.1.107` Logik-Objektnummern `12` / `2` am 30.11.2026), `Kinderzimmer` (`1/0/138`), `Ruheraum` (`41..44` + `1/0/18`; `B13` & `T17` umgestellt, Szenen-Lernen auf `T17`/`T18` deaktiviert).
+- **Noch offen:** Außenbereich (`Grillterrasse` `46..48`, `Loungeecke` `50..51`, `Ruheterrasse` `52..53`).
 
-### 3.2 Offene Abgleichpunkte (`reports/validation_report.md`)
-- Alle **1.044 aktiven GA-Referenzen** in `BarsinghausenOpenhab/things/knx.things` existieren im ETS-Projekt (**0 fehlende GAs**).
-- Es wurden **94 DPT-Abweichungen** zwischen `knx.things` und ETS festgestellt (u. a. Feuchte `9.001` vs. `9.007`, Heizungsdiagnose `16.001` vs. `16.000`, Jalousie-Stopp `1.010` vs. `1.001`) sowie **22 mehrfach referenzierte GAs** – bei Gelegenheit sukzessive bereinigen.
+### 3.2 ETS5-Bereinigung & offene Abgleichpunkte (`reports/validation_report.md`)
+- **Abgeschlossen (03.12.2026, Paket B):**
+  - `1.1.101` (Bewegungsmelder Kinderbad `B2`) in der Gebäudestruktur von `02 Garderobe` nach `06 Kinderbad` verschoben.
+  - Fehlende DPTs auf den Außen-BWM-GAs `7/1/180`, `7/1/185`, `7/1/190` auf `1.001` ergänzt (`project_validate`: 0 Fehler, 0 `NO_DPT`-Warnungen).
+  - ABB DALI-Gateway `1.1.11`: Bus B `DALI Szene 3` von obsoleter Szene `#35` (Elternbad Alles Aus) auf `#25` (`Galerie Schreibtisch`, `D17 = 0 %`) umgestellt, `#34` (`Elternbad Duschen`) ergänzt sowie alle 55 Szenen-Helligkeitswerte (Bus A & B) auf den realen openHAB-/Gerätestand abgeglichen (`DOWNLOAD_PENDING` auf `1.1.11` vorgemerkt für gezielten Download in Paket C).
+- Alle **1.002 aktiven GA-Referenzen** in `BarsinghausenOpenhab/things/knx.things` existieren im ETS-Projekt (**0 fehlende GAs**).
+- Verbleibend: **89 Minor-DPT-Abweichungen** zwischen `knx.things` und ETS (Heizungs-/Jalousiediagnose `16.001` vs. `16.000`, Sperr-/Jalousie-1-Bit-Subtypen) sowie **22 mehrfach referenzierte Jalousie-GAs** (`3/0/*`).
 
 ---
 
