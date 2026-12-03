@@ -26259,11 +26259,6 @@
   description: "BA3 - Binär Pot. Frei Neben - "
   room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
   parameters:
-    - ref: P-1003_R-1003
-      name: telgrammrate
-      label: Telegrammratenbegrenzung
-      value: "0"
-      display_value: Inaktiv (0)
     - ref: P-1007_R-1007
       name: d_EingangType_0
       label: Funktion Eingang A / B
@@ -26274,46 +26269,16 @@
       label: Funktion Eingang C / D
       value: "2"
       display_value: Kanäle einzeln (2)
-    - ref: P-1214_R-1214
-      name: d_BlockPSwictch_0
-      label: Sperrobjekt
-      value: "0"
-      display_value: Inaktiv (0)
     - ref: P-1219_R-1219
       name: d_SendCyclic_0
       label: Zyklisches Senden aktiv
       value: "1"
       display_value: An (1)
-    - ref: P-1259_R-1259
-      name: d_BlockPSwictch_1
-      label: Sperrobjekt
-      value: "0"
-      display_value: Inaktiv (0)
     - ref: P-1264_R-1264
       name: d_SendCyclic_1
       label: Zyklisches Senden aktiv
       value: "1"
       display_value: An (1)
-    - ref: P-1601_R-1601
-      name: d_logic_enable_0
-      label: Einstellung Logik 1
-      value: "255"
-      display_value: ausgeschaltet (255)
-    - ref: P-1614_R-1614
-      name: d_logic_enable_1
-      label: Einstellung Logik 2
-      value: "255"
-      display_value: ausgeschaltet (255)
-    - ref: P-1627_R-1627
-      name: d_logic_enable_2
-      label: Einstellung Logik 3
-      value: "255"
-      display_value: ausgeschaltet (255)
-    - ref: P-1640_R-1640
-      name: d_logic_enable_3
-      label: Einstellung Logik 4
-      value: "255"
-      display_value: ausgeschaltet (255)
     - ref: P-1653_R-1653
       name: d_behaviourBusPowerUp_State_0
       label: Verhalten bei Busspannungswiederkehr
@@ -26324,201 +26289,46 @@
       label: Verhalten bei Busspannungswiederkehr
       value: "1"
       display_value: Zustand senden (1)
-    - ref: P-1669_R-1669
-      name: d_logicRead
-      label: Verhalten bei Busspannungswiederkehr
-      value: "0"
-      display_value: ext. Logikobjekte nicht abfragen (0)
-    - ref: P-188_R-188
-      name: d_BlockPSwictch_2
-      label: Sperrobjekt
-      value: "0"
-      display_value: Inaktiv (0)
     - ref: P-19_R-19
       name: d_EingangType_4
       label: Funktion Eingang E / F
       value: "2"
       display_value: Kanäle einzeln (2)
-    - ref: P-1_R-1
-      name: DummyObjects
-      label: ""
-      value: "0"
-      display_value: Nein (0)
     - ref: P-248_R-248
       name: d_behaviourBusPowerUp_State_3
       label: Verhalten bei Busspannungswiederkehr
       value: "1"
       display_value: Zustand senden (1)
-    - ref: P-249_R-249
-      name: OM_EingangUsage_timerOnActive_3
-      label: ""
-      value: "1"
-      display_value: "1"
-    - ref: P-251_R-251
-      name: OM_EingangUsage_timerOffActive_3
-      label: ""
-      value: "1"
-      display_value: "1"
     - ref: P-253_R-253
       name: d_SendCyclic_3
       label: Zyklisches Senden aktiv
       value: "1"
       display_value: An (1)
-    - ref: P-294_R-296
-      name: OM_inputUsage_objType_3
-      label: ""
-      value: "0"
-      display_value: char (0)
-    - ref: P-300_R-300
-      name: d_BlockPSwictch_3
-      label: Sperrobjekt
-      value: "0"
-      display_value: Inaktiv (0)
-    - ref: P-382_R-384
-      name: OM_inputUsage_objType_4
-      label: ""
-      value: "0"
-      display_value: char (0)
     - ref: P-394_R-394
       name: d_behaviourBusPowerUp_State_4
       label: Verhalten bei Busspannungswiederkehr
       value: "1"
       display_value: Zustand senden (1)
-    - ref: P-395_R-395
-      name: OM_EingangUsage_timerOnActive_4
-      label: ""
-      value: "1"
-      display_value: "1"
-    - ref: P-397_R-397
-      name: OM_EingangUsage_timerOffActive_4
-      label: ""
-      value: "1"
-      display_value: "1"
     - ref: P-399_R-399
       name: d_SendCyclic_4
       label: Zyklisches Senden aktiv
       value: "1"
       display_value: An (1)
-    - ref: P-455_R-455
-      name: d_BlockPSwictch_4
-      label: Sperrobjekt
-      value: "0"
-      display_value: Inaktiv (0)
-    - ref: P-5002_R-5002
-      name: OM_debounceTime
-      label: Entprellzeit [ms]
-      value: "30"
-      display_value: 30 ms (30)
-    - ref: P-5003_R-5003
-      name: OM_longActionTime
-      label: Zeit langer Tastendruck [s]
-      value: "800"
-      display_value: 0,8 s (800)
-    - ref: P-5025_R-5530
-      name: OM_inputUsage_objType_0
-      label: ""
-      value: "0"
-      display_value: char (0)
-    - ref: P-5026_R-5589
-      name: OM_inputUsage_objType_1
-      label: ""
-      value: "0"
-      display_value: char (0)
     - ref: P-515_R-515
       name: d_behaviourBusPowerUp_State_5
       label: Verhalten bei Busspannungswiederkehr
       value: "1"
       display_value: Zustand senden (1)
-    - ref: P-516_R-516
-      name: OM_EingangUsage_timerOnActive_5
-      label: ""
-      value: "1"
-      display_value: "1"
-    - ref: P-518_R-518
-      name: OM_EingangUsage_timerOffActive_5
-      label: ""
-      value: "1"
-      display_value: "1"
     - ref: P-520_R-520
       name: d_SendCyclic_5
       label: Zyklisches Senden aktiv
       value: "1"
       display_value: An (1)
-    - ref: P-561_R-563
-      name: OM_inputUsage_objType_5
-      label: ""
-      value: "0"
-      display_value: char (0)
-    - ref: P-567_R-567
-      name: d_BlockPSwictch_5
-      label: Sperrobjekt
-      value: "0"
-      display_value: Inaktiv (0)
-    - ref: P-6132_R-6134
-      name: LC_logicParameter_logicOperation_0
-      label: ""
-      value: "255"
-      display_value: ausgeschaltet (255)
-    - ref: P-6173_R-6175
-      name: LC_logicParameter_logicOperation_1
-      label: ""
-      value: "255"
-      display_value: ausgeschaltet (255)
-    - ref: P-61_R-63
-      name: OM_inputUsage_objType_2
-      label: ""
-      value: "0"
-      display_value: char (0)
-    - ref: P-6214_R-6216
-      name: LC_logicParameter_logicOperation_2
-      label: ""
-      value: "255"
-      display_value: ausgeschaltet (255)
-    - ref: P-6255_R-6257
-      name: LC_logicParameter_logicOperation_3
-      label: ""
-      value: "255"
-      display_value: ausgeschaltet (255)
-    - ref: P-6264_R-6264
-      name: OM_EingangUsage_timerOnActive_0
-      label: ""
-      value: "1"
-      display_value: "1"
-    - ref: P-6266_R-6266
-      name: OM_EingangUsage_timerOffActive_0
-      label: ""
-      value: "1"
-      display_value: "1"
-    - ref: P-6268_R-6268
-      name: OM_EingangUsage_timerOnActive_1
-      label: ""
-      value: "1"
-      display_value: "1"
-    - ref: P-6270_R-6270
-      name: OM_EingangUsage_timerOffActive_1
-      label: ""
-      value: "1"
-      display_value: "1"
-    - ref: P-6296_R-6296
-      name: startupTimeout
-      label: Geräteanlaufzeit
-      value: "1"
-      display_value: 1 s (1)
     - ref: P-73_R-73
       name: d_behaviourBusPowerUp_State_2
       label: Verhalten bei Busspannungswiederkehr
       value: "1"
       display_value: Zustand senden (1)
-    - ref: P-74_R-74
-      name: OM_EingangUsage_timerOnActive_2
-      label: ""
-      value: "1"
-      display_value: "1"
-    - ref: P-76_R-76
-      name: OM_EingangUsage_timerOffActive_2
-      label: ""
-      value: "1"
-      display_value: "1"
     - ref: P-78_R-78
       name: d_SendCyclic_2
       label: Zyklisches Senden aktiv
@@ -43079,11 +42889,6 @@
       label: Jalousie Funktion 5 / 6
       value: "1"
       display_value: Ab, Auf (1)
-    - ref: P-153_R-153
-      name: Value/Control_3
-      label: Wert (1 Byte) / Zwangsführung (2 Bit)
-      value: "0"
-      display_value: 1 Byte Wert (0)
     - ref: P-155_R-155
       name: Value/Control_3
       label: Wert (1 Byte) / Zwangsführung (2 Bit)

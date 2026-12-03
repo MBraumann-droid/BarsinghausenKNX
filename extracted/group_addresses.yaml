@@ -7299,7 +7299,6 @@
   description: ""
   linked_devices:
     - 1.1.42
-    - 1.1.71
 - address: 3/5/156
   name: Jalousie - Position Lamellen - Schlafzimmer - M15 - Jalousie Terrasse
   main_group: Jalousie
@@ -7308,7 +7307,6 @@
   description: ""
   linked_devices:
     - 1.1.42
-    - 1.1.71
 - address: 3/5/157
   name: Jalousie - Position Lamellen Alle - Schlafzimmer
   main_group: Jalousie
@@ -7317,7 +7315,6 @@
   description: ""
   linked_devices:
     - 1.1.42
-    - 1.1.71
 - address: 3/5/170
   name: Jalousie - Position Lamellen - Elternbad - M12 - Jalousie Straße
   main_group: Jalousie
@@ -7480,6 +7477,7 @@
     - 1.1.42
     - 1.1.69
     - 1.1.70
+    - 1.1.71
 - address: 3/6/156
   name: Jalousie - Status Position Lamellen - Schlafzimmer - M15 - Jalousie Terrasse
   main_group: Jalousie
@@ -7490,6 +7488,7 @@
     - 1.1.42
     - 1.1.69
     - 1.1.70
+    - 1.1.71
 - address: 3/6/157
   name: Jalousie - Status Position Lamellen Alle - Schlafzimmer
   main_group: Jalousie
@@ -7499,6 +7498,7 @@
   linked_devices:
     - 1.1.69
     - 1.1.70
+    - 1.1.71
 - address: 3/6/170
   name: Jalousie - Status Position Lamellen - Elternbad - M12 - Jalousie Straße
   main_group: Jalousie

@@ -44,10 +44,13 @@ Exakte Detaildaten liegen automatisch generiert in:
 - **Noch offen:** Außenbereich (`Grillterrasse` `46..48`, `Loungeecke` `50..51`, `Ruheterrasse` `52..53`).
 
 ### 3.2 ETS5-Bereinigung & offene Abgleichpunkte (`reports/validation_report.md`)
-- **Abgeschlossen (03.12.2026, Paket B):**
+- **Abgeschlossen (03.12.2026, Paket B & Paket C Charge 1+2):**
   - `1.1.101` (Bewegungsmelder Kinderbad `B2`) in der Gebäudestruktur von `02 Garderobe` nach `06 Kinderbad` verschoben.
   - Fehlende DPTs auf den Außen-BWM-GAs `7/1/180`, `7/1/185`, `7/1/190` auf `1.001` ergänzt (`project_validate`: 0 Fehler, 0 `NO_DPT`-Warnungen).
-  - ABB DALI-Gateway `1.1.11`: Bus B `DALI Szene 3` von obsoleter Szene `#35` (Elternbad Alles Aus) auf `#25` (`Galerie Schreibtisch`, `D17 = 0 %`) umgestellt, `#34` (`Elternbad Duschen`) ergänzt sowie alle 55 Szenen-Helligkeitswerte (Bus A & B) auf den realen openHAB-/Gerätestand abgeglichen (`DOWNLOAD_PENDING` auf `1.1.11` vorgemerkt für gezielten Download in Paket C).
+  - ABB DALI-Gateway `1.1.11`: Bus B `DALI Szene 3` von obsoleter Szene `#35` (Elternbad Alles Aus) auf `#25` (`Galerie Schreibtisch`, `D17 = 0 %`) umgestellt, `#34` (`Elternbad Duschen`) ergänzt sowie alle 55 Szenen-Helligkeitswerte (Bus A & B) auf den realen openHAB-/Gerätestand abgeglichen.
+  - Glastaster Schlafzimmer rechts `1.1.71`: Lamellenstatus-Objekte `#32/#42/#52` von Befehls-GA `3/5/155..157` auf Status-GA `3/6/155..157` korrigiert.
+  - **9 Geräte erfolgreich auf den Bus programmiert:** `1.1.11` (partiell), `1.1.102` (partiell), `1.1.43` (partiell) sowie `1.1.74`, `1.1.75`, `1.1.101`, `1.1.110`, `1.1.70`, `1.1.71` (MDT-Vollprogrammierung).
+  - **Verbleibende `DOWNLOAD_PENDING`-Warnungen (nur noch 3, Charge 3 – Infrastruktur):** `1.1.3` (Interra 16-fach Schaltaktor), `1.1.134` (Zehnder ComfoConnect), `1.1.136` (Elektrozähler).
 - Alle **1.002 aktiven GA-Referenzen** in `BarsinghausenOpenhab/things/knx.things` existieren im ETS-Projekt (**0 fehlende GAs**).
 - Verbleibend: **89 Minor-DPT-Abweichungen** zwischen `knx.things` und ETS (Heizungs-/Jalousiediagnose `16.001` vs. `16.000`, Sperr-/Jalousie-1-Bit-Subtypen) sowie **22 mehrfach referenzierte Jalousie-GAs** (`3/0/*`).
 

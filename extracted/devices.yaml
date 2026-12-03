@@ -932,7 +932,7 @@
   order_number: BE-06001.01
   room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
   com_objects_configured: 6
-  parameters_configured: 84
+  parameters_configured: 46
   linked_group_addresses:
     - 8/5/125
     - 8/5/135
@@ -1354,9 +1354,9 @@
     - 3/2/157
     - 3/4/155
     - 3/4/156
-    - 3/5/155
-    - 3/5/156
-    - 3/5/157
+    - 3/6/155
+    - 3/6/156
+    - 3/6/157
     - 6/1/0
     - 6/2/4
     - 6/5/0
@@ -1473,7 +1473,7 @@
   order_number: BE-TA5506.01
   room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad
   com_objects_configured: 9
-  parameters_configured: 20
+  parameters_configured: 19
   linked_group_addresses:
     - 1/0/146
     - 1/0/147
