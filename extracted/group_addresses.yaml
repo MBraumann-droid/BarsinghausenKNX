@@ -10814,7 +10814,6 @@
   dpt: "1.009"
   description: ""
   linked_devices:
-    - 1.1.6
     - 1.1.8
 - address: 8/5/80
   name: Sensoren - Kontakt - Wohnzimmer - R3 - Fensterkontakt Straße
@@ -10823,7 +10822,6 @@
   dpt: "1.009"
   description: ""
   linked_devices:
-    - 1.1.6
     - 1.1.8
 - address: 8/5/81
   name: Sensoren - Kontakt - Wohnzimmer - R4 - Fensterkontakt Terrasse
@@ -10849,7 +10847,6 @@
   dpt: "1.009"
   description: ""
   linked_devices:
-    - 1.1.6
     - 1.1.8
 - address: 8/5/96
   name: Sensoren - Kontakt - Küche - R7 - Fensterkontakt Schiebetür
@@ -10866,6 +10863,7 @@
   dpt: "1.009"
   description: ""
   linked_devices:
+    - 1.1.6
     - 1.1.8
 - address: 8/5/115
   name: Sensoren - Kontakt - Vorratsraum - R19 - Fensterkontakt
@@ -10874,7 +10872,6 @@
   dpt: "1.001"
   description: ""
   linked_devices:
-    - 1.1.6
     - 1.1.8
 - address: 8/5/125
   name: Sensoren - Kontakt - Galerie - R8 - Fensterkontakt
@@ -10883,7 +10880,6 @@
   dpt: "1.009"
   description: ""
   linked_devices:
-    - 1.1.42
     - 1.1.43
 - address: 8/5/135
   name: Sensoren - Kontakt - Kinderzimmer - R9 - Fensterkontakt
@@ -10892,7 +10888,6 @@
   dpt: "1.009"
   description: ""
   linked_devices:
-    - 1.1.42
     - 1.1.43
 - address: 8/5/136
   name: Sensoren - Kontakt - Kinderzimmer - R18 - Fensterkontakt Empore
@@ -10909,7 +10904,6 @@
   dpt: "1.009"
   description: ""
   linked_devices:
-    - 1.1.42
     - 1.1.43
 - address: 8/5/155
   name: Sensoren - Kontakt - Schlafzimmer - R11 - Fensterkontakt
@@ -10918,7 +10912,6 @@
   dpt: "1.009"
   description: ""
   linked_devices:
-    - 1.1.42
     - 1.1.43
 - address: 8/5/170
   name: Sensoren - Kontakt - Elternbad - R12 - Fensterkontakt
@@ -10927,7 +10920,6 @@
   dpt: "1.009"
   description: ""
   linked_devices:
-    - 1.1.42
     - 1.1.43
 - address: 8/5/235
   name: Sensoren - Kontakt - Sonstiges - DS3 - Differenzdrucksensor - Warnung

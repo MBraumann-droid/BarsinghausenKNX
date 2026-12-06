@@ -241,8 +241,8 @@
   product: JAL-0810D.02 Shutter Actuator 8-fold, 8SU, 24VDC, 8A
   order_number: JAL-0810D.02
   room: Hausbau / Haus / 01 Untergeschoss / 03 Technikraum / Hauptverteiler
-  com_objects_configured: 130
-  parameters_configured: 419
+  com_objects_configured: 131
+  parameters_configured: 417
   linked_group_addresses:
     - 3/0/75
     - 3/0/80
@@ -363,11 +363,8 @@
     - 4/3/95
     - 6/2/4
     - 6/5/2
-    - 8/5/75
-    - 8/5/80
     - 8/5/81
-    - 8/5/95
-    - 8/5/115
+    - 8/5/110
     - 13/0/1
     - 13/0/2
 - individual_address: 1.1.7
@@ -807,8 +804,8 @@
   product: JAL-0810D.02 Shutter Actuator 8-fold, 8SU, 24VDC, 8A
   order_number: JAL-0810D.02
   room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
-  com_objects_configured: 117
-  parameters_configured: 1219
+  com_objects_configured: 112
+  parameters_configured: 1211
   linked_group_addresses:
     - 3/0/125
     - 3/0/135
@@ -917,11 +914,6 @@
     - 4/3/170
     - 6/2/4
     - 6/5/2
-    - 8/5/125
-    - 8/5/135
-    - 8/5/145
-    - 8/5/155
-    - 8/5/170
     - 13/0/1
     - 13/0/2
 - individual_address: 1.1.43
@@ -932,7 +924,7 @@
   order_number: BE-06001.01
   room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
   com_objects_configured: 6
-  parameters_configured: 46
+  parameters_configured: 40
   linked_group_addresses:
     - 8/5/125
     - 8/5/135
