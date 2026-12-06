@@ -48354,6 +48354,11 @@
       label: Empfindlichkeit
       value: "1"
       display_value: individuell (1)
+    - ref: P-15_R-15
+      name: enableDayNight
+      label: Tag/Nacht Objekt
+      value: "0"
+      display_value: nicht verwenden (0)
     - ref: P-163_R-113
       name: Night.pirDetectLevel_1
       label: ""
@@ -48409,6 +48414,11 @@
       label: Zwangsführungsobjekt oder Sperrobjekt
       value: "1"
       display_value: Sperrobjekt universal (1)
+    - ref: P-5004_R-5004
+      name: pm.actionOnLockObjectOn_0
+      label: Aktion beim Sperren
+      value: "0"
+      display_value: schaltet EIN (0)
     - ref: P-5009_R-23
       name: Day.pirDetectLevel_0
       label: ""
@@ -48427,8 +48437,8 @@
     - ref: P-5049_R-5049
       name: pm.followUpTimeValue_0
       label: Nachlaufzeit
-      value: "240"
-      display_value: 4 min (240)
+      value: "300"
+      display_value: 5 min (300)
     - ref: P-57_R-68
       name: SceneCh0_2
       label: Szene C Lichtkanal 1

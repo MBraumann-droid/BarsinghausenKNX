@@ -1635,15 +1635,14 @@
   product: SCN-BWM55.01 Motion Detector 180°
   order_number: SCN-BWM55.01
   room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad
-  com_objects_configured: 6
-  parameters_configured: 36
+  com_objects_configured: 5
+  parameters_configured: 38
   linked_group_addresses:
     - 1/0/145
     - 7/1/145
     - 7/2/145
     - 7/3/145
     - 10/0/0
-    - 13/2/0
 - individual_address: 1.1.102
   name: Präsenzmelder klein
   description: "B3 - Präsenzmelder - Gästetoilette - "

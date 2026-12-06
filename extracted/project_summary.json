@@ -5,14 +5,14 @@
   "group_address_style": "ThreeLevel",
   "created_by": "ETS5",
   "tool_version": "5.7.1428.39779",
-  "last_modified": "2026-12-03T19:41:04.5426854Z",
+  "last_modified": "2026-12-06T11:12:36.3648266Z",
   "source_file": "Barsinghausen.knxproj",
-  "source_sha256": "90d9d8e737a140db5d5446671e09cc418a4889a22a213efd4e34b8c3b6b2a605",
+  "source_sha256": "0fac7c40e335cb8cac5e60998f12715a146cae5e032d380fb8f89338100cc249",
   "counts": {
     "devices": 57,
     "group_addresses": 1601,
     "linked_group_addresses": 1137,
     "dpt_assigned_group_addresses": 1581,
-    "configured_parameters": 11160
+    "configured_parameters": 11162
   }
 }

@@ -10,10 +10,10 @@ Diese Knowledge Base dokumentiert die KNX-Anlage der privaten Referenz-Instanz *
 - **ETS-Version:** ETS5 Professional (`5.7.1428.39779`) + `KNX-MCP` (`1.2.1.0`)
 - **KNX/IP-Tunnel-Interface:** `192.168.179.111:3671` (Gegenstelle openHAB: `192.168.179.105`)
 - **Gruppenadress-Stil:** 3-stufig (`Hauptgruppe/Mittelgruppe/Untergruppe`)
-- **Bestand (Stand Snapshot `2026-12-03`):**
+- **Bestand (Stand Snapshot `2026-12-06`):**
   - **57 KNX-Geräte** (u. a. MDT Glastaster II Smart `BE-GT2Tx.01`, MDT Glas-LED-Anzeige `SCN-GLED1x.01`, MDT Präsenzmelder, MDT Heizungsaktoren `AKH-0400.02`, Interra 16-fach Schaltaktoren `ITR516-16A`, Theben 8-fach Dimmaktoren `DM 8-2 T`, ABB DALI-Gateway `DG/S2.64.1.1`, ABB Spannungsversorgung `SV/S30.640.5.1`, B.E.G. Präsenzmelder `PD11-KNX-FLAT-DX-DE`)
   - **1.601 Gruppenadressen** (inkl. `1/7/240` & `1/7/241` DALI EVG-Störungszähler; `7/1/180`, `7/1/185`, `7/1/190` mit `DPT 1.001` ergänzt)
-  - **11.199 konfigurierte Geräte-Parameter** (vollständig Git-diffbar in `extracted/parameters.yaml`)
+  - **11.162 konfigurierte Geräte-Parameter** (vollständig Git-diffbar in `extracted/parameters.yaml`)
 
 ---
 
@@ -44,6 +44,8 @@ Exakte Detaildaten liegen automatisch generiert in:
 - **Noch offen:** Außenbereich (`Grillterrasse` `46..48`, `Loungeecke` `50..51`, `Ruheterrasse` `52..53`).
 
 ### 3.2 ETS5-Bereinigung & offene Abgleichpunkte (`reports/validation_report.md`)
+- **Abgeschlossen (06.12.2026, Kinderbereich Tag/Nacht & Duschszenario):**
+  - `1.1.101` (Bewegungsmelder Kinderbad `B2`, MDT `SCN-BWM55.01`): Tag-/Nacht-Objekt (`enableDayNight`) auf `nicht verwenden (0)` gesetzt (`KO#60`/`13/2/0` & Nachtmodus entfernt; `KO#0` → `1/0/145` und `KO#10` → `7/1/145` nach ComObjectRef-Wechsel neu verknüpft), `Nachlaufzeit` Lichtkanal 1 auf `5 min (300)` erhöht und `Aktion beim Sperren` (`pm.actionOnLockObjectOn_0`) auf `schaltet EIN (0)` umgestellt; per Vollprogrammierung auf den Bus übertragen. Einheitliches Verhalten bei Tag und Nacht (300 Lux, 5 min Nachlaufzeit). Glastaster Kinderzimmer `1.1.73` bleibt für Display-Standby an `13/2/0`; `S70 Fensterdeko` (`1.1.40`) bleibt an `1/0/236`.
 - **Abgeschlossen (03.12.2026, Paket B & Paket C Charge 1+2):**
   - `1.1.101` (Bewegungsmelder Kinderbad `B2`) in der Gebäudestruktur von `02 Garderobe` nach `06 Kinderbad` verschoben.
   - Fehlende DPTs auf den Außen-BWM-GAs `7/1/180`, `7/1/185`, `7/1/190` auf `1.001` ergänzt (`project_validate`: 0 Fehler, 0 `NO_DPT`-Warnungen).
