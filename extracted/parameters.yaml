@@ -20709,17 +20709,7 @@
       label: Objekt "Absolute Position/Beschattung sperren"
       value: "1"
       display_value: aktiv (1)
-    - ref: P-1194_R-3478
-      name: activateAbsDisable_5
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
     - ref: P-1194_R-3751
-      name: activateAbsDisable_5
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
-    - ref: P-1194_R-5724
       name: activateAbsDisable_5
       label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
       value: "1"
@@ -21389,17 +21379,7 @@
       label: Objekt "Absolute Position/Beschattung sperren"
       value: "1"
       display_value: aktiv (1)
-    - ref: P-1433_R-4021
-      name: activateAbsDisable_6
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
     - ref: P-1433_R-4302
-      name: activateAbsDisable_6
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
-    - ref: P-1433_R-5730
       name: activateAbsDisable_6
       label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
       value: "1"
@@ -21905,16 +21885,6 @@
       value: "2"
       display_value: "2"
     - ref: P-164_R-331
-      name: activateAbsDisable_0
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
-    - ref: P-164_R-332
-      name: activateAbsDisable_0
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
-    - ref: P-164_R-5694
       name: activateAbsDisable_0
       label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
       value: "1"
@@ -23069,16 +23039,6 @@
       label: Objekt "Absolute Position/Beschattung sperren"
       value: "1"
       display_value: aktiv (1)
-    - ref: P-271_R-536
-      name: activateAbsDisable_1
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
-    - ref: P-271_R-5700
-      name: activateAbsDisable_1
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
     - ref: P-271_R-5703
       name: activateAbsDisable_1
       label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
@@ -23669,17 +23629,7 @@
       label: Objekt "Absolute Position/Beschattung sperren"
       value: "1"
       display_value: aktiv (1)
-    - ref: P-494_R-1044
-      name: activateAbsDisable_2
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
     - ref: P-494_R-1362
-      name: activateAbsDisable_2
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
-    - ref: P-494_R-5706
       name: activateAbsDisable_2
       label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
       value: "1"
@@ -24254,17 +24204,7 @@
       label: Objekt "Absolute Position/Beschattung sperren"
       value: "1"
       display_value: aktiv (1)
-    - ref: P-717_R-1626
-      name: activateAbsDisable_3
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
     - ref: P-717_R-1932
-      name: activateAbsDisable_3
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
-    - ref: P-717_R-5712
       name: activateAbsDisable_3
       label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
       value: "1"
@@ -25004,17 +24944,7 @@
       label: Objekt "Absolute Position/Beschattung sperren"
       value: "1"
       display_value: aktiv (1)
-    - ref: P-957_R-2247
-      name: activateAbsDisable_4
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
     - ref: P-957_R-2559
-      name: activateAbsDisable_4
-      label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
-      value: "1"
-      display_value: aktiv (1)
-    - ref: P-957_R-5718
       name: activateAbsDisable_4
       label: Automatisch "Sperren absolute Position" bei Auf/Ab Handbedienung
       value: "1"
@@ -51009,6 +50939,16 @@
       label: Helligkeit
       value: "1"
       display_value: helligkeitsunabhängig (1)
+    - ref: P-148_R-208
+      name: extOnFallbackTime_0
+      label: Nachlaufzeit für Taster
+      value: "30"
+      display_value: 30 s (30)
+    - ref: P-149_R-210
+      name: extOnFallbackTime_1
+      label: ""
+      value: "30"
+      display_value: 30 s (30)
     - ref: P-154_R-26
       name: ChannelSensitiv_0
       label: Empfindlichkeit
@@ -51024,6 +50964,16 @@
       label: Wert für Tag/Nacht
       value: "1"
       display_value: Tag = 1 / Nacht = 0 (1)
+    - ref: P-170_R-514
+      name: extOnFallbackTime_2
+      label: ""
+      value: "30"
+      display_value: 30 s (30)
+    - ref: P-171_R-83
+      name: extOnFallbackTime_4 HLK
+      label: Nachlaufzeit
+      value: "30"
+      display_value: 30 s (30)
     - ref: P-172_R-117
       name: Active.pirDetectLevel_1
       label: ""
@@ -51177,8 +51127,8 @@
     - ref: P-541_R-1042
       name: pm.passiveTimeValue_3
       label: Totzeit nach Ausschalten
-      value: "30"
-      display_value: "30"
+      value: "10"
+      display_value: "10"
     - ref: P-573_R-1051
       name: LUM.thresholdSendFilterDay
       label: Senden bei Tag
@@ -51194,6 +51144,11 @@
       label: Lichtkanal 1
       value: "0"
       display_value: nicht aktiv (0)
+    - ref: P-658_R-1165
+      name: extOnFallbackTime_3
+      label: ""
+      value: "30"
+      display_value: 30 s (30)
     - ref: P-69_R-33
       name: Night.pirDetectLevel_0
       label: ""

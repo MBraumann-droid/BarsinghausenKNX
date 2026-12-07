@@ -805,7 +805,7 @@
   order_number: JAL-0810D.02
   room: Hausbau / Haus / 03 Obergeschoss / 06 Kinderbad / Nebenverteiler
   com_objects_configured: 112
-  parameters_configured: 1211
+  parameters_configured: 1197
   linked_group_addresses:
     - 3/0/125
     - 3/0/135
@@ -1781,7 +1781,7 @@
   order_number: SCN-P360K4.02
   room: Hausbau / Haus / 01 Untergeschoss / 04 Ruheraum
   com_objects_configured: 9
-  parameters_configured: 61
+  parameters_configured: 66
   linked_group_addresses:
     - 1/0/18
     - 1/0/238
