@@ -11,7 +11,7 @@
 | Aktive GA-Referenzen in `knx.things` | 1002 (980 eindeutige GAs) |
 | **In `knx.things` genutzt, aber NICHT in ETS vorhanden** | **0** |
 | **DPT-Abweichungen (ETS vs. `knx.things`)** | **89** |
-| In `knx.things` genutzt, aber in ETS ohne verknüpftes Gerät | 58 |
+| In `knx.things` genutzt, aber in ETS ohne verknüpftes Gerät | 57 |
 | Mehrfach in `knx.things` referenzierte GAs | 22 |
 
 ## 1. GAs in `knx.things`, die NICHT in der ETS existieren
@@ -173,7 +173,6 @@ Keine Auffälligkeiten – alle in `knx.things` verwendeten GAs existieren im ET
 | 764 | `cMelderSperrenKellertreppeB11BewegungsmelderTreppe` | `7/3/7` | Melder - Sperren - Kellertreppe - B11 - Bewegungsmelder Treppe |
 | 768 | `cMelderSperrenKellertreppeB12Praesenzmelder` | `7/3/8` | Melder - Sperren - Kellertreppe - B12 - Präsenzmelder |
 | 776 | `cMelderSperrenSchlafzimmerB9PraesenzmelderBett` | `7/3/156` | Melder - Sperren - Schlafzimmer - B9 - Präsenzmelder Bett |
-| 784 | `cMelderSperrenGaestetoiletteB3Praesenzmelder` | `7/3/75` | Melder - Sperren - Gästetoilette - B3 - Präsenzmelder |
 
 ## 4. Mehrfach in `knx.things` referenzierte GAs (Prüfliste)
 

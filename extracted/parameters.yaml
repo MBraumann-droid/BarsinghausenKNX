@@ -47464,11 +47464,6 @@
       label: Objekttyp für Ausgang - Licht
       value: "1"
       display_value: Dimmen absolut (1)
-    - ref: P-1010_R-865
-      name: d_selectObjectType_Light
-      label: Objekttyp für Ausgang - Licht
-      value: "4"
-      display_value: Szene (4)
     - ref: P-1014_R-472
       name: d_selectObjectType_HLK
       label: Objekttyp für Ausgang - HLK
@@ -47684,16 +47679,21 @@
       label: Bewegungsfilter bei Bereitschaft
       value: "750"
       display_value: aktiv, kurze Bewegungen filtern (750)
+    - ref: P-455_R-859
+      name: pm.followUpTimeValue_2
+      label: Nachlaufzeit
+      value: "30"
+      display_value: 30 s (30)
     - ref: P-456_R-860
       name: pm.forceLockObjectUsage_2
       label: Zwangsführungsobjekt oder Sperrobjekt
       value: "1"
       display_value: Sperrobjekt (1)
-    - ref: P-467_R-887
-      name: AdditionalSwitchObject_2
-      label: Ausgang 2 (Zusätzliches Schaltobjekt)
+    - ref: P-49_R-36
+      name: ChannelActive_2
+      label: Lichtkanal 3
       value: "1"
-      display_value: EIN und AUS (1)
+      display_value: aktiv (1)
     - ref: P-4_R-4
       name: enableActivityLED
       label: LED grün
@@ -48084,11 +48084,6 @@
       label: Szene Nummer bei Nacht für AUS
       value: "18"
       display_value: 19 (18)
-    - ref: UP-470_R-77
-      name: pirChannels_2
-      label: Aktive Sensoren
-      value: "0"
-      display_value: "--- (0)"
     - ref: UP-471_R-851
       name: pm.hlkNumberOfTimeSlots_2
       label: ""
@@ -48544,11 +48539,11 @@
       label: Melder sendet
       value: "3"
       display_value: Szenennummer (3)
-    - ref: P-433_R-565
-      name: Sperrung zeitlich begrenzt
-      label: Sperrung zeitlich begrenzt
-      value: "1"
-      display_value: aktiviert (1)
+    - ref: P-428_R-560
+      name: Verhalten bei Deaktivierung der Sperrung
+      label: Verhalten bei Deaktivierung der Sperrung
+      value: "0"
+      display_value: entsperren (0)
     - ref: P-434_R-566
       name: Zeit in h
       label: "Sperrzeit\nin Minuten"
@@ -50399,6 +50394,11 @@
       label: Länge des Beobachtungsfensters
       value: "10"
       display_value: "10"
+    - ref: P-165_R-220
+      name: pm.forceLockObjectUsage_4 HLK
+      label: Zwangsführungsobjekt oder Sperrobjekt
+      value: "1"
+      display_value: Sperrobjekt (1)
     - ref: P-16_R-16
       name: enableDayNightValue
       label: Wert für Tag/Nacht
@@ -50484,6 +50484,11 @@
       label: Nachlaufzeit
       value: "60"
       display_value: 1 min (60)
+    - ref: P-375_R-594
+      name: pm.forceLockObjectUsage_1
+      label: Zwangsführungsobjekt oder Sperrobjekt
+      value: "1"
+      display_value: Sperrobjekt (1)
     - ref: P-385_R-619
       name: AdditionalSwitchObject_1
       label: Ausgang 2 (Zusätzliches Schaltobjekt)
@@ -50529,6 +50534,11 @@
       label: LED grün
       value: "0"
       display_value: nicht aktiv (0)
+    - ref: P-5002_R-5002
+      name: pm.forceLockObjectUsage_0
+      label: Zwangsführungsobjekt oder Sperrobjekt
+      value: "1"
+      display_value: Sperrobjekt (1)
     - ref: P-500_R-909
       name: Temperature
       label: Temperaturmessung

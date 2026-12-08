@@ -1608,8 +1608,8 @@
   product: SCN-G360K3.02 Glas Presence Detector CL 3S
   order_number: SCN-G360K3.02
   room: Hausbau / Haus / 02 Erdgeschoss / 01 Flur
-  com_objects_configured: 12
-  parameters_configured: 141
+  com_objects_configured: 14
+  parameters_configured: 140
   linked_group_addresses:
     - 1/0/50
     - 1/2/70
@@ -1620,6 +1620,7 @@
     - 8/3/45
     - 10/0/0
     - 13/2/0
+    - 13/2/6
 - individual_address: 1.1.101
   name: Bewegungsmelder
   description: "B2 - Bewegungsmelder - Kinderbad - "
@@ -1642,13 +1643,14 @@
   product: PD11-KNX-FLAT-DX-DE
   order_number: "93392"
   room: Hausbau / Haus / 02 Erdgeschoss / 03 Gästetoilette
-  com_objects_configured: 5
+  com_objects_configured: 6
   parameters_configured: 64
   linked_group_addresses:
     - 1/0/78
     - 1/0/235
     - 1/0/243
     - 7/0/75
+    - 7/3/75
     - 8/0/75
     - 8/3/75
     - 10/0/0
@@ -1734,8 +1736,8 @@
   product: SCN-G360K3.02 Glas Presence Detector CL 3S
   order_number: SCN-G360K3.02
   room: Hausbau / Haus / 03 Obergeschoss / 03 Elternbad
-  com_objects_configured: 12
-  parameters_configured: 64
+  com_objects_configured: 15
+  parameters_configured: 67
   linked_group_addresses:
     - 1/0/130
     - 7/0/127
@@ -1743,6 +1745,7 @@
     - 8/3/125
     - 10/0/0
     - 13/2/0
+    - 13/2/6
 - individual_address: 1.1.109
   name: Bewegungsmelder
   description: "B11 - Bewegungsmelder - Kellertreppe - "

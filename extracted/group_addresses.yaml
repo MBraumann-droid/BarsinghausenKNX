@@ -10354,7 +10354,8 @@
   middle_group: Melder - Sperren
   dpt: "1.001"
   description: ""
-  linked_devices: []
+  linked_devices:
+    - 1.1.102
 - address: 7/3/80
   name: Melder - Sperren - Wohnzimmer - B4 - Präsenzmelder
   main_group: Melder
@@ -12636,7 +12637,9 @@
   dpt: "1.003"
   description: ""
   linked_devices:
+    - 1.1.100
     - 1.1.103
+    - 1.1.108
 - address: 13/2/7
   name: Zentral - Steuerung Tag/Nacht - Schlafzimmer
   main_group: Zentral
