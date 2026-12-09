@@ -24284,6 +24284,11 @@
       label: Einzel-Tastenfunktion
       value: "3"
       display_value: Szene (3)
+    - ref: P-579_R-1142
+      name: EnableButtonMain_3
+      label: Einzel-Tastenfunktion
+      value: "7"
+      display_value: Schalten/Werte senden kurz/lang (mit 2 Objekten) (7)
     - ref: P-602_R-620
       name: SymbolDCA24
       label: ""
@@ -24319,6 +24324,16 @@
       label: Unterfunktion
       value: "1"
       display_value: Umschalten (1)
+    - ref: P-648_R-2718
+      name: ButtonShort_3
+      label: Aktion kurze Taste
+      value: "2"
+      display_value: Umschalten (2)
+    - ref: P-650_R-2720
+      name: ButtonLong_3
+      label: Aktion lange Taste
+      value: "1"
+      display_value: Schalten Ein (1)
     - ref: P-678_R-1272
       name: Button_Switch_Function_2
       label: Unterfunktion
@@ -24414,12 +24429,27 @@
       label: Farbe des Symbols für "Aus"
       value: "3"
       display_value: Grau (3)
+    - ref: P-787_R-3770
+      name: FunctionColorZero_3
+      label: Farbe des Symbols für "Aus"
+      value: "3"
+      display_value: Grau (3)
     - ref: P-788_R-3649
       name: FunctionColorOne_3
       label: Farbe des Symbols für "Ein"
       value: "243"
       display_value: Gelb (243)
+    - ref: P-788_R-3772
+      name: FunctionColorOne_3
+      label: Farbe des Symbols für "Ein"
+      value: "243"
+      display_value: Gelb (243)
     - ref: P-789_R-3650
+      name: FunctionIconsOne_3
+      label: Symbol für "Ein"
+      value: "24"
+      display_value: "Symbol 25: Szene TV (24)"
+    - ref: P-789_R-3773
       name: FunctionIconsOne_3
       label: Symbol für "Ein"
       value: "24"
@@ -24649,11 +24679,21 @@
       label: Symbol für "Aus"
       value: "24"
       display_value: "Symbol 25: Szene TV (24)"
+    - ref: UP-889_R-3771
+      name: FunctionIconsZero_3
+      label: Symbol für "Aus"
+      value: "24"
+      display_value: "Symbol 25: Szene TV (24)"
     - ref: UP-88_R-1731
       name: FunctionDescriptionString_1
       label: Text
       value: Ambiente
       display_value: Ambiente
+    - ref: UP-914_R-3762
+      name: OM_InputUsage_timeDuration_3
+      label: Individuelle Zeit für langen Tastendruck
+      value: "2000"
+      display_value: 2,0 s (2000)
     - ref: UP-93_R-2087
       name: FunctionIconsZero_1
       label: Symbol

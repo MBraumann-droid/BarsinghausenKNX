@@ -10,10 +10,10 @@ Diese Knowledge Base dokumentiert die KNX-Anlage der privaten Referenz-Instanz *
 - **ETS-Version:** ETS5 Professional (`5.7.1428.39779`) + `KNX-MCP` (`1.2.1.0`)
 - **KNX/IP-Tunnel-Interface:** `192.168.179.111:3671` (Gegenstelle openHAB: `192.168.179.105`)
 - **Gruppenadress-Stil:** 3-stufig (`Hauptgruppe/Mittelgruppe/Untergruppe`)
-- **Bestand (Stand Snapshot `2026-12-06`):**
+- **Bestand (Stand Snapshot `2026-12-09`):**
   - **57 KNX-Geräte** (u. a. MDT Glastaster II Smart `BE-GT2Tx.01`, MDT Glas-LED-Anzeige `SCN-GLED1x.01`, MDT Präsenzmelder, MDT Heizungsaktoren `AKH-0400.02`, Interra 16-fach Schaltaktoren `ITR516-16A`, Theben 8-fach Dimmaktoren `DM 8-2 T`, ABB DALI-Gateway `DG/S2.64.1.1`, ABB Spannungsversorgung `SV/S30.640.5.1`, B.E.G. Präsenzmelder `PD11-KNX-FLAT-DX-DE`)
-  - **1.601 Gruppenadressen** (inkl. `1/7/240` & `1/7/241` DALI EVG-Störungszähler; `7/1/180`, `7/1/185`, `7/1/190` mit `DPT 1.001` ergänzt)
-  - **11.162 konfigurierte Geräte-Parameter** (vollständig Git-diffbar in `extracted/parameters.yaml`)
+  - **1.602 Gruppenadressen** (inkl. `1/7/240` & `1/7/241` DALI EVG-Störungszähler, `7/1/180`, `7/1/185`, `7/1/190` mit `DPT 1.001` sowie `13/4/4` Alarm Quittieren)
+  - **10.600 konfigurierte Geräte-Parameter** (vollständig Git-diffbar in `extracted/parameters.yaml`)
 
 ---
 
@@ -44,6 +44,9 @@ Exakte Detaildaten liegen automatisch generiert in:
 - **Noch offen:** Außenbereich (`Grillterrasse` `46..48`, `Loungeecke` `50..51`, `Ruheterrasse` `52..53`).
 
 ### 3.2 ETS5-Bereinigung & offene Abgleichpunkte (`reports/validation_report.md`)
+- **Abgeschlossen (09.12.2026, Alarmanlage – verdeckte Quittierung Flur-Glastaster `1.1.61`):**
+  - Neue Gruppenadresse **`13/4/4` (`Zentral - Alarm Quittieren`, DPT `1.001`)** angelegt.
+  - Flur-Glastaster II Smart **`1.1.61`** (`BE-GT20x.01`, Taste 4 `Außen`): auf `Schalten kurz/lang (mit 2 Objekten)` umgestellt – kurzer Druck schaltet unverändert `1/0/180` (`S30` Wandbeleuchtung Eingang), **langer Druck (`2,0 s` individuell)** sendet `1` (`EIN`) über Objekt 17 auf **`13/4/4`** (Display-Text `Außen` & Symbole unverändert zur Tarnung). Per Vollprogrammierung (`mode: full`, 55 s) erfolgreich auf den Bus übertragen.
 - **Abgeschlossen (09.12.2026, `10/0/0`-Szenen-Kollisionsschutz):**
   - Theben 8-fach Dimmaktoren `1.1.5` (`DA1`) und `1.1.41` (`DA2`): `C8_F6_Teilnahme Zentral Szene` auf `ja (1)` ergänzt (`Alle Szenenzustände des Kanals = nach Download unverändert` auf allen 8 Kanälen), `10/0/0` einmalig an `Obj. 234` (*Zentral Szenen – Abrufen/speichern*) verknüpft und die 8 Einzel-Szenenobjekte (`Obj. 5, 25, 45, 65, 85, 105, 125, 145`) getrennt.
   - Interra 16-fach Schaltaktoren `1.1.2` (`SA1`), `1.1.3` (`SA2`), `1.1.4` (`SA3`), `1.1.40` (`SA4`): insgesamt 40 Ausgänge ohne aktive Szenen (u. a. Türöffner `S73`/`S74`, Beregnung `S81–S85`, Schwalldusche, LED-Trafos `S86`/`S87`, Fensterdeko) von `10/0/0` getrennt (`1.1.2`: 16→7, `1.1.3`: 16→5, `1.1.4`: 15→4, `1.1.40`: 12→3).
@@ -57,7 +60,7 @@ Exakte Detaildaten liegen automatisch generiert in:
   - Glastaster Schlafzimmer rechts `1.1.71`: Lamellenstatus-Objekte `#32/#42/#52` von Befehls-GA `3/5/155..157` auf Status-GA `3/6/155..157` korrigiert.
   - **9 Geräte erfolgreich auf den Bus programmiert:** `1.1.11` (partiell), `1.1.102` (partiell), `1.1.43` (partiell) sowie `1.1.74`, `1.1.75`, `1.1.101`, `1.1.110`, `1.1.70`, `1.1.71` (MDT-Vollprogrammierung).
   - **Verbleibende `DOWNLOAD_PENDING`-Warnungen (nur noch 3, Charge 3 – Infrastruktur):** `1.1.3` (Interra 16-fach Schaltaktor), `1.1.134` (Zehnder ComfoConnect), `1.1.136` (Elektrozähler).
-- Alle **1.002 aktiven GA-Referenzen** in `BarsinghausenOpenhab/things/knx.things` existieren im ETS-Projekt (**0 fehlende GAs**).
+- Alle **1.005 aktiven GA-Referenzen** in `BarsinghausenOpenhab/things/knx.things` existieren im ETS-Projekt (**0 fehlende GAs**).
 - Verbleibend: **89 Minor-DPT-Abweichungen** zwischen `knx.things` und ETS (Heizungs-/Jalousiediagnose `16.001` vs. `16.000`, Sperr-/Jalousie-1-Bit-Subtypen) sowie **22 mehrfach referenzierte Jalousie-GAs** (`3/0/*`).
 
 ---

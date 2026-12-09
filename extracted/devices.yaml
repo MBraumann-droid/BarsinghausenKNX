@@ -953,12 +953,11 @@
   product: BE-GT20x.01 Glass Push Button II Smart
   order_number: BE-GT20x.01
   room: Hausbau / Haus / 02 Erdgeschoss / 01 Flur
-  com_objects_configured: 33
-  parameters_configured: 186
+  com_objects_configured: 35
+  parameters_configured: 194
   linked_group_addresses:
     - 1/0/50
     - 1/0/70
-    - 1/0/180
     - 1/0/181
     - 1/0/190
     - 1/0/195
@@ -985,6 +984,7 @@
     - 13/4/1
     - 13/4/2
     - 13/4/3
+    - 13/4/4
     - 13/5/0
 - individual_address: 1.1.62
   name: LED Anzeige Glas

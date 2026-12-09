@@ -722,7 +722,6 @@
   description: ""
   linked_devices:
     - 1.1.4
-    - 1.1.61
 - address: 1/0/181
   name: Beleuchtung - Schalten - Eingangsbereich - S31 - Giebelbeleuchtung
   main_group: Beleuchtung
@@ -12792,6 +12791,14 @@
     - 1.1.72
     - 1.1.73
     - 1.1.78
+- address: 13/4/4
+  name: Zentral - Alarm Quittieren
+  main_group: Zentral
+  middle_group: Zentral - Alarme
+  dpt: "1.001"
+  description: ""
+  linked_devices:
+    - 1.1.61
 - address: 13/5/0
   name: Tastermeldung
   main_group: Zentral
