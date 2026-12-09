@@ -2469,21 +2469,6 @@
       label: Arrangement
       value: "0"
       display_value: Beleuchtung (0)
-    - ref: P-1136_R-1136
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out11
-      display_value: Using Out11
-    - ref: P-1138_R-1138
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out12
-      display_value: Using Out12
-    - ref: P-11510_R-11511
-      name: Out7.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-11510_R-11787
       name: Out7.Lighting.FeedbackStartupTimeDelay
       label: Verzög. Zustandsrückmeld. bei Einschalt.
@@ -2499,29 +2484,9 @@
       label: Periodische Zustandsrückmeldung
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-11514_R-11514
-      name: Out7.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-11519_R-11519
-      name: Out7.Scene1.Enable
-      label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-11519_R-11800
       name: Out7.Scene1.Enable
       label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-11530_R-11530
-      name: Out14.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-11532_R-11532
-      name: Out7.Scene2.Enable
-      label: Szene 2
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-11532_R-11806
@@ -2529,24 +2494,9 @@
       label: Szene 2
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-11533_R-11533
-      name: Out14.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-11545_R-11545
-      name: Out7.Scene3.Enable
-      label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-11545_R-11812
       name: Out7.Scene3.Enable
       label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-11558_R-11558
-      name: Out7.Scene4.Enable
-      label: Szene 4
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-11558_R-11818
@@ -2554,19 +2504,9 @@
       label: Szene 4
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-11571_R-11571
-      name: Out7.Scene5.Enable
-      label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-11571_R-11824
       name: Out7.Scene5.Enable
       label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-11584_R-11584
-      name: Out7.Scene6.Enable
-      label: Szene 6
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-11584_R-11830
@@ -2574,19 +2514,9 @@
       label: Szene 6
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-11597_R-11597
-      name: Out7.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-11597_R-11836
       name: Out7.Scene7.Enable
       label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-11610_R-11610
-      name: Out7.Scene8.Enable
-      label: Szene 8
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-11610_R-11842
@@ -2594,19 +2524,9 @@
       label: Szene 8
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-11623_R-11623
-      name: Out7.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-11623_R-11848
       name: Out7.Scene9.Enable
       label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-11636_R-11636
-      name: Out7.Scene10.Enable
-      label: Szene 10
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-11636_R-11857
@@ -2614,19 +2534,9 @@
       label: Szene 10
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-11649_R-11649
-      name: Out7.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-11649_R-11869
       name: Out7.Scene11.Enable
       label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-11662_R-11662
-      name: Out7.Scene12.Enable
-      label: Szene 12
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-11662_R-11881
@@ -2634,19 +2544,9 @@
       label: Szene 12
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-11675_R-11675
-      name: Out7.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-11675_R-11887
       name: Out7.Scene13.Enable
       label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-11688_R-11688
-      name: Out7.Scene14.Enable
-      label: Szene 14
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-11688_R-11893
@@ -2654,19 +2554,9 @@
       label: Szene 14
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-11701_R-11701
-      name: Out7.Scene15.Enable
-      label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-11701_R-11899
       name: Out7.Scene15.Enable
       label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-11714_R-11714
-      name: Out7.Scene16.Enable
-      label: Szene 16
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-11714_R-11905
@@ -2674,56 +2564,16 @@
       label: Szene 16
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-11_R-70
-      name: Config.Role6
-      label: Arrangement
-      value: "0"
-      display_value: Beleuchtung (0)
-    - ref: P-12053_R-12053
-      name: Out8.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12060_R-12060
       name: Out8.Lighting.LockingFunction
       label: Sperrfunktion
       value: "2"
       display_value: Sperren bei Wert 1 (2)
-    - ref: P-12061_R-12062
-      name: Out8.Lighting.LockingStatusBeginning
-      label: Ausgangszustand bei Beginn der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-12063_R-12064
-      name: Out8.Lighting.LockingStatusAfter
-      label: Ausgangszustand bei Ende der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-12065_R-12065
-      name: Out8.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: P-12066_R-12067
-      name: Out8.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12068_R-12068
       name: Out8.Lighting.FeedbackCyclic
       label: Periodische Zustandsrückmeldung
       value: "6"
       display_value: 10 min (6)
-    - ref: P-12070_R-12070
-      name: Out8.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12074_R-12074
-      name: Out8.Scene1.Enable
-      label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12079_R-12079
       name: Out8.Scene1.Number
       label: Szene 1 Name
@@ -2744,11 +2594,6 @@
       label: Szene 1 Dauer (0 … 255 Sek.)
       value: "0"
       display_value: "0"
-    - ref: P-12095_R-12095
-      name: Out8.Scene2.Enable
-      label: Szene 2
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12099_R-12099
       name: Out8.Scene2.Number
       label: Szene 2 Name
@@ -2769,11 +2614,6 @@
       label: Szene 2 Dauer (0 … 255 Sek.)
       value: "0"
       display_value: "0"
-    - ref: P-12112_R-12112
-      name: Out8.Scene3.Enable
-      label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12116_R-12116
       name: Out8.Scene3.Number
       label: Szene 3 Name
@@ -2794,11 +2634,6 @@
       label: Szene 3 Dauer (0 … 255 Sek.)
       value: "0"
       display_value: "0"
-    - ref: P-12129_R-12129
-      name: Out8.Scene4.Enable
-      label: Szene 4
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12133_R-12133
       name: Out8.Scene4.Number
       label: Szene 4 Name
@@ -2819,11 +2654,6 @@
       label: Szene 4 Dauer (0 … 255 Sek.)
       value: "0"
       display_value: "0"
-    - ref: P-12146_R-12146
-      name: Out8.Scene5.Enable
-      label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12150_R-12150
       name: Out8.Scene5.Number
       label: Szene 5 Name
@@ -2844,66 +2674,11 @@
       label: Szene 5 Dauer (0 … 255 Sek.)
       value: "0"
       display_value: "0"
-    - ref: P-12163_R-12163
-      name: Out8.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12180_R-12180
-      name: Out8.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12197_R-12197
-      name: Out8.Scene8.Enable
-      label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12214_R-12214
-      name: Out8.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12231_R-12231
-      name: Out8.Scene10.Enable
-      label: Szene 10
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12248_R-12248
-      name: Out8.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12265_R-12265
-      name: Out8.Scene12.Enable
-      label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12282_R-12282
-      name: Out8.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12283_R-12283
-      name: Out13.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12299_R-12299
-      name: Out8.Scene14.Enable
-      label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-1230_R-1230
       name: Config.Desc
       label: Beschreibung
       value: Using Out11+Out12
       display_value: Using Out11+Out12
-    - ref: P-12316_R-12316
-      name: Out8.Scene15.Enable
-      label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12326_R-12326
       name: Out15.Lighting.LockingFunction
       label: Sperrfunktion
@@ -2919,21 +2694,6 @@
       label: Arrangement
       value: "0"
       display_value: Beleuchtung (0)
-    - ref: P-12333_R-12333
-      name: Out8.Scene16.Enable
-      label: Szene 16
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1233_R-1757
-      name: Config.Role14
-      label: Arrangement
-      value: "0"
-      display_value: Beleuchtung (0)
-    - ref: P-12343_R-12343
-      name: Out15.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12343_R-23135
       name: Out15.Lighting.FeedbackStartupTimeDelay
       label: Verzög. Zustandsrückmeld. bei Einschalt.
@@ -2949,21 +2709,6 @@
       label: Periodische Zustandsrückmeldung
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-12351_R-12351
-      name: Out8.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-12352_R-12352
-      name: Out8.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-12353_R-12353
-      name: Out8.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12390_R-12390
       name: Out9.Lighting.LockingFunction
       label: Sperrfunktion
@@ -2972,11 +2717,6 @@
     - ref: P-12390_R-13935
       name: Out9.Lighting.LockingFunction
       label: Sperrfunktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12396_R-12397
-      name: Out9.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12396_R-13947
@@ -2994,24 +2734,9 @@
       label: Periodische Zustandsrückmeldung
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-12400_R-12400
-      name: Out9.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12404_R-12404
-      name: Out9.Scene1.Enable
-      label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12404_R-14063
       name: Out9.Scene1.Enable
       label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12408_R-12408
-      name: Out15.Lighting.FlahingEnable
-      label: Blinken
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12409_R-12409
@@ -3024,11 +2749,6 @@
       label: Szene 1 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-12418_R-12418
-      name: Out15.Scene1.Enable
-      label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12418_R-22784
       name: Out15.Scene1.Enable
       label: Szene 1
@@ -3044,11 +2764,6 @@
       label: Szene 1 Name
       value: "36"
       display_value: "36"
-    - ref: P-12425_R-12425
-      name: Out9.Scene2.Enable
-      label: Szene 2
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12425_R-14067
       name: Out9.Scene2.Enable
       label: Szene 2
@@ -3079,11 +2794,6 @@
       label: Szene 1 Dauer (0 … 255 Sek.)
       value: "0"
       display_value: "0"
-    - ref: P-12442_R-12442
-      name: Out9.Scene3.Enable
-      label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12442_R-14071
       name: Out9.Scene3.Enable
       label: Szene 3
@@ -3094,11 +2804,6 @@
       label: Szene 3 Name
       value: "43"
       display_value: "43"
-    - ref: P-12448_R-12448
-      name: Out15.Scene2.Enable
-      label: Szene 2
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12448_R-23208
       name: Out15.Scene2.Enable
       label: Szene 2
@@ -3119,11 +2824,6 @@
       label: Szene 3 Dauer (0 … 255 Sek.)
       value: "0"
       display_value: "0"
-    - ref: P-12459_R-12459
-      name: Out9.Scene4.Enable
-      label: Szene 4
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12459_R-14075
       name: Out9.Scene4.Enable
       label: Szene 4
@@ -3154,19 +2854,9 @@
       label: Szene 4 Dauer (0 … 255 Sek.)
       value: "0"
       display_value: "0"
-    - ref: P-12474_R-12474
-      name: Out15.Scene3.Enable
-      label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12474_R-23214
       name: Out15.Scene3.Enable
       label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12476_R-12476
-      name: Out9.Scene5.Enable
-      label: Szene 5
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12476_R-14079
@@ -3199,11 +2889,6 @@
       label: Szene 5 Dauer (0 … 255 Sek.)
       value: "0"
       display_value: "0"
-    - ref: P-12493_R-12493
-      name: Out9.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12493_R-14083
       name: Out9.Scene6.Enable
       label: Szene 6
@@ -3214,11 +2899,6 @@
       label: Szene 3 Dauer (0 … 255 Sek.)
       value: "0"
       display_value: "0"
-    - ref: P-12499_R-12499
-      name: Out15.Scene4.Enable
-      label: Szene 4
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12499_R-23220
       name: Out15.Scene4.Enable
       label: Szene 4
@@ -3229,11 +2909,6 @@
       label: Szene 4 Name
       value: "39"
       display_value: "39"
-    - ref: P-12510_R-12510
-      name: Out9.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12510_R-14087
       name: Out9.Scene7.Enable
       label: Szene 7
@@ -3249,19 +2924,9 @@
       label: Szene 4 Dauer (0 … 255 Sek.)
       value: "0"
       display_value: "0"
-    - ref: P-12525_R-12525
-      name: Out15.Scene5.Enable
-      label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12525_R-23226
       name: Out15.Scene5.Enable
       label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12527_R-12527
-      name: Out9.Scene8.Enable
-      label: Szene 8
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12527_R-14091
@@ -3279,11 +2944,6 @@
       label: Szene 5 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-12544_R-12544
-      name: Out9.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12544_R-14095
       name: Out9.Scene9.Enable
       label: Szene 9
@@ -3294,19 +2954,9 @@
       label: Szene 5 Dauer (0 … 255 Sek.)
       value: "0"
       display_value: "0"
-    - ref: P-12550_R-12550
-      name: Out15.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12550_R-23232
       name: Out15.Scene6.Enable
       label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12561_R-12561
-      name: Out9.Scene10.Enable
-      label: Szene 10
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12561_R-14099
@@ -3314,19 +2964,9 @@
       label: Szene 10
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-12576_R-12576
-      name: Out15.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12576_R-23238
       name: Out15.Scene7.Enable
       label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12578_R-12578
-      name: Out9.Scene11.Enable
-      label: Szene 11
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12578_R-14103
@@ -3334,19 +2974,9 @@
       label: Szene 11
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-12595_R-12595
-      name: Out9.Scene12.Enable
-      label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12595_R-14107
       name: Out9.Scene12.Enable
       label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12601_R-12601
-      name: Out15.Scene8.Enable
-      label: Szene 8
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12601_R-23244
@@ -3354,19 +2984,9 @@
       label: Szene 8
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-12612_R-12612
-      name: Out9.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12612_R-14111
       name: Out9.Scene13.Enable
       label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12627_R-12627
-      name: Out15.Scene9.Enable
-      label: Szene 9
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12627_R-23250
@@ -3374,19 +2994,9 @@
       label: Szene 9
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-12629_R-12629
-      name: Out9.Scene14.Enable
-      label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12629_R-14115
       name: Out9.Scene14.Enable
       label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12646_R-12646
-      name: Out9.Scene15.Enable
-      label: Szene 15
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12646_R-14119
@@ -3394,19 +3004,9 @@
       label: Szene 15
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-12652_R-12652
-      name: Out15.Scene10.Enable
-      label: Szene 10
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12652_R-23256
       name: Out15.Scene10.Enable
       label: Szene 10
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12663_R-12663
-      name: Out9.Scene16.Enable
-      label: Szene 16
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12663_R-14123
@@ -3414,29 +3014,9 @@
       label: Szene 16
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-12678_R-12678
-      name: Out15.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12678_R-23262
       name: Out15.Scene11.Enable
       label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12681_R-12681
-      name: Out9.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-12730_R-12730
-      name: Out10.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12756_R-12756
-      name: Out15.Scene12.Enable
-      label: Szene 12
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12756_R-23268
@@ -3444,19 +3024,9 @@
       label: Szene 12
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-12782_R-12782
-      name: Out15.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12782_R-23274
       name: Out15.Scene13.Enable
       label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12807_R-12807
-      name: Out15.Scene14.Enable
-      label: Szene 14
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12807_R-23280
@@ -3464,19 +3034,9 @@
       label: Szene 14
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-12833_R-12833
-      name: Out15.Scene15.Enable
-      label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-12833_R-23286
       name: Out15.Scene15.Enable
       label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-12858_R-12858
-      name: Out15.Scene16.Enable
-      label: Szene 16
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-12858_R-23292
@@ -3484,11 +3044,6 @@
       label: Szene 16
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-12885_R-12885
-      name: Out15.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
     - ref: P-13050_R-13050
       name: Out11.Lighting.LockingFunction
       label: Sperrfunktion
@@ -3497,11 +3052,6 @@
     - ref: P-13050_R-13936
       name: Out11.Lighting.LockingFunction
       label: Sperrfunktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13056_R-13057
-      name: Out11.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-13056_R-13948
@@ -3519,24 +3069,9 @@
       label: Periodische Zustandsrückmeldung
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-13060_R-13060
-      name: Out11.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13064_R-13064
-      name: Out11.Scene1.Enable
-      label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-13064_R-14178
       name: Out11.Scene1.Enable
       label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13085_R-13085
-      name: Out11.Scene2.Enable
-      label: Szene 2
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-13085_R-14182
@@ -3544,19 +3079,9 @@
       label: Szene 2
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-13102_R-13102
-      name: Out11.Scene3.Enable
-      label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-13102_R-14186
       name: Out11.Scene3.Enable
       label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13119_R-13119
-      name: Out11.Scene4.Enable
-      label: Szene 4
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-13119_R-14190
@@ -3564,19 +3089,9 @@
       label: Szene 4
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-13136_R-13136
-      name: Out11.Scene5.Enable
-      label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-13136_R-14194
       name: Out11.Scene5.Enable
       label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13153_R-13153
-      name: Out11.Scene6.Enable
-      label: Szene 6
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-13153_R-14198
@@ -3584,19 +3099,9 @@
       label: Szene 6
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-13170_R-13170
-      name: Out11.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-13170_R-14202
       name: Out11.Scene7.Enable
       label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13187_R-13187
-      name: Out11.Scene8.Enable
-      label: Szene 8
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-13187_R-14206
@@ -3604,19 +3109,9 @@
       label: Szene 8
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-13204_R-13204
-      name: Out11.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-13204_R-14210
       name: Out11.Scene9.Enable
       label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13221_R-13221
-      name: Out11.Scene10.Enable
-      label: Szene 10
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-13221_R-14214
@@ -3624,19 +3119,9 @@
       label: Szene 10
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-13238_R-13238
-      name: Out11.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-13238_R-14218
       name: Out11.Scene11.Enable
       label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13255_R-13255
-      name: Out11.Scene12.Enable
-      label: Szene 12
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-13255_R-14222
@@ -3644,19 +3129,9 @@
       label: Szene 12
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-13272_R-13272
-      name: Out11.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-13272_R-14226
       name: Out11.Scene13.Enable
       label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13289_R-13289
-      name: Out11.Scene14.Enable
-      label: Szene 14
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-13289_R-14230
@@ -3664,19 +3139,9 @@
       label: Szene 14
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-13306_R-13306
-      name: Out11.Scene15.Enable
-      label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-13306_R-14234
       name: Out11.Scene15.Enable
       label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13323_R-13323
-      name: Out11.Scene16.Enable
-      label: Szene 16
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-13323_R-14238
@@ -3684,191 +3149,26 @@
       label: Szene 16
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-13341_R-13341
-      name: Out11.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-13373_R-13373
-      name: Out12.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-13380_R-13380
       name: Out12.Lighting.LockingFunction
       label: Sperrfunktion
       value: "2"
       display_value: Sperren bei Wert 1 (2)
-    - ref: P-13381_R-13382
-      name: Out12.Lighting.LockingStatusBeginning
-      label: Ausgangszustand bei Beginn der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-13383_R-13384
-      name: Out12.Lighting.LockingStatusAfter
-      label: Ausgangszustand bei Ende der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-13385_R-13385
-      name: Out12.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: P-13386_R-13387
-      name: Out12.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-13388_R-13388
       name: Out12.Lighting.FeedbackCyclic
       label: Periodische Zustandsrückmeldung
       value: "6"
       display_value: 10 min (6)
-    - ref: P-13390_R-13390
-      name: Out12.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13394_R-13394
-      name: Out12.Scene1.Enable
-      label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13415_R-13415
-      name: Out12.Scene2.Enable
-      label: Szene 2
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13432_R-13432
-      name: Out12.Scene3.Enable
-      label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13449_R-13449
-      name: Out12.Scene4.Enable
-      label: Szene 4
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13466_R-13466
-      name: Out12.Scene5.Enable
-      label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13483_R-13483
-      name: Out12.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13500_R-13500
-      name: Out12.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13517_R-13517
-      name: Out12.Scene8.Enable
-      label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13534_R-13534
-      name: Out12.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13551_R-13551
-      name: Out12.Scene10.Enable
-      label: Szene 10
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13568_R-13568
-      name: Out12.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13585_R-13585
-      name: Out12.Scene12.Enable
-      label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13602_R-13602
-      name: Out12.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13619_R-13619
-      name: Out12.Scene14.Enable
-      label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13636_R-13636
-      name: Out12.Scene15.Enable
-      label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13641_R-22834
-      name: Out16.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13653_R-13653
-      name: Out12.Scene16.Enable
-      label: Szene 16
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-13671_R-13671
-      name: Out12.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-13672_R-13672
-      name: Out12.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-13673_R-13673
-      name: Out12.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-13967_R-22841
       name: Out16.Lighting.LockingFunction
       label: Sperrfunktion
       value: "2"
       display_value: Sperren bei Wert 1 (2)
-    - ref: P-13977_R-22844
-      name: Out16.Lighting.LockingStatusBeginning
-      label: Ausgangszustand bei Beginn der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-13994_R-22845
-      name: Out16.Lighting.LockingStatusAfter
-      label: Ausgangszustand bei Ende der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-14007_R-22846
-      name: Out16.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: P-14017_R-22847
-      name: Out16.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-14032_R-22848
       name: Out16.Lighting.FeedbackCyclic
       label: Periodische Zustandsrückmeldung
       value: "6"
       display_value: 10 min (6)
-    - ref: P-14149_R-23060
-      name: Out16.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-14157_R-23061
-      name: Out16.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
     - ref: P-1424_R-1433
       name: Config.Role15
       label: Arrangement
@@ -3884,64 +3184,24 @@
       label: Beschreibung
       value: Using Out13+Out14
       display_value: Using Out13+Out14
-    - ref: P-1427_R-1994
-      name: Config.Role16
-      label: Arrangement
-      value: "0"
-      display_value: Beleuchtung (0)
     - ref: P-1432_R-1432
       name: Config.Desc
       label: Beschreibung
       value: Using Out15+Out16
       display_value: Using Out15+Out16
-    - ref: P-1457_R-1457
-      name: Out2.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-1464_R-1464
       name: Out2.Lighting.LockingFunction
       label: Sperrfunktion
       value: "2"
       display_value: Sperren bei Wert 1 (2)
-    - ref: P-1469_R-1469
-      name: Out2.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: P-1470_R-1481
-      name: Out2.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-1482_R-1482
       name: Out2.Lighting.FeedbackCyclic
       label: Periodische Zustandsrückmeldung
       value: "6"
       display_value: 10 min (6)
-    - ref: P-1484_R-1484
-      name: Out2.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1488_R-1488
-      name: Out2.Scene1.Enable
-      label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1492_R-1492
-      name: Out13.Scene1.Enable
-      label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-1492_R-2349
       name: Out13.Scene1.Enable
       label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1501_R-1501
-      name: Out2.Scene2.Enable
-      label: Szene 2
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-151_R-151
@@ -3954,44 +3214,9 @@
       label: Periodische Zustandsrückmeldung
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-1520_R-1520
-      name: Out2.Scene3.Enable
-      label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1524_R-1524
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out13
-      display_value: Using Out13
-    - ref: P-1529_R-1529
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out14
-      display_value: Using Out14
-    - ref: P-152_R-152
-      name: Out1.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-152_R-335
       name: Out1.Lighting.FeedbackStartupTimeDelay
       label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1530_R-1530
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out15
-      display_value: Using Out15
-    - ref: P-1533_R-1533
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out16
-      display_value: Using Out16
-    - ref: P-1535_R-1535
-      name: Out13.Scene2.Enable
-      label: Szene 2
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-1535_R-2356
@@ -3999,29 +3224,9 @@
       label: Szene 2
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-1542_R-1542
-      name: Out2.Scene4.Enable
-      label: Szene 4
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-15_R-15
-      name: Out1.Scene1.Enable
-      label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-15_R-354
       name: Out1.Scene1.Enable
       label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1695_R-1695
-      name: Out2.Scene5.Enable
-      label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1699_R-1699
-      name: Out13.Scene3.Enable
-      label: Szene 3
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-1699_R-2362
@@ -4029,21 +3234,11 @@
       label: Szene 3
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-1708_R-1708
-      name: Out2.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-1713_R-1713
       name: Config.Desc
       label: Beschreibung
       value: Using Out7+Out8
       display_value: Using Out7+Out8
-    - ref: P-1714_R-12156
-      name: Out13.Heating.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-1714_R-1832
       name: Out13.Heating.FeedbackStartupTimeDelay
       label: Verzög. Zustandsrückmeld. bei Einschalt.
@@ -4059,29 +3254,9 @@
       label: Periodische Zustandsrückmeldung
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-1723_R-1723
-      name: Out13.Scene4.Enable
-      label: Szene 4
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-1723_R-2369
       name: Out13.Scene4.Enable
       label: Szene 4
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1724_R-1724
-      name: Out2.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1747_R-1747
-      name: Out2.Scene8.Enable
-      label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1770_R-1770
-      name: Out13.Scene5.Enable
-      label: Szene 5
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-1770_R-2375
@@ -4089,39 +3264,9 @@
       label: Szene 5
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-1771_R-1771
-      name: Out2.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1784_R-1784
-      name: Out2.Scene10.Enable
-      label: Szene 10
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1792_R-1792
-      name: Out13.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-1792_R-2382
       name: Out13.Scene6.Enable
       label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1797_R-1797
-      name: Out2.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1810_R-1810
-      name: Out2.Scene12.Enable
-      label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1812_R-1812
-      name: Out13.Scene7.Enable
-      label: Szene 7
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-1812_R-2388
@@ -4129,64 +3274,14 @@
       label: Szene 7
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-1823_R-1823
-      name: Out2.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1834_R-1834
-      name: Out13.Scene8.Enable
-      label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-1834_R-2395
       name: Out13.Scene8.Enable
       label: Szene 8
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-1836_R-1836
-      name: Out2.Scene14.Enable
-      label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1851_R-1851
-      name: Out2.Scene15.Enable
-      label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-1857_R-1857
-      name: Out13.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-1857_R-2534
       name: Out13.Scene9.Enable
       label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-18_R-18
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out1
-      display_value: Using Out1
-    - ref: P-1985_R-1985
-      name: Out2.Scene16.Enable
-      label: Szene 16
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2005_R-2005
-      name: Out2.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-2006_R-2006
-      name: Out2.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-2007_R-2007
-      name: Out2.Lighting.LogicFunction
-      label: Logische Funktion
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2075_R-2075
@@ -4197,11 +3292,6 @@
     - ref: P-2075_R-9444
       name: Out3.Lighting.LockingFunction
       label: Sperrfunktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2082_R-2083
-      name: Out3.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2082_R-9450
@@ -4219,11 +3309,6 @@
       label: Periodische Zustandsrückmeldung
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2086_R-2086
-      name: Out3.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2090_R-2090
       name: Out3.Scene1.Enable
       label: Szene 1
@@ -4239,11 +3324,6 @@
       label: Szene 1 Name
       value: "41"
       display_value: "41"
-    - ref: P-2096_R-2096
-      name: Out13.Scene10.Enable
-      label: Szene 10
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2096_R-2546
       name: Out13.Scene10.Enable
       label: Szene 10
@@ -4259,11 +3339,6 @@
       label: Beschreibung
       value: Using Out1+Out2
       display_value: Using Out1+Out2
-    - ref: P-2101_R-2101
-      name: Out3.Scene1.Delay
-      label: Szene 1 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-2104_R-2104
       name: Out3.Scene2.Enable
       label: Szene 2
@@ -4284,11 +3359,6 @@
       label: Szene 2 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2114_R-2114
-      name: Out3.Scene2.Delay
-      label: Szene 2 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-2117_R-2117
       name: Out3.Scene3.Enable
       label: Szene 3
@@ -4297,11 +3367,6 @@
     - ref: P-2117_R-9465
       name: Out3.Scene3.Enable
       label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2118_R-2118
-      name: Out13.Scene11.Enable
-      label: Szene 11
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2118_R-2553
@@ -4319,11 +3384,6 @@
       label: Szene 3 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2127_R-2127
-      name: Out3.Scene3.Delay
-      label: Szene 3 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-2130_R-2130
       name: Out3.Scene4.Enable
       label: Szene 4
@@ -4344,21 +3404,11 @@
       label: Szene 4 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2139_R-2139
-      name: Out13.Scene12.Enable
-      label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2139_R-2561
       name: Out13.Scene12.Enable
       label: Szene 12
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2140_R-2140
-      name: Out3.Scene4.Delay
-      label: Szene 4 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-2143_R-2143
       name: Out3.Scene5.Enable
       label: Szene 5
@@ -4379,11 +3429,6 @@
       label: Szene 5 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-21662_R-23062
-      name: Out16.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-21694_R-22898
       name: Out16.Scene1.Enable
       label: Szene 1
@@ -4404,11 +3449,6 @@
       label: Szene 1 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-21719_R-22902
-      name: Out16.Scene1.Delay
-      label: Szene 1 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-21725_R-22903
       name: Out16.Scene2.Enable
       label: Szene 2
@@ -4429,11 +3469,6 @@
       label: Szene 2 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-21747_R-22907
-      name: Out16.Scene2.Delay
-      label: Szene 2 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-21753_R-22908
       name: Out16.Scene3.Enable
       label: Szene 3
@@ -4454,11 +3489,6 @@
       label: Szene 3 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-21775_R-22912
-      name: Out16.Scene3.Delay
-      label: Szene 3 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-21781_R-22913
       name: Out16.Scene4.Enable
       label: Szene 4
@@ -4469,21 +3499,11 @@
       label: Szene 4 Name
       value: "39"
       display_value: "39"
-    - ref: P-21791_R-22915
-      name: Out16.Scene4.OnOff
-      label: Szene 4 Zustand
-      value: "0"
-      display_value: Aus (0)
     - ref: P-21797_R-22916
       name: Out16.Scene4.Storage
       label: Szene 4 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-21803_R-22917
-      name: Out16.Scene4.Delay
-      label: Szene 4 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-21809_R-22918
       name: Out16.Scene5.Enable
       label: Szene 5
@@ -4494,94 +3514,14 @@
       label: Szene 5 Name
       value: "40"
       display_value: "40"
-    - ref: P-21819_R-22920
-      name: Out16.Scene5.OnOff
-      label: Szene 5 Zustand
-      value: "0"
-      display_value: Aus (0)
     - ref: P-21825_R-22921
       name: Out16.Scene5.Storage
       label: Szene 5 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-21831_R-22922
-      name: Out16.Scene5.Delay
-      label: Szene 5 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
-    - ref: P-21837_R-22923
-      name: Out16.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-21865_R-22928
-      name: Out16.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-21893_R-22933
-      name: Out16.Scene8.Enable
-      label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-21921_R-22938
-      name: Out16.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-21949_R-22943
-      name: Out16.Scene10.Enable
-      label: Szene 10
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-21977_R-22948
-      name: Out16.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-22005_R-22953
-      name: Out16.Scene12.Enable
-      label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-22033_R-22958
-      name: Out16.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-22061_R-22963
-      name: Out16.Scene14.Enable
-      label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-22089_R-22968
-      name: Out16.Scene15.Enable
-      label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-22117_R-22973
-      name: Out16.Scene16.Enable
-      label: Szene 16
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2240_R-2240
-      name: Out3.Scene5.Delay
-      label: Szene 5 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
-    - ref: P-2245_R-2245
-      name: Out3.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2245_R-9483
       name: Out3.Scene6.Enable
       label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2249_R-2249
-      name: Out13.Scene13.Enable
-      label: Szene 13
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2249_R-2568
@@ -4589,19 +3529,9 @@
       label: Szene 13
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2258_R-2258
-      name: Out3.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2258_R-9489
       name: Out3.Scene7.Enable
       label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2270_R-2270
-      name: Out13.Scene14.Enable
-      label: Szene 14
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2270_R-2576
@@ -4609,19 +3539,9 @@
       label: Szene 14
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2271_R-2271
-      name: Out3.Scene8.Enable
-      label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2271_R-9495
       name: Out3.Scene8.Enable
       label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-227_R-227
-      name: Out1.Scene2.Enable
-      label: Szene 2
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-227_R-359
@@ -4629,24 +3549,9 @@
       label: Szene 2
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2284_R-2284
-      name: Out3.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2284_R-9501
       name: Out3.Scene9.Enable
       label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-22851_R-22851
-      name: Out16.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2298_R-2298
-      name: Out13.Scene15.Enable
-      label: Szene 15
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2298_R-2583
@@ -4654,19 +3559,9 @@
       label: Szene 15
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-229_R-229
-      name: Out1.Scene3.Enable
-      label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-229_R-364
       name: Out1.Scene3.Enable
       label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2300_R-2300
-      name: Out3.Scene10.Enable
-      label: Szene 10
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2300_R-9507
@@ -4674,19 +3569,9 @@
       label: Szene 10
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2313_R-2313
-      name: Out3.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2313_R-9513
       name: Out3.Scene11.Enable
       label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2325_R-2325
-      name: Out13.Scene16.Enable
-      label: Szene 16
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2325_R-2589
@@ -4694,19 +3579,9 @@
       label: Szene 16
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2331_R-2331
-      name: Out3.Scene12.Enable
-      label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2331_R-9519
       name: Out3.Scene12.Enable
       label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2344_R-2344
-      name: Out3.Scene13.Enable
-      label: Szene 13
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2344_R-9525
@@ -4714,19 +3589,9 @@
       label: Szene 13
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2357_R-2357
-      name: Out3.Scene14.Enable
-      label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2357_R-9531
       name: Out3.Scene14.Enable
       label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2370_R-2370
-      name: Out3.Scene15.Enable
-      label: Szene 15
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2370_R-9537
@@ -4734,19 +3599,9 @@
       label: Szene 15
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-237_R-237
-      name: Out1.Scene4.Enable
-      label: Szene 4
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-237_R-369
       name: Out1.Scene4.Enable
       label: Szene 4
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2383_R-2383
-      name: Out3.Scene16.Enable
-      label: Szene 16
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2383_R-9543
@@ -4754,24 +3609,9 @@
       label: Szene 16
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2397_R-2397
-      name: Out3.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-242_R-242
-      name: Out1.Scene5.Enable
-      label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-242_R-374
       name: Out1.Scene5.Enable
       label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-248_R-248
-      name: Out1.Scene6.Enable
-      label: Szene 6
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-248_R-379
@@ -4779,51 +3619,16 @@
       label: Szene 6
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-24_R-24
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out2
-      display_value: Using Out2
-    - ref: P-2508_R-2508
-      name: Out4.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2515_R-2515
       name: Out4.Lighting.LockingFunction
       label: Sperrfunktion
       value: "2"
       display_value: Sperren bei Wert 1 (2)
-    - ref: P-2516_R-2517
-      name: Out4.Lighting.LockingStatusBeginning
-      label: Ausgangszustand bei Beginn der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-2518_R-2519
-      name: Out4.Lighting.LockingStatusAfter
-      label: Ausgangszustand bei Ende der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-2520_R-2520
-      name: Out4.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: P-2521_R-2522
-      name: Out4.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2523_R-2523
       name: Out4.Lighting.FeedbackCyclic
       label: Periodische Zustandsrückmeldung
       value: "6"
       display_value: 10 min (6)
-    - ref: P-2525_R-2525
-      name: Out4.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2529_R-2529
       name: Out4.Scene1.Enable
       label: Szene 1
@@ -4844,16 +3649,6 @@
       label: Szene 1 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2539_R-2539
-      name: Out4.Scene1.Delay
-      label: Szene 1 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
-    - ref: P-253_R-253
-      name: Out1.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-253_R-384
       name: Out1.Scene7.Enable
       label: Szene 7
@@ -4869,21 +3664,11 @@
       label: Szene 2 Name
       value: "42"
       display_value: "42"
-    - ref: P-2548_R-2548
-      name: Out4.Scene2.OnOff
-      label: Szene 2 Zustand
-      value: "0"
-      display_value: Aus (0)
     - ref: P-2549_R-2549
       name: Out4.Scene2.Storage
       label: Szene 2 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2552_R-2552
-      name: Out4.Scene2.Delay
-      label: Szene 2 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-2555_R-2555
       name: Out4.Scene3.Enable
       label: Szene 3
@@ -4904,11 +3689,6 @@
       label: Szene 3 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2567_R-2567
-      name: Out4.Scene3.Delay
-      label: Szene 3 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-2570_R-2570
       name: Out4.Scene4.Enable
       label: Szene 4
@@ -4919,21 +3699,11 @@
       label: Szene 4 Name
       value: "44"
       display_value: "44"
-    - ref: P-2578_R-2578
-      name: Out4.Scene4.OnOff
-      label: Szene 4 Zustand
-      value: "0"
-      display_value: Aus (0)
     - ref: P-2579_R-2579
       name: Out4.Scene4.Storage
       label: Szene 4 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2582_R-2582
-      name: Out4.Scene4.Delay
-      label: Szene 4 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-2585_R-2585
       name: Out4.Scene5.Enable
       label: Szene 5
@@ -4944,79 +3714,19 @@
       label: Szene 5 Name
       value: "45"
       display_value: "45"
-    - ref: P-258_R-258
-      name: Out1.Scene8.Enable
-      label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-258_R-389
       name: Out1.Scene8.Enable
       label: Szene 8
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2591_R-2591
-      name: Out4.Scene5.OnOff
-      label: Szene 5 Zustand
-      value: "0"
-      display_value: Aus (0)
     - ref: P-2592_R-2592
       name: Out4.Scene5.Storage
       label: Szene 5 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2595_R-2595
-      name: Out4.Scene5.Delay
-      label: Szene 5 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
-    - ref: P-2598_R-2598
-      name: Out4.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2611_R-2611
-      name: Out4.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2624_R-2624
-      name: Out4.Scene8.Enable
-      label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2637_R-2637
-      name: Out4.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-263_R-263
-      name: Out1.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-263_R-394
       name: Out1.Scene9.Enable
       label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2650_R-2650
-      name: Out4.Scene10.Enable
-      label: Szene 10
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2663_R-2663
-      name: Out4.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2676_R-2676
-      name: Out4.Scene12.Enable
-      label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-268_R-268
-      name: Out1.Scene10.Enable
-      label: Szene 10
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-268_R-399
@@ -5024,54 +3734,9 @@
       label: Szene 10
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2697_R-2697
-      name: Out4.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2724_R-2724
-      name: Out4.Scene14.Enable
-      label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-273_R-273
-      name: Out1.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-273_R-404
       name: Out1.Scene11.Enable
       label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2742_R-2742
-      name: Out4.Scene15.Enable
-      label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2755_R-2755
-      name: Out4.Scene16.Enable
-      label: Szene 16
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2769_R-2769
-      name: Out4.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-2770_R-2770
-      name: Out4.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-2771_R-2771
-      name: Out4.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-278_R-278
-      name: Out1.Scene12.Enable
-      label: Szene 12
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-278_R-409
@@ -5079,11 +3744,6 @@
       label: Szene 12
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-27_R-27
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out3
-      display_value: Using Out3
     - ref: P-2831_R-2831
       name: Out5.Lighting.LockingFunction
       label: Sperrfunktion
@@ -5092,11 +3752,6 @@
     - ref: P-2831_R-9153
       name: Out5.Lighting.LockingFunction
       label: Sperrfunktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2837_R-2838
-      name: Out5.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2837_R-9159
@@ -5114,19 +3769,9 @@
       label: Periodische Zustandsrückmeldung
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-283_R-283
-      name: Out1.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-283_R-414
       name: Out1.Scene13.Enable
       label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2841_R-2841
-      name: Out5.Lighting.FlahingEnable
-      label: Blinken
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2845_R-2845
@@ -5149,11 +3794,6 @@
       label: Szene 1 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2855_R-2855
-      name: Out5.Scene1.Delay
-      label: Szene 1 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-2858_R-2858
       name: Out5.Scene2.Enable
       label: Szene 2
@@ -5174,11 +3814,6 @@
       label: Szene 2 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2868_R-2868
-      name: Out5.Scene2.Delay
-      label: Szene 2 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-2871_R-2871
       name: Out5.Scene3.Enable
       label: Szene 3
@@ -5199,11 +3834,6 @@
       label: Szene 3 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2881_R-2881
-      name: Out5.Scene3.Delay
-      label: Szene 3 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-2884_R-2884
       name: Out5.Scene4.Enable
       label: Szene 4
@@ -5219,11 +3849,6 @@
       label: Szene 4 Name
       value: "44"
       display_value: "44"
-    - ref: P-288_R-288
-      name: Out1.Scene14.Enable
-      label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-288_R-419
       name: Out1.Scene14.Enable
       label: Szene 14
@@ -5234,11 +3859,6 @@
       label: Szene 4 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2894_R-2894
-      name: Out5.Scene4.Delay
-      label: Szene 4 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-2897_R-2897
       name: Out5.Scene5.Enable
       label: Szene 5
@@ -5264,29 +3884,9 @@
       label: Szene 5 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-2907_R-2907
-      name: Out5.Scene5.Delay
-      label: Szene 5 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
-    - ref: P-2910_R-2910
-      name: Out5.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2910_R-9198
       name: Out5.Scene6.Enable
       label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2922_R-2922
-      name: Out14.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2923_R-2923
-      name: Out5.Scene7.Enable
-      label: Szene 7
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2923_R-9204
@@ -5299,29 +3899,9 @@
       label: Sperrfunktion
       value: "2"
       display_value: Sperren bei Wert 1 (2)
-    - ref: P-2935_R-2937
-      name: Out14.Lighting.LockingStatusBeginning
-      label: Ausgangszustand bei Beginn der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-2936_R-2936
-      name: Out5.Scene8.Enable
-      label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2936_R-9210
       name: Out5.Scene8.Enable
       label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2938_R-2940
-      name: Out14.Lighting.LockingStatusAfter
-      label: Ausgangszustand bei Ende der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-293_R-293
-      name: Out1.Scene15.Enable
-      label: Szene 15
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-293_R-424
@@ -5329,44 +3909,14 @@
       label: Szene 15
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2941_R-2941
-      name: Out14.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: P-2944_R-2944
-      name: Out14.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2947_R-2947
       name: Out14.Lighting.FeedbackCyclic
       label: Periodische Zustandsrückmeldung
       value: "6"
       display_value: 10 min (6)
-    - ref: P-2949_R-2949
-      name: Out5.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2949_R-9216
       name: Out5.Scene9.Enable
       label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2950_R-2950
-      name: Out14.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2957_R-2957
-      name: Out14.Scene1.Enable
-      label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2962_R-2962
-      name: Out5.Scene10.Enable
-      label: Szene 10
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2962_R-9222
@@ -5374,24 +3924,9 @@
       label: Szene 10
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-2975_R-2975
-      name: Out5.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-2975_R-9228
       name: Out5.Scene11.Enable
       label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2987_R-2987
-      name: Out14.Scene2.Enable
-      label: Szene 2
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2988_R-2988
-      name: Out5.Scene12.Enable
-      label: Szene 12
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-2988_R-9234
@@ -5399,24 +3934,9 @@
       label: Szene 12
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-298_R-298
-      name: Out1.Scene16.Enable
-      label: Szene 16
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-298_R-429
       name: Out1.Scene16.Enable
       label: Szene 16
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-2_R-2
-      name: General.AliveBeaconEnable
-      label: Zustandsrückmeldung Produkt
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3001_R-3001
-      name: Out5.Scene13.Enable
-      label: Szene 13
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-3001_R-9240
@@ -5424,29 +3944,9 @@
       label: Szene 13
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-3005_R-3054
-      name: Out5.Heating.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-3009_R-3009
-      name: Out14.Scene3.Enable
-      label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3014_R-3014
-      name: Out5.Scene14.Enable
-      label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-3014_R-9246
       name: Out5.Scene14.Enable
       label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3027_R-3027
-      name: Out5.Scene15.Enable
-      label: Szene 15
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-3027_R-9252
@@ -5454,34 +3954,9 @@
       label: Szene 15
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: P-3029_R-3029
-      name: Out14.Scene4.Enable
-      label: Szene 4
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3040_R-3040
-      name: Out5.Scene16.Enable
-      label: Szene 16
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-3040_R-9258
       name: Out5.Scene16.Enable
       label: Szene 16
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3052_R-3052
-      name: Out14.Scene5.Enable
-      label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-30_R-30
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out4
-      display_value: Using Out4
-    - ref: P-3107_R-3107
-      name: Out6.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
       value: "0"
       display_value: Deaktiviert (0)
     - ref: P-3114_R-3114
@@ -5489,121 +3964,21 @@
       label: Sperrfunktion
       value: "2"
       display_value: Sperren bei Wert 1 (2)
-    - ref: P-3115_R-3116
-      name: Out6.Lighting.LockingStatusBeginning
-      label: Ausgangszustand bei Beginn der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-3117_R-3118
-      name: Out6.Lighting.LockingStatusAfter
-      label: Ausgangszustand bei Ende der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-3119_R-3119
-      name: Out6.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: P-3120_R-3121
-      name: Out6.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-3122_R-3122
       name: Out6.Lighting.FeedbackCyclic
       label: Periodische Zustandsrückmeldung
       value: "6"
       display_value: 10 min (6)
-    - ref: P-3124_R-3124
-      name: Out6.Lighting.FlahingEnable
-      label: Blinken
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3128_R-3128
-      name: Out6.Scene1.Enable
-      label: Szene 1
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3141_R-3141
-      name: Out6.Scene2.Enable
-      label: Szene 2
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3146_R-12713
-      name: Out10.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3149_R-3149
-      name: Out14.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3154_R-3154
-      name: Out6.Scene3.Enable
-      label: Szene 3
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3167_R-3167
-      name: Out6.Scene4.Enable
-      label: Szene 4
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-3169_R-12720
       name: Out10.Lighting.LockingFunction
       label: Sperrfunktion
       value: "2"
       display_value: Sperren bei Wert 1 (2)
-    - ref: P-3171_R-12722
-      name: Out10.Lighting.LockingStatusBeginning
-      label: Ausgangszustand bei Beginn der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-3172_R-3172
-      name: Out14.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3175_R-12724
-      name: Out10.Lighting.LockingStatusAfter
-      label: Ausgangszustand bei Ende der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-3180_R-3180
-      name: Out6.Scene5.Enable
-      label: Szene 5
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3181_R-12725
-      name: Out10.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: P-3185_R-12727
-      name: Out10.Lighting.FeedbackStartupTimeDelay
-      label: Verzög. Zustandsrückmeld. bei Einschalt.
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-3188_R-12728
       name: Out10.Lighting.FeedbackCyclic
       label: Periodische Zustandsrückmeldung
       value: "6"
       display_value: 10 min (6)
-    - ref: P-3193_R-3193
-      name: Out6.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3194_R-3194
-      name: Out14.Scene8.Enable
-      label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3206_R-3206
-      name: Out6.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-3207_R-12734
       name: Out10.Scene1.Enable
       label: Szene 1
@@ -5614,36 +3989,16 @@
       label: Szene 1 Name
       value: "41"
       display_value: "41"
-    - ref: P-3211_R-12744
-      name: Out10.Scene1.OnOff
-      label: Szene 1 Zustand
-      value: "0"
-      display_value: Aus (0)
     - ref: P-3214_R-12745
       name: Out10.Scene1.Storage
       label: Szene 1 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-3215_R-3215
-      name: Out14.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3217_R-12750
-      name: Out10.Scene1.Delay
-      label: Szene 1 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-3218_R-12755
       name: Out10.Scene2.Enable
       label: Szene 2
       value: "1"
       display_value: Aktiviert (1)
-    - ref: P-3219_R-3219
-      name: Out6.Scene8.Enable
-      label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-3221_R-12759
       name: Out10.Scene2.Number
       label: Szene 2 Name
@@ -5659,16 +4014,6 @@
       label: Szene 2 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-3230_R-12768
-      name: Out10.Scene2.Delay
-      label: Szene 2 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
-    - ref: P-3232_R-3232
-      name: Out6.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-3233_R-12772
       name: Out10.Scene3.Enable
       label: Szene 3
@@ -5679,26 +4024,11 @@
       label: Szene 3 Name
       value: "43"
       display_value: "43"
-    - ref: P-3236_R-3236
-      name: Out14.Scene10.Enable
-      label: Szene 10
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-3243_R-12781
       name: Out10.Scene3.Storage
       label: Szene 3 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-3245_R-3245
-      name: Out6.Scene10.Enable
-      label: Szene 10
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3246_R-12785
-      name: Out10.Scene3.Delay
-      label: Szene 3 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
     - ref: P-3247_R-12789
       name: Out10.Scene4.Enable
       label: Szene 4
@@ -5709,31 +4039,11 @@
       label: Szene 4 Name
       value: "44"
       display_value: "44"
-    - ref: P-3254_R-12797
-      name: Out10.Scene4.OnOff
-      label: Szene 4 Zustand
-      value: "0"
-      display_value: Aus (0)
     - ref: P-3257_R-12798
       name: Out10.Scene4.Storage
       label: Szene 4 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-3258_R-3258
-      name: Out6.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3259_R-12802
-      name: Out10.Scene4.Delay
-      label: Szene 4 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
-    - ref: P-3260_R-3260
-      name: Out14.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-3262_R-12806
       name: Out10.Scene5.Enable
       label: Szene 5
@@ -5744,131 +4054,11 @@
       label: Szene 5 Name
       value: "45"
       display_value: "45"
-    - ref: P-3267_R-12814
-      name: Out10.Scene5.OnOff
-      label: Szene 5 Zustand
-      value: "0"
-      display_value: Aus (0)
     - ref: P-3269_R-12815
       name: Out10.Scene5.Storage
       label: Szene 5 Speicherfunktion
       value: "1"
       display_value: Ja (1)
-    - ref: P-3271_R-3271
-      name: Out6.Scene12.Enable
-      label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3273_R-12819
-      name: Out10.Scene5.Delay
-      label: Szene 5 Dauer (0 … 255 Sek.)
-      value: "0"
-      display_value: "0"
-    - ref: P-3275_R-12823
-      name: Out10.Scene6.Enable
-      label: Szene 6
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3282_R-3282
-      name: Out14.Scene12.Enable
-      label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3284_R-3284
-      name: Out6.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3288_R-12840
-      name: Out10.Scene7.Enable
-      label: Szene 7
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3297_R-3297
-      name: Out6.Scene14.Enable
-      label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3301_R-12857
-      name: Out10.Scene8.Enable
-      label: Szene 8
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3302_R-3302
-      name: Out14.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3310_R-3310
-      name: Out6.Scene15.Enable
-      label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3319_R-12874
-      name: Out10.Scene9.Enable
-      label: Szene 9
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3323_R-3323
-      name: Out6.Scene16.Enable
-      label: Szene 16
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3327_R-3327
-      name: Out14.Scene14.Enable
-      label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3331_R-12891
-      name: Out10.Scene10.Enable
-      label: Szene 10
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3337_R-3337
-      name: Out6.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-3338_R-3338
-      name: Out6.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-3339_R-3339
-      name: Out6.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3407_R-12908
-      name: Out10.Scene11.Enable
-      label: Szene 11
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3415_R-3415
-      name: Out14.Scene15.Enable
-      label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3435_R-12925
-      name: Out10.Scene12.Enable
-      label: Szene 12
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3539_R-3539
-      name: Out14.Scene16.Enable
-      label: Szene 16
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3542_R-12942
-      name: Out10.Scene13.Enable
-      label: Szene 13
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-3566_R-12959
-      name: Out10.Scene14.Enable
-      label: Szene 14
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: P-3_R-3
       name: Config.Desc
       label: Beschreibung
@@ -5879,91 +4069,16 @@
       label: Beschreibung
       value: Using Out3+Out4
       display_value: Using Out3+Out4
-    - ref: P-469_R-469
-      name: General.ManualMode
-      label: Funktion manueller Taster
-      value: "1"
-      display_value: Aktiviert (1)
-    - ref: P-5919_R-12976
-      name: Out10.Scene15.Enable
-      label: Szene 15
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-5924_R-12993
-      name: Out10.Scene16.Enable
-      label: Szene 16
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-5930_R-13011
-      name: Out10.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-5931_R-13012
-      name: Out10.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: P-5932_R-13013
-      name: Out10.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: P-69_R-69
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out5
-      display_value: Using Out5
     - ref: P-6_R-6
       name: Config.Role1
       label: Arrangement
       value: "0"
       display_value: Beleuchtung (0)
-    - ref: P-71_R-71
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out6
-      display_value: Using Out6
-    - ref: P-7_R-7
-      name: Config.Role2
-      label: Arrangement
-      value: "0"
-      display_value: Beleuchtung (0)
-    - ref: P-893_R-893
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out7
-      display_value: Using Out7
-    - ref: P-894_R-1208
-      name: Config.Role8
-      label: Arrangement
-      value: "0"
-      display_value: Beleuchtung (0)
-    - ref: P-895_R-895
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out9
-      display_value: Using Out9
     - ref: P-896_R-896
       name: Config.Role7
       label: Arrangement
       value: "0"
       display_value: Beleuchtung (0)
-    - ref: P-897_R-897
-      name: Config.Role10
-      label: Arrangement
-      value: "0"
-      display_value: Beleuchtung (0)
-    - ref: P-898_R-898
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out10
-      display_value: Using Out10
-    - ref: P-899_R-899
-      name: Config.Desc
-      label: Beschreibung
-      value: Using Out8
-      display_value: Using Out8
     - ref: P-8_R-59
       name: Config.Role3
       label: Arrangement
@@ -5989,11 +4104,6 @@
       label: Beschreibung
       value: Using Out9+Out10
       display_value: Using Out9+Out10
-    - ref: P-926_R-1137
-      name: Config.Role12
-      label: Arrangement
-      value: "0"
-      display_value: Beleuchtung (0)
     - ref: P-932_R-1169
       name: Config.Role11
       label: Arrangement
@@ -6004,46 +4114,16 @@
       label: Arrangement
       value: "2"
       display_value: Rollläden, Jalousien und Markisen (2)
-    - ref: P-9_R-9
-      name: Config.Role4
-      label: Arrangement
-      value: "0"
-      display_value: Beleuchtung (0)
-    - ref: UP-109_R-125
-      name: Out1.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-111_R-124
       name: Out1.Lighting.DelayOnS
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-113_R-123
-      name: Out1.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-11475_R-11475
-      name: Out7.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-11476_R-11476
       name: Out7.Lighting.DelayMode
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-11477_R-11478
-      name: Out7.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-11480_R-11481
-      name: Out7.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-11483_R-11484
       name: Out7.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
@@ -6054,41 +4134,11 @@
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
       value: "5"
       display_value: "5"
-    - ref: UP-11486_R-11487
-      name: Out7.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-11489_R-11490
-      name: Out7.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-11491_R-11492
-      name: Out7.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-11493_R-11494
       name: Out7.Lighting.DelayOnS
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-11495_R-11496
-      name: Out7.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-11497_R-11497
-      name: Out7.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-114_R-119
-      name: Out1.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
     - ref: UP-11504_R-11504
       name: Out7.Lighting.LockingFunction
       label: Sperrfunktion
@@ -6109,16 +4159,6 @@
       label: Ausgangszustand bei Ende der Sperrung
       value: "0"
       display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-11509_R-11509
-      name: Out7.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: UP-11515_R-11515
-      name: Out7.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
     - ref: UP-11576_R-11576
       name: Out7.Shutter.TimeDelayForDirectionInversion
       label: Verzög. dauer für Richtungsänd. (x100ms)
@@ -6129,11 +4169,6 @@
       label: Dauer Kurzfahren (x50 ms)
       value: "2"
       display_value: "2"
-    - ref: UP-11588_R-11590
-      name: Out13.Lighting.LockingStatusBeginning
-      label: Ausgangszustand bei Beginn der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
     - ref: UP-11596_R-11596
       name: Out7.Shutter.DownMovementDuration
       label: Dauer Abfahren (Sek.)
@@ -6149,36 +4184,11 @@
       label: Auffahren (Sek.)
       value: "120"
       display_value: "120"
-    - ref: UP-116_R-121
-      name: Out1.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-11702_R-11705
-      name: Out13.Lighting.LockingStatusAfter
-      label: Ausgangszustand bei Ende der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
     - ref: UP-11723_R-11770
       name: Out7.Shutter.BehaviourAfterBusVoltageReturn
       label: Verhalten nach Wiederanlegen Bus-Spann.
       value: "0"
       display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-11727_R-11727
-      name: Out7.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-11728_R-11728
-      name: Out7.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-11729_R-11729
-      name: Out7.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
     - ref: UP-11758_R-11779
       name: Out7.Shutter.Selection
       label: Funktionsart
@@ -6219,49 +4229,14 @@
       label: Stellung bei Frostalarmende
       value: "0"
       display_value: Keine Reaktion (0)
-    - ref: UP-117_R-122
-      name: Out1.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-12031_R-12031
-      name: Out8.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-12032_R-12032
       name: Out8.Lighting.DelayMode
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-12033_R-12034
-      name: Out8.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-12036_R-12037
-      name: Out8.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-12039_R-12040
       name: Out8.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-12042_R-12043
-      name: Out8.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-12045_R-12046
-      name: Out8.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-12047_R-12048
-      name: Out8.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
       value: "0"
       display_value: "0"
     - ref: UP-12049_R-12050
@@ -6269,54 +4244,14 @@
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-12051_R-12052
-      name: Out8.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-12071_R-12071
-      name: Out8.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
-    - ref: UP-12241_R-12241
-      name: Out15.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-12243_R-12243
       name: Out15.Lighting.DelayMode
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-12246_R-12249
-      name: Out15.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-12254_R-12258
-      name: Out15.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-12263_R-12266
       name: Out15.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-12271_R-12275
-      name: Out15.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-12280_R-12281
-      name: Out15.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-12287_R-12288
-      name: Out15.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
       value: "0"
       display_value: "0"
     - ref: UP-12293_R-12294
@@ -6324,56 +4259,11 @@
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-12298_R-12300
-      name: Out15.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-12304_R-12304
-      name: Out15.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-12315_R-12315
-      name: Out13.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
-    - ref: UP-12328_R-12330
-      name: Out15.Lighting.LockingStatusBeginning
-      label: Ausgangszustand bei Beginn der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-12334_R-12335
-      name: Out15.Lighting.LockingStatusAfter
-      label: Ausgangszustand bei Ende der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-12339_R-12339
-      name: Out15.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: UP-12361_R-12361
-      name: Out9.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-12362_R-12362
       name: Out9.Lighting.DelayMode
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-12363_R-12364
-      name: Out9.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-12366_R-12367
-      name: Out9.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-12369_R-12370
       name: Out9.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
@@ -6384,71 +4274,11 @@
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-12372_R-12373
-      name: Out9.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-12375_R-12376
-      name: Out9.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-12377_R-12378
-      name: Out9.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-12379_R-12380
       name: Out9.Lighting.DelayOnS
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-1237_R-1238
-      name: Out2.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-12381_R-12382
-      name: Out9.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-12383_R-12383
-      name: Out9.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-12391_R-12392
-      name: Out9.Lighting.LockingStatusBeginning
-      label: Ausgangszustand bei Beginn der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-12393_R-12394
-      name: Out9.Lighting.LockingStatusAfter
-      label: Ausgangszustand bei Ende der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-12395_R-12395
-      name: Out9.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: UP-12401_R-12401
-      name: Out9.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
-    - ref: UP-1240_R-1241
-      name: Out2.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-12411_R-12411
-      name: Out15.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
     - ref: UP-12414_R-12414
       name: Out9.Scene1.OnOff
       label: Szene 1 Zustand
@@ -6534,64 +4364,14 @@
       label: Szene 5 Zustand
       value: "0"
       display_value: Aus (0)
-    - ref: UP-12682_R-12682
-      name: Out9.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-12683_R-12683
-      name: Out9.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-12888_R-12888
-      name: Out15.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-12890_R-12890
-      name: Out15.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-13021_R-13021
-      name: Out11.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-13022_R-13022
       name: Out11.Lighting.DelayMode
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-13023_R-13024
-      name: Out11.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-13026_R-13027
-      name: Out11.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-13029_R-13030
       name: Out11.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-13032_R-13033
-      name: Out11.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-13035_R-13036
-      name: Out11.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-13037_R-13038
-      name: Out11.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
       value: "0"
       display_value: "0"
     - ref: UP-13039_R-13040
@@ -6599,84 +4379,14 @@
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-13041_R-13042
-      name: Out11.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-13043_R-13043
-      name: Out11.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-13051_R-13052
-      name: Out11.Lighting.LockingStatusBeginning
-      label: Ausgangszustand bei Beginn der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-13053_R-13054
-      name: Out11.Lighting.LockingStatusAfter
-      label: Ausgangszustand bei Ende der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-13055_R-13055
-      name: Out11.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: UP-13061_R-13061
-      name: Out11.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
-    - ref: UP-13342_R-13342
-      name: Out11.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-13343_R-13343
-      name: Out11.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-13351_R-13351
-      name: Out12.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-13352_R-13352
       name: Out12.Lighting.DelayMode
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-13353_R-13354
-      name: Out12.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-13356_R-13357
-      name: Out12.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-13359_R-13360
       name: Out12.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-13362_R-13363
-      name: Out12.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-13365_R-13366
-      name: Out12.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-13367_R-13368
-      name: Out12.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
       value: "0"
       display_value: "0"
     - ref: UP-13369_R-13370
@@ -6684,16 +4394,6 @@
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-13371_R-13372
-      name: Out12.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-13391_R-13391
-      name: Out12.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
     - ref: UP-134_R-134
       name: Out1.Lighting.LockingFunction
       label: Sperrfunktion
@@ -6704,39 +4404,14 @@
       label: Sperrfunktion
       value: "0"
       display_value: Deaktiviert (0)
-    - ref: UP-13516_R-22812
-      name: Out16.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-13522_R-22813
       name: Out16.Lighting.DelayMode
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-13533_R-22830
-      name: Out16.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-13550_R-22831
-      name: Out16.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-13567_R-22832
       name: Out16.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-13584_R-22833
-      name: Out16.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-13599_R-22826
-      name: Out16.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
       value: "0"
       display_value: "0"
     - ref: UP-135_R-137
@@ -6744,21 +4419,11 @@
       label: Ausgangszustand bei Beginn der Sperrung
       value: "1"
       display_value: Aus (1)
-    - ref: UP-13609_R-22827
-      name: Out16.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-13621_R-22828
       name: Out16.Lighting.DelayOnS
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-13633_R-22829
-      name: Out16.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
     - ref: UP-136_R-138
       name: Out1.Lighting.LockingStatusAfter
       label: Ausgangszustand bei Ende der Sperrung
@@ -6864,26 +4529,6 @@
       label: Stellung bei Frostalarmende
       value: "0"
       display_value: Keine Reaktion (0)
-    - ref: UP-1410_R-1411
-      name: Out2.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-14130_R-22852
-      name: Out16.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
-    - ref: UP-1413_R-1414
-      name: Out2.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-1415_R-1416
-      name: Out2.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-14161_R-14161
       name: Out11.Shutter.WindAlarmStartPos
       label: Stellung bei Windalarmbeginn
@@ -6919,56 +4564,6 @@
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-142_R-142
-      name: Out1.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-1455_R-1456
-      name: Out2.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-1485_R-1485
-      name: Out2.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
-    - ref: UP-148_R-148
-      name: Out1.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-1493_R-1493
-      name: Out13.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
-    - ref: UP-1497_R-1497
-      name: Out13.Lighting.BehaviourDuringBusVoltageFailure
-      label: Verhalten bei Unterbrechung Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-1499_R-1499
-      name: Out13.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-149_R-149
-      name: Out1.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-1502_R-1502
-      name: Out13.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-150_R-150
-      name: Out1.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
     - ref: UP-1546_R-1546
       name: Out13.Lighting.DelayMode
       label: Verzögerungsdauer
@@ -6979,16 +4574,6 @@
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-1712_R-12119
-      name: Out13.Heating.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: UP-1743_R-1746
-      name: Out13.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
     - ref: UP-1751_R-1752
       name: Out13.Shutter.Selection
       label: Funktionsart
@@ -7029,16 +4614,6 @@
       label: Sperrfunktion
       value: "2"
       display_value: Sperren bei Wert 1 (2)
-    - ref: UP-17_R-118
-      name: Out1.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-1811_R-1811
-      name: Out14.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-1821_R-1821
       name: Out14.Lighting.DelayMode
       label: Verzögerungsdauer
@@ -7054,49 +4629,14 @@
       label: "Aus-Verzögerung: Stunden (0 ... 23)"
       value: "0"
       display_value: "0"
-    - ref: UP-1991_R-1999
-      name: Out13.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2039_R-2039
-      name: Out3.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-2040_R-2040
       name: Out3.Lighting.DelayMode
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-2041_R-2042
-      name: Out3.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2044_R-2046
-      name: Out3.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-2052_R-2053
       name: Out3.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2055_R-2056
-      name: Out3.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-2059_R-2060
-      name: Out3.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2061_R-2062
-      name: Out3.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
       value: "0"
       display_value: "0"
     - ref: UP-2063_R-2064
@@ -7104,36 +4644,11 @@
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-2065_R-2066
-      name: Out3.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-2067_R-2067
-      name: Out3.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-2080_R-2080
-      name: Out3.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: UP-2087_R-2087
-      name: Out3.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
     - ref: UP-2097_R-2097
       name: Out3.Scene1.OnOff
       label: Szene 1 Zustand
       value: "1"
       display_value: Ein (1)
-    - ref: UP-2110_R-2110
-      name: Out3.Scene2.OnOff
-      label: Szene 2 Zustand
-      value: "0"
-      display_value: Aus (0)
     - ref: UP-2123_R-2123
       name: Out3.Scene3.OnOff
       label: Szene 3 Zustand
@@ -7144,11 +4659,6 @@
       label: Szene 4 Zustand
       value: "1"
       display_value: Ein (1)
-    - ref: UP-2153_R-2153
-      name: Out3.Scene5.OnOff
-      label: Szene 5 Zustand
-      value: "0"
-      display_value: Aus (0)
     - ref: UP-22689_R-23122
       name: Out15.Shutter.Selection
       label: Funktionsart
@@ -7194,54 +4704,14 @@
       label: Stellung bei Windalarmbeginn
       value: "0"
       display_value: Keine Reaktion (0)
-    - ref: UP-2398_R-2398
-      name: Out3.Lighting.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-2399_R-2399
-      name: Out3.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-2432_R-2432
-      name: Out4.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-2433_R-2433
       name: Out4.Lighting.DelayMode
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-2434_R-2435
-      name: Out4.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2486_R-2487
-      name: Out4.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-2489_R-2490
       name: Out4.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2493_R-2494
-      name: Out4.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-2498_R-2499
-      name: Out4.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2500_R-2503
-      name: Out4.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
       value: "0"
       display_value: "0"
     - ref: UP-2504_R-2505
@@ -7249,21 +4719,6 @@
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-2506_R-2507
-      name: Out4.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-2526_R-2526
-      name: Out4.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
-    - ref: UP-2537_R-2540
-      name: Out13.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
     - ref: UP-2596_R-2597
       name: Out13.Shutter.WindAlarmEndPos
       label: Stellung bei Windalarmende
@@ -7289,54 +4744,14 @@
       label: Stellung bei Frostalarmende
       value: "0"
       display_value: Keine Reaktion (0)
-    - ref: UP-2649_R-2651
-      name: Out13.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2751_R-2753
-      name: Out13.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2802_R-2802
-      name: Out5.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-2803_R-2803
       name: Out5.Lighting.DelayMode
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-2804_R-2805
-      name: Out5.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2807_R-2808
-      name: Out5.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-2810_R-2811
       name: Out5.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2813_R-2814
-      name: Out5.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-2816_R-2817
-      name: Out5.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2818_R-2819
-      name: Out5.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
       value: "0"
       display_value: "0"
     - ref: UP-2820_R-2821
@@ -7344,36 +4759,6 @@
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-2822_R-2823
-      name: Out5.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-2824_R-2824
-      name: Out5.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-2832_R-2833
-      name: Out5.Lighting.LockingStatusBeginning
-      label: Ausgangszustand bei Beginn der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-2834_R-2835
-      name: Out5.Lighting.LockingStatusAfter
-      label: Ausgangszustand bei Ende der Sperrung
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-2836_R-2836
-      name: Out5.Lighting.Feedback
-      label: Telegramm Zustandsrückmeldung
-      value: "1"
-      display_value: Normal (1)
-    - ref: UP-2842_R-2842
-      name: Out5.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
     - ref: UP-2851_R-2851
       name: Out5.Scene1.OnOff
       label: Szene 1 Zustand
@@ -7394,16 +4779,6 @@
       label: "Aus-Verzögerung: Minuten (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-2888_R-2895
-      name: Out14.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-2890_R-2890
-      name: Out5.Scene4.OnOff
-      label: Szene 4 Zustand
-      value: "0"
-      display_value: Aus (0)
     - ref: UP-2896_R-2896
       name: Out14.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
@@ -7434,51 +4809,16 @@
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-2903_R-2903
-      name: Out5.Scene5.OnOff
-      label: Szene 5 Zustand
-      value: "0"
-      display_value: Aus (0)
     - ref: UP-2915_R-2918
       name: Out14.Lighting.DelayOnS
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-2951_R-2951
-      name: Out14.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
-    - ref: UP-2977_R-2979
-      name: Out13.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-3006_R-3055
-      name: Out5.Heating.BehaviourAfterBusVoltageReturn
-      label: Verhalten nach Wiederanlegen Bus-Spann.
-      value: "0"
-      display_value: Keine Reaktion/Letzter Zustand (0)
-    - ref: UP-3012_R-12691
-      name: Out10.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-3015_R-12692
       name: Out10.Lighting.DelayMode
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-3016_R-12694
-      name: Out10.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-3022_R-12697
-      name: Out10.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-3023_R-12700
       name: Out10.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
@@ -7489,79 +4829,19 @@
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-3026_R-12703
-      name: Out10.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-3028_R-12706
-      name: Out10.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-3031_R-12708
-      name: Out10.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-3032_R-12710
       name: Out10.Lighting.DelayOnS
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-3036_R-12712
-      name: Out10.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-3049_R-3049
-      name: Out13.Lighting.WorkingDurationType
-      label: Betriebsstundenzähler
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-3056_R-3056
-      name: Out5.Lighting.LogicFunction
-      label: Logische Funktion
-      value: "0"
-      display_value: Deaktiviert (0)
-    - ref: UP-3085_R-3085
-      name: Out6.Lighting.ContactType
-      label: Kontakttyp
-      value: "0"
-      display_value: Normal geöffnet (0)
     - ref: UP-3086_R-3086
       name: Out6.Lighting.DelayMode
       label: Verzögerungsdauer
       value: "3"
       display_value: Ein/Aus-Verzögerung (3)
-    - ref: UP-3087_R-3088
-      name: Out6.Lighting.DelayOffH
-      label: "Aus-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-3090_R-3091
-      name: Out6.Lighting.DelayOffM
-      label: "Aus-Verzögerung: Minuten (0 ... 59)"
-      value: "0"
-      display_value: "0"
     - ref: UP-3093_R-3094
       name: Out6.Lighting.DelayOffS
       label: "Aus-Verzögerung: Sekunden (0 ... 59)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-3096_R-3097
-      name: Out6.Lighting.DelayOffRetrig
-      label: Aus-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-3099_R-3100
-      name: Out6.Lighting.DelayOnH
-      label: "Ein-Verzögerung: Stunden (0 ... 23)"
-      value: "0"
-      display_value: "0"
-    - ref: UP-3101_R-3102
-      name: Out6.Lighting.DelayOnM
-      label: "Ein-Verzögerung: Minuten (0 ... 59)"
       value: "0"
       display_value: "0"
     - ref: UP-3103_R-3104
@@ -7569,26 +4849,11 @@
       label: "Ein-Verzögerung: Sekunden (0 ... 59)"
       value: "0"
       display_value: "0"
-    - ref: UP-3105_R-3106
-      name: Out6.Lighting.DelayOnRetrig
-      label: Ein-Verzögerung wiederholbar
-      value: "0"
-      display_value: Nein (0)
-    - ref: UP-3125_R-3125
-      name: Out6.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
     - ref: UP-318_R-318
       name: Out1.Shutter.Selection
       label: Funktionsart
       value: "0"
       display_value: Rollläden (0)
-    - ref: UP-3197_R-12731
-      name: Out10.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
     - ref: UP-320_R-320
       name: Out1.Shutter.UpMovementDuration
       label: Auffahren (Sek.)
@@ -7784,16 +5049,6 @@
       label: Zustandsrückmeldungsinterv Produkt (Sek)
       value: "3600"
       display_value: "3600"
-    - ref: UP-47_R-47
-      name: General.AliveBeaconIntervalZero
-      label: Module Alive Beacon Interval (sec)
-      value: "0"
-      display_value: "0"
-    - ref: UP-730_R-730
-      name: Out1.Lighting.FlashingDisabled
-      label: Flashing Interval (sec)
-      value: "30"
-      display_value: "30"
 - individual_address: 1.1.4
   name: Schaltaktor 16-fach
   description: SA3 - Schaltaktor Haupt -
@@ -11244,6 +8499,11 @@
       label: Alle Szenenzustände des Kanals
       value: "0"
       display_value: nach Download unverändert (0)
+    - ref: P-3505_R-3588
+      name: C8_F6_Teilnahme Zentral Szene
+      label: Teilnahme am Objekt Zentral Szene
+      value: "1"
+      display_value: ja (1)
     - ref: P-3507_R-3590
       name: C8_F6_Szenennummer 1
       label: Kanal reagiert auf
@@ -19739,6 +16999,11 @@
       label: Alle Szenenzustände des Kanals
       value: "0"
       display_value: nach Download unverändert (0)
+    - ref: P-3505_R-3588
+      name: C8_F6_Teilnahme Zentral Szene
+      label: Teilnahme am Objekt Zentral Szene
+      value: "1"
+      display_value: ja (1)
     - ref: P-3507_R-3590
       name: C8_F6_Szenennummer 1
       label: Kanal reagiert auf

@@ -44,6 +44,10 @@ Exakte Detaildaten liegen automatisch generiert in:
 - **Noch offen:** Außenbereich (`Grillterrasse` `46..48`, `Loungeecke` `50..51`, `Ruheterrasse` `52..53`).
 
 ### 3.2 ETS5-Bereinigung & offene Abgleichpunkte (`reports/validation_report.md`)
+- **Abgeschlossen (09.12.2026, `10/0/0`-Szenen-Kollisionsschutz):**
+  - Theben 8-fach Dimmaktoren `1.1.5` (`DA1`) und `1.1.41` (`DA2`): `C8_F6_Teilnahme Zentral Szene` auf `ja (1)` ergänzt (`Alle Szenenzustände des Kanals = nach Download unverändert` auf allen 8 Kanälen), `10/0/0` einmalig an `Obj. 234` (*Zentral Szenen – Abrufen/speichern*) verknüpft und die 8 Einzel-Szenenobjekte (`Obj. 5, 25, 45, 65, 85, 105, 125, 145`) getrennt.
+  - Interra 16-fach Schaltaktoren `1.1.2` (`SA1`), `1.1.3` (`SA2`), `1.1.4` (`SA3`), `1.1.40` (`SA4`): insgesamt 40 Ausgänge ohne aktive Szenen (u. a. Türöffner `S73`/`S74`, Beregnung `S81–S85`, Schwalldusche, LED-Trafos `S86`/`S87`, Fensterdeko) von `10/0/0` getrennt (`1.1.2`: 16→7, `1.1.3`: 16→5, `1.1.4`: 15→4, `1.1.40`: 12→3).
+  - Alle **6 Aktoren** (`1.1.5`, `1.1.41`, `1.1.2`, `1.1.3`, `1.1.4`, `1.1.40`) per Partial-Download erfolgreich auf den Bus programmiert.
 - **Abgeschlossen (06.12.2026, Kinderbereich Tag/Nacht & Duschszenario):**
   - `1.1.101` (Bewegungsmelder Kinderbad `B2`, MDT `SCN-BWM55.01`): Tag-/Nacht-Objekt (`enableDayNight`) auf `nicht verwenden (0)` gesetzt (`KO#60`/`13/2/0` & Nachtmodus entfernt; `KO#0` → `1/0/145` und `KO#10` → `7/1/145` nach ComObjectRef-Wechsel neu verknüpft), `Nachlaufzeit` Lichtkanal 1 auf `5 min (300)` erhöht und `Aktion beim Sperren` (`pm.actionOnLockObjectOn_0`) auf `schaltet EIN (0)` umgestellt; per Vollprogrammierung auf den Bus übertragen. Einheitliches Verhalten bei Tag und Nacht (300 Lux, 5 min Nachlaufzeit). Glastaster Kinderzimmer `1.1.73` bleibt für Display-Standby an `13/2/0`; `S70 Fensterdeko` (`1.1.40`) bleibt an `1/0/236`.
 - **Abgeschlossen (03.12.2026, Paket B & Paket C Charge 1+2):**
