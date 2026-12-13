@@ -1684,7 +1684,7 @@
   order_number: SCN-P360K4.02
   room: Hausbau / Haus / 03 Obergeschoss / 02 Schlafzimmer
   com_objects_configured: 10
-  parameters_configured: 49
+  parameters_configured: 51
   linked_group_addresses:
     - 1/0/163
     - 1/0/237
@@ -1718,7 +1718,7 @@
   order_number: SCN-P360K4.02
   room: Hausbau / Haus / 03 Obergeschoss / 01 Galerie
   com_objects_configured: 12
-  parameters_configured: 96
+  parameters_configured: 98
   linked_group_addresses:
     - 1/0/177
     - 1/0/237
@@ -1784,7 +1784,7 @@
   order_number: SCN-P360K4.02
   room: Hausbau / Haus / 01 Untergeschoss / 04 Ruheraum
   com_objects_configured: 9
-  parameters_configured: 66
+  parameters_configured: 68
   linked_group_addresses:
     - 1/0/18
     - 1/0/238

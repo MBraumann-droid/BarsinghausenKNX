@@ -46684,9 +46684,19 @@
       label: Lichtkanal 2
       value: "1"
       display_value: aktiv (1)
+    - ref: P-146_R-204
+      name: extOnRetrigger_0
+      label: Rückfall externer Taster lang (Hand => Auto)
+      value: "2"
+      display_value: nach fester Zeit (2)
     - ref: P-148_R-208
       name: extOnFallbackTime_0
       label: Nachlaufzeit für Taster
+      value: "30"
+      display_value: 30 s (30)
+    - ref: P-148_R-209
+      name: extOnFallbackTime_0
+      label: Rückfallzeit für Taster
       value: "30"
       display_value: 30 s (30)
     - ref: P-149_R-210
@@ -47204,9 +47214,19 @@
       label: Lichtkanal 2
       value: "1"
       display_value: aktiv (1)
+    - ref: P-146_R-204
+      name: extOnRetrigger_0
+      label: Rückfall externer Taster lang (Hand => Auto)
+      value: "2"
+      display_value: nach fester Zeit (2)
     - ref: P-148_R-208
       name: extOnFallbackTime_0
       label: Nachlaufzeit für Taster
+      value: "30"
+      display_value: 30 s (30)
+    - ref: P-148_R-209
+      name: extOnFallbackTime_0
+      label: Rückfallzeit für Taster
       value: "30"
       display_value: 30 s (30)
     - ref: P-149_R-210
@@ -48254,9 +48274,19 @@
       label: Helligkeit
       value: "1"
       display_value: helligkeitsunabhängig (1)
+    - ref: P-146_R-204
+      name: extOnRetrigger_0
+      label: Rückfall externer Taster lang (Hand => Auto)
+      value: "2"
+      display_value: nach fester Zeit (2)
     - ref: P-148_R-208
       name: extOnFallbackTime_0
       label: Nachlaufzeit für Taster
+      value: "30"
+      display_value: 30 s (30)
+    - ref: P-148_R-209
+      name: extOnFallbackTime_0
+      label: Rückfallzeit für Taster
       value: "30"
       display_value: 30 s (30)
     - ref: P-149_R-210
@@ -48427,8 +48457,8 @@
     - ref: P-528_R-1009
       name: pm.followUpTimeValue_3
       label: Nachlaufzeit
-      value: "900"
-      display_value: 15 min (900)
+      value: "1800"
+      display_value: 30 min (1800)
     - ref: P-529_R-1011
       name: pm.forceLockObjectUsage_3
       label: Zwangsführungsobjekt oder Sperrobjekt
@@ -48442,8 +48472,8 @@
     - ref: P-541_R-1042
       name: pm.passiveTimeValue_3
       label: Totzeit nach Ausschalten
-      value: "10"
-      display_value: "10"
+      value: "2"
+      display_value: "2"
     - ref: P-573_R-1051
       name: LUM.thresholdSendFilterDay
       label: Senden bei Tag
