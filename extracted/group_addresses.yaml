@@ -10348,6 +10348,14 @@
   description: ""
   linked_devices:
     - 1.1.100
+- address: 7/3/70
+  name: Melder - Sperren - Garderobe - B1 - Präsenzmelder
+  main_group: Melder
+  middle_group: Melder - Sperren
+  dpt: "1.001"
+  description: ""
+  linked_devices:
+    - 1.1.100
 - address: 7/3/75
   name: Melder - Sperren - Gästetoilette - B3 - Präsenzmelder
   main_group: Melder
