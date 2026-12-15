@@ -36689,31 +36689,16 @@
       label: ""
       value: "255"
       display_value: "255"
-    - ref: P-1041_R-5955
-      name: OM_inputUsage_mainType_5
-      label: ""
-      value: "0"
-      display_value: "0"
     - ref: P-1042_R-162
       name: OM_InputUsage_subType_5
       label: ""
       value: "255"
       display_value: "255"
-    - ref: P-1042_R-5957
-      name: OM_InputUsage_subType_5
-      label: ""
-      value: "0"
-      display_value: "0"
     - ref: P-1042_R-6646
       name: OM_InputUsage_subType_5
       label: ""
       value: "0"
       display_value: "0"
-    - ref: P-1043_R-5959
-      name: OM_inputUsage_objType_5
-      label: ""
-      value: "0"
-      display_value: 1Bit (0)
     - ref: P-1044_R-5966
       name: FunctionColorZero_5
       label: Farbe des Symbols für "Aus"
@@ -36727,18 +36712,13 @@
     - ref: P-1046_R-5969
       name: FunctionIconsOne_5
       label: Symbol für "Ein"
-      value: "15"
-      display_value: "Symbol 16: Licht Aus (15)"
+      value: "29"
+      display_value: "Symbol 30: Ein/Aus (29)"
     - ref: P-121_R-563
       name: d_EingangType_4_5
       label: Tasten 5/6 (links, rechts)
       value: "2"
       display_value: Einzel-Tastenfunktion (2)
-    - ref: P-1235_R-7367
-      name: EnableButtonMain_5
-      label: Einzel-Tastenfunktion
-      value: "3"
-      display_value: Szene (3)
     - ref: P-1240_R-257
       name: SaveScene_5
       label: Szene speichern
@@ -37066,11 +37046,6 @@
       display_value: Benutzerdefinierte Farbe 3 (8)
     - ref: P-2207_R-1302
       name: FunctionNameDynText_3
-      label: Funktionsname
-      value: "4"
-      display_value: über Texteingabe (4)
-    - ref: P-2213_R-1570
-      name: FunctionNameDynText_5
       label: Funktionsname
       value: "4"
       display_value: über Texteingabe (4)
@@ -37719,6 +37694,11 @@
       label: Text
       value: Alles Aus
       display_value: Alles Aus
+    - ref: UP-1148_R-5967
+      name: FunctionIconsZero_5
+      label: Symbol für "Aus"
+      value: "29"
+      display_value: "Symbol 30: Ein/Aus (29)"
     - ref: UP-1148_R-6656
       name: FunctionIconsZero_5
       label: Symbol
@@ -47227,13 +47207,13 @@
     - ref: P-148_R-209
       name: extOnFallbackTime_0
       label: Rückfallzeit für Taster
-      value: "30"
-      display_value: 30 s (30)
+      value: "10"
+      display_value: 10 s (10)
     - ref: P-149_R-210
       name: extOnFallbackTime_1
       label: ""
-      value: "30"
-      display_value: 30 s (30)
+      value: "10"
+      display_value: 10 s (10)
     - ref: P-153_R-7
       name: AdditionalSwitchObject_0
       label: Ausgang 2 (Zusätzliches Schaltobjekt)
@@ -47252,13 +47232,13 @@
     - ref: P-170_R-514
       name: extOnFallbackTime_2
       label: ""
-      value: "30"
-      display_value: 30 s (30)
+      value: "10"
+      display_value: 10 s (10)
     - ref: P-171_R-83
       name: extOnFallbackTime_4 HLK
       label: Nachlaufzeit
-      value: "30"
-      display_value: 30 s (30)
+      value: "10"
+      display_value: 10 s (10)
     - ref: P-19_R-293
       name: ChannelSensitiv_2
       label: Empfindlichkeit
@@ -47492,8 +47472,8 @@
     - ref: P-658_R-1165
       name: extOnFallbackTime_3
       label: ""
-      value: "30"
-      display_value: 30 s (30)
+      value: "10"
+      display_value: 10 s (10)
     - ref: P-6_R-764
       name: ChannelActivityLED_1
       label: Lichtkanal 2

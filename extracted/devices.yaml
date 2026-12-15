@@ -1374,10 +1374,11 @@
   product: BE-GT20x.01 Glass Push Button II Smart
   order_number: BE-GT20x.01
   room: Hausbau / Haus / 03 Obergeschoss / 03 Elternbad
-  com_objects_configured: 37
-  parameters_configured: 262
+  com_objects_configured: 38
+  parameters_configured: 258
   linked_group_addresses:
     - 1/0/177
+    - 1/1/177
     - 3/0/170
     - 3/0/171
     - 3/0/172

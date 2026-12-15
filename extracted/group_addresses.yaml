@@ -1712,6 +1712,7 @@
   description: ""
   linked_devices:
     - 1.1.40
+    - 1.1.72
 - address: 1/1/180
   name: Beleuchtung - Status - Eingangsbereich - S30 - Wandbeleuchtung
   main_group: Beleuchtung

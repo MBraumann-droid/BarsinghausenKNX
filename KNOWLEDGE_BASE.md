@@ -44,6 +44,12 @@ Exakte Detaildaten liegen automatisch generiert in:
 - **Noch offen:** Außenbereich (`Grillterrasse` `46..48`, `Loungeecke` `50..51`, `Ruheterrasse` `52..53`).
 
 ### 3.2 ETS5-Bereinigung & offene Abgleichpunkte (`reports/validation_report.md`)
+- **Abgeschlossen (15.12.2026, Elternbad Alles-Aus & Taster-Rückfallzeit):**
+  - Glastaster Eingang Elternbad **`1.1.72` (`T16`, MDT `BE-GT20x.01`)**: Taste 6 („Alles Aus“) von obsoleter KNX-Szene `#35` (`10/0/0`, am 03.12.2026 im DALI-Gateway entfernt) auf **Schalten → `Aus`** (`O-25` sendend an **`1/0/177`** *Beleuchtung - Schalten Alle Lampen - Elternbad*, `O-28` Status an **`1/1/177`**, Symbol `Ein/Aus`) umgestellt – jetzt einheitlich mit allen übrigen Glastastern im Haus.
+  - Präsenzmelder Elternbad **`1.1.107` (`B10`, MDT `SCN-P360K4.02`)**: `Rückfallzeit für Taster` (`P-148_R-209`, feste Zeit) von `30 s` auf **`10 s`** verkürzt.
+  - Beide Geräte (`1.1.72`, `1.1.107`) per Partial-Download erfolgreich programmiert; Snapshot gesichert und per `knx_sync.py` abgeglichen.
+- **Abgeschlossen (13.12.2026, Präsenzmelder-Rückfallzeit & Ruheraum-Nachlauf):**
+  - `1.1.111` (`B13` Ruheraum), `1.1.105` (`B8` Schlafzimmer), `1.1.107` (`B10` Elternbad): `P-146_R-204` (`Rückfall externer Taster lang`) von `nach Präsenz und Nachlaufzeit` auf `nach fester Zeit` (`30 s`) umgestellt; `B13` zusätzlich `Nachlaufzeit` auf `30 min` (`1800`) und `Totzeit nach Ausschalten` auf `2 s`. Alle 3 per Partial-Download programmiert.
 - **Abgeschlossen (09.12.2026, Alarmanlage – verdeckte Quittierung Flur-Glastaster `1.1.61`):**
   - Neue Gruppenadresse **`13/4/4` (`Zentral - Alarm Quittieren`, DPT `1.001`)** angelegt.
   - Flur-Glastaster II Smart **`1.1.61`** (`BE-GT20x.01`, Taste 4 `Außen`): auf `Schalten kurz/lang (mit 2 Objekten)` umgestellt – kurzer Druck schaltet unverändert `1/0/180` (`S30` Wandbeleuchtung Eingang), **langer Druck (`2,0 s` individuell)** sendet `1` (`EIN`) über Objekt 17 auf **`13/4/4`** (Display-Text `Außen` & Symbole unverändert zur Tarnung). Per Vollprogrammierung (`mode: full`, 55 s) erfolgreich auf den Bus übertragen.
