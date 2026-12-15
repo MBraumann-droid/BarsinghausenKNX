@@ -1645,7 +1645,7 @@
   order_number: "93392"
   room: Hausbau / Haus / 02 Erdgeschoss / 03 Gästetoilette
   com_objects_configured: 6
-  parameters_configured: 64
+  parameters_configured: 65
   linked_group_addresses:
     - 1/0/78
     - 1/0/235

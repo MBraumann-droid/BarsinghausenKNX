@@ -44,6 +44,10 @@ Exakte Detaildaten liegen automatisch generiert in:
 - **Noch offen:** Außenbereich (`Grillterrasse` `46..48`, `Loungeecke` `50..51`, `Ruheterrasse` `52..53`).
 
 ### 3.2 ETS5-Bereinigung & offene Abgleichpunkte (`reports/validation_report.md`)
+- **Abgeschlossen (15.12.2026, Reinigungskraft-Modus – Sperrverhalten `B3` Gästetoilette & `B1` Flur/Garderobe):**
+  - Präsenzmelder Gästetoilette **`1.1.102` (`B3`, B.E.G. `PD11-KNX-FLAT-DX-DE`)**: `P-424_R-556` (*Verhalten bei Aktivierung der Sperrung*) von `0 (kein erneutes Wiedereinschalten)` auf **`1 = nur sperren (aktueller Zustand bleibt erhalten)`** umgestellt, damit eine bereits laufende Nachlaufzeit beim Sperren das Licht nicht mehr ausschaltet.
+  - Präsenzmelder Flur/Garderobe **`1.1.100` (`B1`, MDT `SCN-G360K3.02`)**: **`7/3/45`** (*Melder - Sperren - Flur - B1*) zusätzlich zu `13/2/6` auch auf **`O-6`** (Lichtkanal 1 Flur) und **`O-16`** (Lichtkanal 2 Garderobe `1/2/70`) verknüpft (zuvor lag `7/3/45` nur auf HLK `O-46`).
+  - Beide Geräte (`1.1.102`, `1.1.100`) per Partial-Download programmiert; Snapshot gesichert und per `knx_sync.py` abgeglichen.
 - **Abgeschlossen (15.12.2026, Elternbad Alles-Aus & Taster-Rückfallzeit):**
   - Glastaster Eingang Elternbad **`1.1.72` (`T16`, MDT `BE-GT20x.01`)**: Taste 6 („Alles Aus“) von obsoleter KNX-Szene `#35` (`10/0/0`, am 03.12.2026 im DALI-Gateway entfernt) auf **Schalten → `Aus`** (`O-25` sendend an **`1/0/177`** *Beleuchtung - Schalten Alle Lampen - Elternbad*, `O-28` Status an **`1/1/177`**, Symbol `Ein/Aus`) umgestellt – jetzt einheitlich mit allen übrigen Glastastern im Haus.
   - Präsenzmelder Elternbad **`1.1.107` (`B10`, MDT `SCN-P360K4.02`)**: `Rückfallzeit für Taster` (`P-148_R-209`, feste Zeit) von `30 s` auf **`10 s`** verkürzt.

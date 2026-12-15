@@ -45824,6 +45824,11 @@
       label: Melder sendet
       value: "3"
       display_value: Szenennummer (3)
+    - ref: P-424_R-556
+      name: Verhalten bei Aktivierung der Sperrung
+      label: Verhalten bei Aktivierung der Sperrung
+      value: "1"
+      display_value: nur sperren (aktueller Zustand bleibt erhalten) (1)
     - ref: P-428_R-560
       name: Verhalten bei Deaktivierung der Sperrung
       label: Verhalten bei Deaktivierung der Sperrung
