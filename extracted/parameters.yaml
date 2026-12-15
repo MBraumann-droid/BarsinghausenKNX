@@ -46649,21 +46649,11 @@
       label: ""
       value: "0"
       display_value: "0"
-    - ref: P-130_R-182
-      name: Active.triggerLevelCh_6
-      label: ""
-      value: "130"
-      display_value: "130"
-    - ref: P-131_R-183
-      name: Active.pirExtrLevel_6
-      label: ""
-      value: "90"
-      display_value: "90"
-    - ref: P-132_R-185
-      name: Active.pirExtMult_6
-      label: ""
+    - ref: P-129_R-136
+      name: select sensitivityActive_6
+      label: Präsenzempfindlichkeit
       value: "10"
-      display_value: "10"
+      display_value: 10 (sehr hoch) (10)
     - ref: P-139_R-62
       name: ChannelActive_1
       label: Lichtkanal 2
@@ -46682,13 +46672,13 @@
     - ref: P-148_R-209
       name: extOnFallbackTime_0
       label: Rückfallzeit für Taster
-      value: "30"
-      display_value: 30 s (30)
+      value: "10"
+      display_value: 10 s (10)
     - ref: P-149_R-210
       name: extOnFallbackTime_1
       label: ""
-      value: "30"
-      display_value: 30 s (30)
+      value: "10"
+      display_value: 10 s (10)
     - ref: P-153_R-7
       name: AdditionalSwitchObject_0
       label: Ausgang 2 (Zusätzliches Schaltobjekt)
@@ -46707,13 +46697,13 @@
     - ref: P-170_R-514
       name: extOnFallbackTime_2
       label: ""
-      value: "30"
-      display_value: 30 s (30)
+      value: "10"
+      display_value: 10 s (10)
     - ref: P-171_R-83
       name: extOnFallbackTime_4 HLK
       label: Nachlaufzeit
-      value: "30"
-      display_value: 30 s (30)
+      value: "10"
+      display_value: 10 s (10)
     - ref: P-172_R-117
       name: Active.pirDetectLevel_1
       label: ""
@@ -46827,8 +46817,8 @@
     - ref: P-658_R-1165
       name: extOnFallbackTime_3
       label: ""
-      value: "30"
-      display_value: 30 s (30)
+      value: "10"
+      display_value: 10 s (10)
     - ref: P-6_R-764
       name: ChannelActivityLED_1
       label: Lichtkanal 2

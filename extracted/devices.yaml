@@ -1686,7 +1686,7 @@
   order_number: SCN-P360K4.02
   room: Hausbau / Haus / 03 Obergeschoss / 02 Schlafzimmer
   com_objects_configured: 10
-  parameters_configured: 51
+  parameters_configured: 49
   linked_group_addresses:
     - 1/0/163
     - 1/0/237

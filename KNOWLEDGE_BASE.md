@@ -44,6 +44,8 @@ Exakte Detaildaten liegen automatisch generiert in:
 - **Noch offen:** Außenbereich (`Grillterrasse` `46..48`, `Loungeecke` `50..51`, `Ruheterrasse` `52..53`).
 
 ### 3.2 ETS5-Bereinigung & offene Abgleichpunkte (`reports/validation_report.md`)
+- **Abgeschlossen (15.12.2026, Schlafzimmer `B8` `1.1.105` Präsenzempfindlichkeit & Taster-Rückfallzeit):**
+  - Präsenzmelder Schlafzimmer **`1.1.105` (`B8`, MDT `SCN-P360K4.02`)**: `Präsenzempfindlichkeit` (`P-129_R-136`, Grundeinstellung für Lichtkanal 1) von `8 (hoch)` auf **`10 (sehr hoch)`** erhöht und `Rückfallzeit für Taster` (`P-148_R-209`, feste Zeit) von `30 s` auf **`10 s`** verkürzt (`Nachlaufzeit` unverändert `15 min`). Per Partial-Download programmiert; Snapshot gesichert und per `knx_sync.py` abgeglichen.
 - **Abgeschlossen (15.12.2026, Reinigungskraft-Modus – Sperrverhalten `B3` Gästetoilette & `B1` Flur/Garderobe):**
   - Präsenzmelder Gästetoilette **`1.1.102` (`B3`, B.E.G. `PD11-KNX-FLAT-DX-DE`)**: `P-424_R-556` (*Verhalten bei Aktivierung der Sperrung*) von `0 (kein erneutes Wiedereinschalten)` auf **`1 = nur sperren (aktueller Zustand bleibt erhalten)`** umgestellt, damit eine bereits laufende Nachlaufzeit beim Sperren das Licht nicht mehr ausschaltet.
   - Präsenzmelder Flur/Garderobe **`1.1.100` (`B1`, MDT `SCN-G360K3.02`)**: neue GA **`7/3/70`** (*Melder - Sperren - Garderobe - B1 - Präsenzmelder*, DPT `1.001`) angelegt und auf **`O-16`** (Lichtkanal 2 Garderobe `1/2/70`, neben `13/2/6`) verknüpft sowie **`7/3/45`** (*Flur*) auf **`O-6`** (Lichtkanal 1) und `O-46` (HLK) begrenzt – damit sperrt der Reinigungsmodus die Garderobe sauber über `7/3/70`, während die Flur-Tageslichtautomatik (`7/3/45`, > 5.500 Lux) die Garderobe weiterhin helligkeitsunabhängig arbeiten lässt.
