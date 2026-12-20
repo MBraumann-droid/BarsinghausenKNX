@@ -1,7 +1,7 @@
 {
   "entries": [
     {
-      "path": "../../../../02-Systemplanung-Blueprint/.agents/skills",
+      "path": "../../../../02-Smarthome-Technik/.agents/skills",
       "include_only": [
         "tech-brainstorming",
         "tech-architect",

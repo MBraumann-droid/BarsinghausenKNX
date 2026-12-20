@@ -24,6 +24,6 @@ Eigenständiges KNX-Repository für die private Referenz-Instanz **Barsinghausen
 3. Nach dem Bus-Download in ETS5 einen neuen Snapshot erzeugen (`project_create_snapshot` → `ets/Barsinghausen.knxproj`).
 4. Extraktion & openHAB-Abgleich ausführen:
    ```powershell
-   python C:\smarthomestudio.tech\02-Systemplanung-Blueprint\tools\knx_sync.py --knx-repo C:\smarthomestudio.tech\04-Instanzen\Privat\Barsinghausen\BarsinghausenKnx --openhab-repo C:\smarthomestudio.tech\04-Instanzen\Privat\Barsinghausen\BarsinghausenOpenhab
+   python C:\smarthomestudio.tech\02-Smarthome-Technik\tools\knx_sync.py --knx-repo C:\smarthomestudio.tech\04-Instanzen\Privat\Barsinghausen\BarsinghausenKnx --openhab-repo C:\smarthomestudio.tech\04-Instanzen\Privat\Barsinghausen\BarsinghausenOpenhab
    ```
 5. Änderungen in `BarsinghausenKnx` committen und pushen.
