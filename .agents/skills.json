@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "path": "../../../../02-Systemplanung-Blueprint/.agents/skills",
+      "include_only": [
+        "tech-brainstorming",
+        "tech-architect",
+        "tech-knx-engineer",
+        "tech-review",
+        "tech-tester",
+        "tech-ux-review",
+        "tech-deployer"
+      ]
+    }
+  ]
+}
